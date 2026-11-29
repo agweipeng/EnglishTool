@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T15:16:26.943Z",
+  "generatedAt": "2026-11-29T15:18:23.106Z",
   "sources": {
     "anthropic": [
       {
@@ -108,7 +108,7 @@
         "name": "affaan-m/ECC",
         "url": "https://github.com/affaan-m/ECC",
         "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-        "stars": 312224,
+        "stars": 312798,
         "language": "JavaScript",
         "updatedAt": "2026-11-23T04:55:48Z"
       },
@@ -116,71 +116,63 @@
         "name": "NousResearch/hermes-agent",
         "url": "https://github.com/NousResearch/hermes-agent",
         "description": "The agent that grows with you",
-        "stars": 266690,
+        "stars": 266935,
         "language": "Python",
-        "updatedAt": "2026-11-28T15:14:53Z"
+        "updatedAt": "2026-11-29T13:54:00Z"
       },
       {
         "name": "firecrawl/firecrawl",
         "url": "https://github.com/firecrawl/firecrawl",
         "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
-        "stars": 212055,
+        "stars": 212692,
         "language": "TypeScript",
         "updatedAt": "2026-11-28T13:04:53Z"
       },
       {
-        "name": "DietrichGebert/ponytail",
-        "url": "https://github.com/DietrichGebert/ponytail",
-        "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-        "stars": 200560,
-        "language": "JavaScript",
-        "updatedAt": "2026-11-22T02:31:58Z"
-      },
-      {
         "name": "ollama/ollama",
         "url": "https://github.com/ollama/ollama",
-        "description": "Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-        "stars": 188386,
+        "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+        "stars": 188498,
         "language": "Go",
-        "updatedAt": "2026-11-28T04:13:22Z"
+        "updatedAt": "2026-11-29T04:18:31Z"
       },
       {
         "name": "Significant-Gravitas/AutoGPT",
         "url": "https://github.com/Significant-Gravitas/AutoGPT",
         "description": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.",
-        "stars": 188206,
+        "stars": 188221,
         "language": "Python",
-        "updatedAt": "2026-11-28T14:18:13Z"
+        "updatedAt": "2026-11-29T15:16:14Z"
       },
       {
         "name": "f/prompts.chat",
         "url": "https://github.com/f/prompts.chat",
         "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-        "stars": 178755,
+        "stars": 178850,
         "language": "MDX",
-        "updatedAt": "2026-11-28T06:59:45Z"
+        "updatedAt": "2026-11-29T03:12:54Z"
       },
       {
         "name": "huggingface/transformers",
         "url": "https://github.com/huggingface/transformers",
         "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
-        "stars": 169312,
+        "stars": 169371,
         "language": "Python",
-        "updatedAt": "2026-11-28T14:18:40Z"
+        "updatedAt": "2026-11-29T14:36:24Z"
       },
       {
         "name": "langgenius/dify",
         "url": "https://github.com/langgenius/dify",
         "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-        "stars": 162044,
+        "stars": 162107,
         "language": "Python",
-        "updatedAt": "2026-11-28T11:53:21Z"
+        "updatedAt": "2026-11-29T11:15:20Z"
       },
       {
         "name": "open-webui/open-webui",
         "url": "https://github.com/open-webui/open-webui",
         "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-        "stars": 159722,
+        "stars": 159796,
         "language": "Svelte",
         "updatedAt": "2026-11-27T16:00:01Z"
       },
@@ -188,7 +180,7 @@
         "name": "Snailclimb/JavaGuide",
         "url": "https://github.com/Snailclimb/JavaGuide",
         "description": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
-        "stars": 159695,
+        "stars": 159709,
         "language": "JavaScript",
         "updatedAt": "2026-11-27T13:17:09Z"
       },
@@ -196,9 +188,17 @@
         "name": "Graphify-Labs/graphify",
         "url": "https://github.com/Graphify-Labs/graphify",
         "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-        "stars": 154476,
+        "stars": 154852,
         "language": "Python",
-        "updatedAt": "2026-11-28T04:04:49Z"
+        "updatedAt": "2026-11-28T20:36:44Z"
+      },
+      {
+        "name": "langchain-ai/langchain",
+        "url": "https://github.com/langchain-ai/langchain",
+        "description": "The agent engineering platform.",
+        "stars": 150140,
+        "language": "Python",
+        "updatedAt": "2026-11-29T08:16:46Z"
       }
     ],
     "bbc": [
@@ -229,13 +229,6 @@
         "date": "2026-11-05",
         "description": "Can we train our own immune system to fight certain types of cancer?",
         "audioUrl": "https://downloads.bbc.co.uk/learningenglish/features/6min/261105_6min_could_vaccines_cure_cancer_download.mp3"
-      },
-      {
-        "title": "Is aircon the answer to a heating world?",
-        "url": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261029",
-        "date": "2026-10-29",
-        "description": "Do you have air conditioning in your house?",
-        "audioUrl": "https://downloads.bbc.co.uk/learningenglish/features/6min/261029_6_minute_english_is_aircon_the_answer_to_a_heating_world_download.mp3"
       }
     ],
     "markets": [
@@ -266,12 +259,6 @@
             "url": "https://www.cnbc.com/2026/11/23/tokenized-stocks-face-pushback-as-nyse-nasdaq-pivot-for-a-new-market-.html",
             "publisher": "CNBC",
             "date": "2026-11-23"
-          },
-          {
-            "title": "The Nasdaq is in freefall. Here's one stock to look at",
-            "url": "https://www.cnbc.com/2026/11/22/the-nasdaq-is-in-freefall-heres-one-stock-to-look-at.html",
-            "publisher": "CNBC",
-            "date": "2026-11-22"
           }
         ]
       },
@@ -304,6 +291,12 @@
         "label": "NVDA · Nvidia",
         "items": [
           {
+            "title": "Trump’s Nvidia intervention shows disdain for voters’ corruption concerns",
+            "url": "https://www.theguardian.com/us-news/2026/nov/29/trump-nvidia-corruption-concerns-jensen-huang",
+            "publisher": "The Guardian",
+            "date": "2026-11-29"
+          },
+          {
             "title": "Liesman: Nvidia whiplash tests Kevin Warsh’s push to read market signals",
             "url": "https://www.cnbc.com/2026/11/25/nvidia-kevin-warsh-fed-market-signals.html",
             "publisher": "CNBC",
@@ -314,12 +307,6 @@
             "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
             "publisher": "TechCrunch",
             "date": "2026-11-26"
-          },
-          {
-            "title": "Nvidia chip buyers told to rule out Chinese renters to purchase GPUs, sources say",
-            "url": "https://www.cnbc.com/2026/11/26/neoclouds-nvidia-china-ai.html",
-            "publisher": "CNBC",
-            "date": "2026-11-26"
           }
         ]
       },
@@ -328,10 +315,10 @@
         "label": "GOOGL · Google",
         "items": [
           {
-            "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
-            "url": "https://www.cnbc.com/2026/11/28/musk-says-google-wants-to-rent-more-computing-capacity-from-spacex.html",
-            "publisher": "CNBC",
-            "date": "2026-11-28"
+            "title": "Google halts 'illegal construction' of Belgian AI data centre",
+            "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo",
+            "publisher": "BBC",
+            "date": "2026-11-29"
           },
           {
             "title": "Los Angeles schools block Google’s AI features, consider dropping tech giant’s products",
@@ -340,7 +327,7 @@
             "date": "2026-11-27"
           },
           {
-            "title": "Google told to halt Belgium datacentre construction over lack of planning permit",
+            "title": "Google told to cease building Belgian datacentre over lack of planning permit",
             "url": "https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits",
             "publisher": "The Guardian",
             "date": "2026-11-27"
@@ -352,21 +339,21 @@
         "label": "AAPL · Apple",
         "items": [
           {
+            "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+            "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+            "publisher": "TechCrunch",
+            "date": "2026-11-28"
+          },
+          {
             "title": "The M5 MacBook Air just got its biggest discount since Apple raised the price",
             "url": "https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale",
             "publisher": "The Verge",
             "date": "2026-11-28"
           },
           {
-            "title": "OpenAI countersues Apple for stealing trade secrets",
-            "url": "https://www.cnbc.com/2026/11/27/openai-countersues-apple-for-stealing-trade-secrets-ft-reports.html",
-            "publisher": "CNBC",
-            "date": "2026-11-27"
-          },
-          {
-            "title": "Apple’s latest AirTags have dropped to just $18 a pop for Black Friday",
-            "url": "https://www.theverge.com/gadgets/1042841/apple-airtag-2-black-friday-deal-2026-sale",
-            "publisher": "The Verge",
+            "title": "OpenAI countersues Apple in ongoing trade secrets fight",
+            "url": "https://gizmodo.com/openai-files-counterclaim-against-apple-in-ongoing-trade-secrets-fight-2000846263",
+            "publisher": "Gizmodo",
             "date": "2026-11-27"
           }
         ]
@@ -376,22 +363,22 @@
         "label": "META · Meta",
         "items": [
           {
+            "title": "I’ve joined the Muse mafia: but Meta’s new AI assistant is basically a protection racket | Emily Bell",
+            "url": "https://www.theguardian.com/commentisfree/2026/nov/29/muse-mafia-meta-new-ai-assistant-protection-racket",
+            "publisher": "The Guardian",
+            "date": "2026-11-29"
+          },
+          {
+            "title": "Police reportedly turn water cannons on protesters outside Meta offices in India",
+            "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
+            "publisher": "The Verge",
+            "date": "2026-11-28"
+          },
+          {
             "title": "Meta whistleblower calls on Burnham to go further with ban on NDAs",
             "url": "https://www.theguardian.com/technology/2026/nov/27/meta-whistleblower-sarah-wynn-williams-calls-on-burnham-to-go-further-with-ban-on-non-disclosure-agreements",
             "publisher": "The Guardian",
             "date": "2026-11-27"
-          },
-          {
-            "title": "All the latest news on Meta’s cute, creepy Muse AI agent",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1002671/meta-muse-ai",
-            "publisher": "The Verge",
-            "date": "2026-11-25"
-          },
-          {
-            "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
-            "url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
-            "publisher": "TechCrunch",
-            "date": "2026-11-25"
           }
         ]
       },
