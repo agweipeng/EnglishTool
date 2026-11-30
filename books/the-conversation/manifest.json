@@ -15,18 +15,73 @@
   "recommendation": "New articles every day, written by university experts for general readers: current topics in natural, educated native English.",
   "sectionType": "article",
   "kind": "news",
-  "version": "875598874fe4db48",
+  "version": "1015c8ac485f787f",
   "introduction": "",
-  "latestArticle": "2026-11-27T01:19:26Z",
-  "wordCount": 29037,
+  "latestArticle": "2026-11-30T16:15:55Z",
+  "wordCount": 30791,
   "chapters": [
+    {
+      "id": "the-spanish-left-had-a-successful-viral-online-campaign-they-still-lost-t-296902",
+      "title": "The Spanish left had a successful, viral online campaign. They still lost the election",
+      "author": "Sara García Santamaría, Assistant Professor in Journalism Studies, Universitat de València",
+      "published": "2026-11-30T16:15:55Z",
+      "url": "https://theconversation.com/the-spanish-left-had-a-successful-viral-online-campaign-they-still-lost-the-election-296902",
+      "number": 1,
+      "wordCount": 978,
+      "version": "07accd4f9090b38c",
+      "path": "books/the-conversation/chapters/the-spanish-left-had-a-successful-viral-online-campaign-they-still-lost-t-296902.json"
+    },
+    {
+      "id": "what-spains-political-shift-means-for-vox-and-europes-far-right-axis-297901",
+      "title": "What Spain’s political shift means for Vox and Europe’s far right axis",
+      "author": "Jaime Bordel Gil, Spanish political scientist and a visiting doctoral researcher at Sciences Po's CEVIPOF (the Center for Political Research), Sciences Po; Universitat Autònoma de Barcelona",
+      "published": "2026-11-30T15:37:25Z",
+      "url": "https://theconversation.com/what-spains-political-shift-means-for-vox-and-europes-far-right-axis-297901",
+      "number": 2,
+      "wordCount": 1515,
+      "version": "e9eb4b04434edb28",
+      "path": "books/the-conversation/chapters/what-spains-political-shift-means-for-vox-and-europes-far-right-axis-297901.json"
+    },
+    {
+      "id": "cost-of-living-bread-and-butter-issues-are-driving-democracy-in-the-us-eu-297541",
+      "title": "Cost of living: bread and butter issues are driving democracy in the US, Europe and beyond",
+      "author": "Pedro Antenucci, Policy Leader Fellow at the Florence School of Transitional Governance, European University Institute; Nambi J Ndugga, Policy Leader Fellow at The Florence School of Transitional Governance, European University Institute",
+      "published": "2026-11-30T15:04:33Z",
+      "url": "https://theconversation.com/cost-of-living-bread-and-butter-issues-are-driving-democracy-in-the-us-europe-and-beyond-297541",
+      "number": 3,
+      "wordCount": 1739,
+      "version": "8d2bd7931b92f5fe",
+      "path": "books/the-conversation/chapters/cost-of-living-bread-and-butter-issues-are-driving-democracy-in-the-us-eu-297541.json"
+    },
+    {
+      "id": "spain-election-europes-left-wing-holdout-lurches-to-the-right-296983",
+      "title": "Spain election: Europe’s left-wing holdout lurches to the right",
+      "author": "Asbel Bohigues, Profesor de Ciencia Política, Universitat de València",
+      "published": "2026-11-30T12:33:47Z",
+      "url": "https://theconversation.com/spain-election-europes-left-wing-holdout-lurches-to-the-right-296983",
+      "number": 4,
+      "wordCount": 920,
+      "version": "a77ac7fa58235556",
+      "path": "books/the-conversation/chapters/spain-election-europes-left-wing-holdout-lurches-to-the-right-296983.json"
+    },
+    {
+      "id": "former-philippine-president-rodrigo-duterte-goes-on-trial-at-the-icc-this-296289",
+      "title": "Former Philippine President Rodrigo Duterte goes on trial at the ICC – this is why the case is so important",
+      "author": "Melanie O'Brien, Professor of International Law, The University of Western Australia; Ross Tugade, PhD candidate, Faculty of Law & Justice, UNSW",
+      "published": "2026-11-30T02:42:17Z",
+      "url": "https://theconversation.com/former-philippine-president-rodrigo-duterte-goes-on-trial-at-the-icc-this-is-why-the-case-is-so-important-296289",
+      "number": 5,
+      "wordCount": 1135,
+      "version": "b29a98e3a39a0866",
+      "path": "books/the-conversation/chapters/former-philippine-president-rodrigo-duterte-goes-on-trial-at-the-icc-this-296289.json"
+    },
     {
       "id": "russia-wants-to-build-a-new-security-framework-to-end-the-war-this-is-why-296813",
       "title": "Russia wants to build a new security framework to end the war. This is why it won’t work",
       "author": "Dilnoza Ubaydullaeva, Lecturer - National Security College, Australian National University",
       "published": "2026-11-27T01:19:26Z",
       "url": "https://theconversation.com/russia-wants-to-build-a-new-security-framework-to-end-the-war-this-is-why-it-wont-work-296813",
-      "number": 1,
+      "number": 6,
       "wordCount": 966,
       "version": "e04ef458fb52cef6",
       "path": "books/the-conversation/chapters/russia-wants-to-build-a-new-security-framework-to-end-the-war-this-is-why-296813.json"
@@ -37,7 +92,7 @@
       "author": "Michael J. I. Brown, Associate Professor in Astronomy, Monash University",
       "published": "2026-11-26T23:39:50Z",
       "url": "https://theconversation.com/elon-musk-has-approval-to-launch-1-million-satellites-an-astronomer-explains-how-this-would-impact-the-sky-297646",
-      "number": 2,
+      "number": 7,
       "wordCount": 947,
       "version": "7a4e3bfa9bf77ddb",
       "path": "books/the-conversation/chapters/elon-musk-has-approval-to-launch-1-million-satellites-an-astronomer-expla-297646.json"
@@ -48,7 +103,7 @@
       "author": "Art Cotterell, Postdoctoral Fellow, Faculty of Law & Justice, UNSW",
       "published": "2026-11-26T04:48:38Z",
       "url": "https://theconversation.com/is-russia-about-to-launch-a-nuclear-weapon-into-earths-orbit-a-space-law-expert-explains-the-threat-297496",
-      "number": 3,
+      "number": 8,
       "wordCount": 942,
       "version": "1814a94b8c49e9f5",
       "path": "books/the-conversation/chapters/is-russia-about-to-launch-a-nuclear-weapon-into-earths-orbit-a-space-law-297496.json"
@@ -59,7 +114,7 @@
       "author": "Jeannie Marie Paterson, Professor of Law (consumer protections and credit law), The University of Melbourne",
       "published": "2026-11-26T02:08:59Z",
       "url": "https://theconversation.com/using-ai-to-hunt-for-black-friday-bargains-that-great-deal-might-not-exist-297299",
-      "number": 4,
+      "number": 9,
       "wordCount": 910,
       "version": "313e77d26e172197",
       "path": "books/the-conversation/chapters/using-ai-to-hunt-for-black-friday-bargains-that-great-deal-might-not-exis-297299.json"
@@ -70,7 +125,7 @@
       "author": "John Schofield, Associate Professor, Archaeology, Flinders University; University of York; Paul Graves-Brown, Research Associate, Department of Archaeology, University of York",
       "published": "2026-11-25T19:07:32Z",
       "url": "https://theconversation.com/50-years-of-the-sex-pistols-not-agents-of-chaos-but-dreamers-of-a-utopia-296476",
-      "number": 5,
+      "number": 10,
       "wordCount": 818,
       "version": "b7243ba9d0d5b553",
       "path": "books/the-conversation/chapters/50-years-of-the-sex-pistols-not-agents-of-chaos-but-dreamers-of-a-utopia-296476.json"
@@ -81,7 +136,7 @@
       "author": "James Horncastle, Associate Professor and Edward and Emily McWhinney Professor in International Relations, Simon Fraser University",
       "published": "2026-11-25T17:04:48Z",
       "url": "https://theconversation.com/recent-sinking-of-russian-vessels-abroad-shows-the-russia-ukraine-war-has-officially-gone-global-297352",
-      "number": 6,
+      "number": 11,
       "wordCount": 942,
       "version": "2f8f55efad74b83f",
       "path": "books/the-conversation/chapters/recent-sinking-of-russian-vessels-abroad-shows-the-russia-ukraine-war-has-297352.json"
@@ -92,7 +147,7 @@
       "author": "Anish Purkayastha, Senior lecturer, University of Sydney",
       "published": "2026-11-25T01:46:09Z",
       "url": "https://theconversation.com/jensen-huangs-controversial-return-to-nvidia-poses-the-question-whats-the-point-of-a-board-297386",
-      "number": 7,
+      "number": 12,
       "wordCount": 917,
       "version": "108b85e99762aaf3",
       "path": "books/the-conversation/chapters/jensen-huangs-controversial-return-to-nvidia-poses-the-question-whats-the-297386.json"
@@ -103,7 +158,7 @@
       "author": "San Beauchemin, Doctoral Researcher, School of Political Studies, L’Université d’Ottawa/University of Ottawa",
       "published": "2026-11-24T16:49:44Z",
       "url": "https://theconversation.com/justice-is-elusive-for-the-rohingya-even-after-the-icjs-landmark-genocide-ruling-against-myanmar-297125",
-      "number": 8,
+      "number": 13,
       "wordCount": 852,
       "version": "daf22d73077b3641",
       "path": "books/the-conversation/chapters/justice-is-elusive-for-the-rohingya-even-after-the-icjs-landmark-genocide-297125.json"
@@ -114,7 +169,7 @@
       "author": "Mark Turin, Associate professor, Institute for Critical Indigenous Studies, University of British Columbia",
       "published": "2026-11-24T16:48:47Z",
       "url": "https://theconversation.com/mother-tongue-language-rights-dont-implement-themselves-lessons-from-nepals-classrooms-292724",
-      "number": 9,
+      "number": 14,
       "wordCount": 987,
       "version": "0609056b830b448c",
       "path": "books/the-conversation/chapters/mother-tongue-language-rights-dont-implement-themselves-lessons-from-nepa-292724.json"
@@ -125,7 +180,7 @@
       "author": "Francesco Grillo, Academic Fellow, Department of Social and Political Sciences, Bocconi University",
       "published": "2026-11-24T15:59:50Z",
       "url": "https://theconversation.com/climate-summits-need-radical-reform-heres-how-to-transform-global-negotiations-297316",
-      "number": 10,
+      "number": 15,
       "wordCount": 964,
       "version": "0e838f455a9dda04",
       "path": "books/the-conversation/chapters/climate-summits-need-radical-reform-heres-how-to-transform-global-negotia-297316.json"
@@ -136,7 +191,7 @@
       "author": "Melanie O'Brien, Professor of International Law, The University of Western Australia",
       "published": "2026-11-24T05:18:08Z",
       "url": "https://theconversation.com/what-the-icjs-landmark-genocide-finding-could-mean-for-the-case-against-israel-in-gaza-297374",
-      "number": 11,
+      "number": 16,
       "wordCount": 969,
       "version": "55fafc7fc99c2f4b",
       "path": "books/the-conversation/chapters/what-the-icjs-landmark-genocide-finding-could-mean-for-the-case-against-i-297374.json"
@@ -147,7 +202,7 @@
       "author": "Andrew Weaver, Professor, School of Earth and Ocean Sciences, University of Victoria",
       "published": "2026-11-23T20:59:37Z",
       "url": "https://theconversation.com/its-time-for-scientists-to-boycott-the-climate-cops-and-the-ipcc-297279",
-      "number": 12,
+      "number": 17,
       "wordCount": 745,
       "version": "8a1201f430e59ec0",
       "path": "books/the-conversation/chapters/its-time-for-scientists-to-boycott-the-climate-cops-and-the-ipcc-297279.json"
@@ -158,7 +213,7 @@
       "author": "Tania Miletic, Co-Director, Initiative for Peacebuilding, Faculty of Arts, The University of Melbourne",
       "published": "2026-11-23T19:18:19Z",
       "url": "https://theconversation.com/pngs-parliament-is-voting-on-ratifying-bougainville-independence-a-no-wont-be-the-end-of-the-story-290063",
-      "number": 13,
+      "number": 18,
       "wordCount": 990,
       "version": "c15a7b8211516536",
       "path": "books/the-conversation/chapters/pngs-parliament-is-voting-on-ratifying-bougainville-independence-a-no-won-290063.json"
@@ -169,7 +224,7 @@
       "author": "Jacqueline Peel, Professor of Law, The University of Melbourne; Kathryn Bowen, Director, Melbourne Climate Futures and Professor - Environment, Climate and Global Health at Melbourne Climate Futures and Melbourne School of Population and Global Health, The University of Melbourne",
       "published": "2026-11-23T02:56:48Z",
       "url": "https://theconversation.com/how-did-the-cop31-climate-agreement-fall-apart-and-what-happens-now-296994",
-      "number": 14,
+      "number": 19,
       "wordCount": 1660,
       "version": "151985f29e5d7c98",
       "path": "books/the-conversation/chapters/how-did-the-cop31-climate-agreement-fall-apart-and-what-happens-now-296994.json"
@@ -180,7 +235,7 @@
       "author": "Kathryn Bowen, Director, Melbourne Climate Futures and Professor - Environment, Climate and Global Health at Melbourne Climate Futures and Melbourne School of Population and Global Health, University of Melbourne, The University of Melbourne",
       "published": "2026-11-21T05:45:46Z",
       "url": "https://theconversation.com/why-fossil-fuel-producing-countries-are-stalling-this-crucial-climate-report-296997",
-      "number": 15,
+      "number": 20,
       "wordCount": 1014,
       "version": "a171259512d4fc83",
       "path": "books/the-conversation/chapters/why-fossil-fuel-producing-countries-are-stalling-this-crucial-climate-rep-296997.json"
@@ -191,7 +246,7 @@
       "author": "Martin Steven, Senior Lecturer, School of Global Affairs, Lancaster University",
       "published": "2026-11-20T14:26:34Z",
       "url": "https://theconversation.com/burnham-in-brussels-why-party-politics-still-defines-the-uks-relationship-with-europe-297081",
-      "number": 16,
+      "number": 21,
       "wordCount": 838,
       "version": "1fa8d9f79592bd4f",
       "path": "books/the-conversation/chapters/burnham-in-brussels-why-party-politics-still-defines-the-uks-relationship-297081.json"
@@ -202,7 +257,7 @@
       "author": "Angel Zhong, Professor of Finance, RMIT University",
       "published": "2026-11-20T04:53:50Z",
       "url": "https://theconversation.com/was-anthropics-record-us-81-billion-listing-a-vote-of-confidence-in-ai-and-whats-next-297151",
-      "number": 17,
+      "number": 22,
       "wordCount": 895,
       "version": "872f2ee2ffbb32f4",
       "path": "books/the-conversation/chapters/was-anthropics-record-us-81-billion-listing-a-vote-of-confidence-in-ai-an-297151.json"
@@ -213,7 +268,7 @@
       "author": "Lisa J. Hackett, Senior Lecturer, Cultural History, University of New England",
       "published": "2026-11-19T19:05:54Z",
       "url": "https://theconversation.com/the-most-iconic-sports-film-of-all-time-taught-us-winning-isnt-everything-50-years-of-rocky-276876",
-      "number": 18,
+      "number": 23,
       "wordCount": 848,
       "version": "4da61e4aa4823818",
       "path": "books/the-conversation/chapters/the-most-iconic-sports-film-of-all-time-taught-us-winning-isnt-everything-276876.json"
@@ -224,7 +279,7 @@
       "author": "Rana Mitter, Professor of U.S.-Asia Relations, Harvard Kennedy School",
       "published": "2026-11-19T18:43:22Z",
       "url": "https://theconversation.com/xi-putin-trump-summit-was-heavy-on-symbolism-light-on-substance-and-not-exactly-a-yalta-ii-297087",
-      "number": 19,
+      "number": 24,
       "wordCount": 975,
       "version": "6a71a19202d9aadf",
       "path": "books/the-conversation/chapters/xi-putin-trump-summit-was-heavy-on-symbolism-light-on-substance-and-not-e-297087.json"
@@ -235,7 +290,7 @@
       "author": "Max Pensky, Co-Director, Institute for Genocide and Mass Atrocity Prevention, Binghamton University, State University of New York",
       "published": "2026-11-19T17:06:27Z",
       "url": "https://theconversation.com/myanmar-genocide-ruling-is-a-watershed-moment-in-international-justice-with-huge-ramifications-for-other-cases-296987",
-      "number": 20,
+      "number": 25,
       "wordCount": 1225,
       "version": "6bcf674a3eda3d59",
       "path": "books/the-conversation/chapters/myanmar-genocide-ruling-is-a-watershed-moment-in-international-justice-wi-296987.json"
@@ -246,7 +301,7 @@
       "author": "Kate Kenny, Professor of Organization Studies, University of Galway; Susi Geiger, Professor of Markets, Organizations and Society, University College Dublin",
       "published": "2026-11-19T16:19:45Z",
       "url": "https://theconversation.com/elizabeth-holmes-went-from-a-startup-darling-to-powerful-seductress-these-gendered-portrayals-profited-investors-296733",
-      "number": 21,
+      "number": 26,
       "wordCount": 1153,
       "version": "6152379aa8fbfe91",
       "path": "books/the-conversation/chapters/elizabeth-holmes-went-from-a-startup-darling-to-powerful-seductress-these-296733.json"
@@ -257,7 +312,7 @@
       "author": "Wanjirũ G. Mbure, Associate Professor of English and Film & Media Studies and Senior Associate Dean, William & Mary",
       "published": "2026-11-19T13:44:13Z",
       "url": "https://theconversation.com/african-glamour-the-bold-women-who-styled-wrote-and-read-drum-magazine-294183",
-      "number": 22,
+      "number": 27,
       "wordCount": 1098,
       "version": "1963826b6e815e73",
       "path": "books/the-conversation/chapters/african-glamour-the-bold-women-who-styled-wrote-and-read-drum-magazine-294183.json"
@@ -268,7 +323,7 @@
       "author": "Michael Jacobs, Professor of Political Economy, University of Sheffield",
       "published": "2026-11-19T12:21:46Z",
       "url": "https://theconversation.com/cop31-the-world-is-heading-for-climate-overshoot-the-un-summit-must-start-planning-for-what-comes-next-296769",
-      "number": 23,
+      "number": 28,
       "wordCount": 953,
       "version": "41daf80d5db2b926",
       "path": "books/the-conversation/chapters/cop31-the-world-is-heading-for-climate-overshoot-the-un-summit-must-start-296769.json"
@@ -279,7 +334,7 @@
       "author": "Christian Downie, Professor of Political Science, School of Regulation and Global Governance, Australian National University; William Kakenmaster, Postdoctoral Research Fellow in Regulation and Global Governance, Australian National University",
       "published": "2026-11-19T03:55:07Z",
       "url": "https://theconversation.com/fossil-fuel-lobbyists-are-trying-to-derail-climate-action-once-again-at-cop31-can-they-be-stopped-294668",
-      "number": 24,
+      "number": 29,
       "wordCount": 1073,
       "version": "21bfe46f8b9634d7",
       "path": "books/the-conversation/chapters/fossil-fuel-lobbyists-are-trying-to-derail-climate-action-once-again-at-c-294668.json"
@@ -290,65 +345,10 @@
       "author": "Tom Harper, Lecturer in International Relations, University of East London",
       "published": "2026-11-18T11:39:19Z",
       "url": "https://theconversation.com/beijing-has-three-priorities-at-the-shenzhen-summit-a-china-expert-explains-296734",
-      "number": 25,
+      "number": 30,
       "wordCount": 823,
       "version": "031660f067eb3b4f",
       "path": "books/the-conversation/chapters/beijing-has-three-priorities-at-the-shenzhen-summit-a-china-expert-explai-296734.json"
-    },
-    {
-      "id": "xi-trump-putin-summit-when-great-powers-want-to-call-all-the-shots-what-d-296811",
-      "title": "Xi-Trump-Putin summit: when great powers want to call all the shots, what does it mean for everyone else?",
-      "author": "Alexander Korolev, Associate Professor in Politics and International Relations, UNSW",
-      "published": "2026-11-18T03:25:58Z",
-      "url": "https://theconversation.com/xi-trump-putin-summit-when-great-powers-want-to-call-all-the-shots-what-does-it-mean-for-everyone-else-296811",
-      "number": 26,
-      "wordCount": 974,
-      "version": "d32ada0a12ac6d7b",
-      "path": "books/the-conversation/chapters/xi-trump-putin-summit-when-great-powers-want-to-call-all-the-shots-what-d-296811.json"
-    },
-    {
-      "id": "jensen-huang-scandal-illustrates-why-human-nature-is-cybersecuritys-weake-296763",
-      "title": "Jensen Huang scandal illustrates why human nature is cybersecurity’s weakest link",
-      "author": "Vanessa Bohns, Braunstein Family Professor and Chair of Organizational Behavior, Cornell University",
-      "published": "2026-11-17T19:53:14Z",
-      "url": "https://theconversation.com/jensen-huang-scandal-illustrates-why-human-nature-is-cybersecuritys-weakest-link-296763",
-      "number": 27,
-      "wordCount": 961,
-      "version": "2f15d6e2290d65f3",
-      "path": "books/the-conversation/chapters/jensen-huang-scandal-illustrates-why-human-nature-is-cybersecuritys-weake-296763.json"
-    },
-    {
-      "id": "fighting-in-yemen-has-made-crossing-the-bab-el-mandeb-even-more-dangerous-295106",
-      "title": "Fighting in Yemen has made crossing the Bab el-Mandeb even more dangerous – jeopardizing aid and refuge for millions",
-      "author": "Lauren Carruth, Associate Professor of International Service, American University School of International Service; Lahra Smith, Associate Professor of Political Science, Georgetown University",
-      "published": "2026-11-17T19:48:54Z",
-      "url": "https://theconversation.com/fighting-in-yemen-has-made-crossing-the-bab-el-mandeb-even-more-dangerous-jeopardizing-aid-and-refuge-for-millions-295106",
-      "number": 28,
-      "wordCount": 1070,
-      "version": "9278bffbbef8e8bf",
-      "path": "books/the-conversation/chapters/fighting-in-yemen-has-made-crossing-the-bab-el-mandeb-even-more-dangerous-295106.json"
-    },
-    {
-      "id": "an-atlas-of-vanished-places-how-climate-change-is-rewriting-the-books-on-296224",
-      "title": "An atlas of vanished places: how climate change is rewriting the books on our shelves",
-      "author": "César Pablo Domínguez Prieto, Catedrático de Literatura Comparada, Universidade de Santiago de Compostela; University of Glasgow",
-      "published": "2026-11-17T16:01:00Z",
-      "url": "https://theconversation.com/an-atlas-of-vanished-places-how-climate-change-is-rewriting-the-books-on-our-shelves-296224",
-      "number": 29,
-      "wordCount": 768,
-      "version": "f45cf8da89f40916",
-      "path": "books/the-conversation/chapters/an-atlas-of-vanished-places-how-climate-change-is-rewriting-the-books-on-296224.json"
-    },
-    {
-      "id": "bond-has-always-reflected-the-masculinity-of-his-time-robert-pattinsons-0-296807",
-      "title": "Bond has always reflected the masculinity of his time – Robert Pattinson’s 007 will need to embody a new era",
-      "author": "Monica Germanà, Reader in Gothic and Contemporary Studies, University of Westminster",
-      "published": "2026-11-17T15:48:23Z",
-      "url": "https://theconversation.com/bond-has-always-reflected-the-masculinity-of-his-time-robert-pattinsons-007-will-need-to-embody-a-new-era-296807",
-      "number": 30,
-      "wordCount": 760,
-      "version": "907ec48b4878d768",
-      "path": "books/the-conversation/chapters/bond-has-always-reflected-the-masculinity-of-his-time-robert-pattinsons-0-296807.json"
     }
   ]
 }

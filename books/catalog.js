@@ -174,9 +174,9 @@
       "recommendation": "New articles every day, written by university experts for general readers: current topics in natural, educated native English.",
       "sectionType": "article",
       "kind": "news",
-      "version": "875598874fe4db48",
-      "latestArticle": "2026-11-27T01:19:26Z",
-      "wordCount": 29037,
+      "version": "1015c8ac485f787f",
+      "latestArticle": "2026-11-30T16:15:55Z",
+      "wordCount": 30791,
       "sectionCount": 30,
       "manifestPath": "books/the-conversation/manifest.json"
     },
