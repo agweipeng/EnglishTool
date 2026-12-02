@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T18:46:32.306Z",
+  "generatedAt": "2026-12-02T01:44:08.273Z",
   "sources": {
     "anthropic": [
       {
@@ -37,6 +37,14 @@
     ],
     "openai": [
       {
+        "title": "OpenAI and AWS expand partnership at re:Invent Company Dec 1, 2026",
+        "url": "https://openai.com/index/openai-aws-reinvent-2026/"
+      },
+      {
+        "title": "People must remain in control of the future Company Nov 30, 2026",
+        "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+      },
+      {
         "title": "GPT-6 models demonstrate intrinsic protein-design capabilities Science Nov 24, 2026",
         "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/"
       },
@@ -59,14 +67,6 @@
       {
         "title": "How OpenAI’s Performance Factory keeps ChatGPT fast Engineering Nov 19, 2026",
         "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/"
-      },
-      {
-        "title": "The Silent Consensus Intelligence Age Nov 18, 2026",
-        "url": "https://openai.com/index/the-silent-consensus/"
-      },
-      {
-        "title": "Research acceleration: The jagged frontier Research Nov 18, 2026",
-        "url": "https://openai.com/index/research-acceleration-jagged-frontier/"
       }
     ],
     "google": [
@@ -108,79 +108,79 @@
         "name": "affaan-m/ECC",
         "url": "https://github.com/affaan-m/ECC",
         "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-        "stars": 313504,
+        "stars": 314594,
         "language": "JavaScript",
-        "updatedAt": "2026-11-30T04:56:54Z"
+        "updatedAt": "2026-12-01T22:33:12Z"
       },
       {
         "name": "NousResearch/hermes-agent",
         "url": "https://github.com/NousResearch/hermes-agent",
         "description": "The agent that grows with you",
-        "stars": 267232,
+        "stars": 267536,
         "language": "Python",
-        "updatedAt": "2026-11-30T18:34:49Z"
+        "updatedAt": "2026-12-02T01:43:29Z"
       },
       {
         "name": "firecrawl/firecrawl",
         "url": "https://github.com/firecrawl/firecrawl",
-        "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
-        "stars": 213600,
+        "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+        "stars": 214578,
         "language": "TypeScript",
-        "updatedAt": "2026-11-30T15:34:44Z"
+        "updatedAt": "2026-12-02T00:27:31Z"
       },
       {
         "name": "ollama/ollama",
         "url": "https://github.com/ollama/ollama",
         "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-        "stars": 188634,
+        "stars": 188771,
         "language": "Go",
-        "updatedAt": "2026-11-29T18:03:39Z"
+        "updatedAt": "2026-12-01T23:38:05Z"
       },
       {
         "name": "Significant-Gravitas/AutoGPT",
         "url": "https://github.com/Significant-Gravitas/AutoGPT",
         "description": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.",
-        "stars": 188233,
+        "stars": 188250,
         "language": "Python",
-        "updatedAt": "2026-11-30T18:45:36Z"
+        "updatedAt": "2026-12-02T01:43:04Z"
       },
       {
         "name": "f/prompts.chat",
         "url": "https://github.com/f/prompts.chat",
         "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-        "stars": 178956,
+        "stars": 179041,
         "language": "MDX",
-        "updatedAt": "2026-11-30T03:15:19Z"
+        "updatedAt": "2026-12-01T10:30:12Z"
       },
       {
         "name": "huggingface/transformers",
         "url": "https://github.com/huggingface/transformers",
         "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
-        "stars": 169435,
+        "stars": 169491,
         "language": "Python",
-        "updatedAt": "2026-11-30T18:44:04Z"
+        "updatedAt": "2026-12-02T01:32:49Z"
       },
       {
         "name": "langgenius/dify",
         "url": "https://github.com/langgenius/dify",
         "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-        "stars": 162170,
+        "stars": 162247,
         "language": "Python",
-        "updatedAt": "2026-11-30T15:36:15Z"
+        "updatedAt": "2026-12-02T01:42:16Z"
       },
       {
         "name": "open-webui/open-webui",
         "url": "https://github.com/open-webui/open-webui",
         "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-        "stars": 159891,
+        "stars": 160001,
         "language": "Svelte",
-        "updatedAt": "2026-11-30T18:41:12Z"
+        "updatedAt": "2026-12-02T00:36:31Z"
       },
       {
         "name": "Snailclimb/JavaGuide",
         "url": "https://github.com/Snailclimb/JavaGuide",
         "description": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
-        "stars": 159730,
+        "stars": 159749,
         "language": "JavaScript",
         "updatedAt": "2026-11-27T13:17:09Z"
       },
@@ -188,7 +188,7 @@
         "name": "Graphify-Labs/graphify",
         "url": "https://github.com/Graphify-Labs/graphify",
         "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-        "stars": 155368,
+        "stars": 155908,
         "language": "Python",
         "updatedAt": "2026-11-30T16:56:24Z"
       },
@@ -196,9 +196,9 @@
         "name": "langchain-ai/langchain",
         "url": "https://github.com/langchain-ai/langchain",
         "description": "The agent engineering platform.",
-        "stars": 150194,
+        "stars": 150259,
         "language": "Python",
-        "updatedAt": "2026-11-30T08:21:22Z"
+        "updatedAt": "2026-12-01T21:09:35Z"
       }
     ],
     "bbc": [
@@ -237,6 +237,18 @@
         "label": "SPY · S&P 500",
         "items": [
           {
+            "title": "S&P 500 futures are flat after stocks begin December on a positive note: Live updates",
+            "url": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html",
+            "publisher": "CNBC",
+            "date": "2026-12-02"
+          },
+          {
+            "title": "Warren Buffett was the best investor in history. He taught us all the wonders of the stock market",
+            "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-jim-cramer-tribute.html",
+            "publisher": "CNBC",
+            "date": "2026-12-02"
+          },
+          {
             "title": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
             "url": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
             "publisher": "CNBC",
@@ -261,22 +273,22 @@
         "label": "SMH · Chip stocks",
         "items": [
           {
-            "title": "This chip stock could grow revenue to $90 billion by 2031. I'm buying it on sale",
-            "url": "https://www.cnbc.com/2026/11/30/this-chip-stock-could-grow-revenue-to-90-billion-by-2031-im-buying-it-on-sale.html",
-            "publisher": "CNBC",
-            "date": "2026-11-30"
-          },
-          {
-            "title": "The U.S. shut a chip loophole. Could China’s AI momentum stall?",
-            "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
-            "publisher": "CNBC",
-            "date": "2026-11-30"
-          },
-          {
-            "title": "Nvidia’s Advanced AI Chips Are Being Used at Chinese Data Center Tied to Alice Huang",
-            "url": "https://gizmodo.com/nvidias-advanced-ai-chips-being-used-at-chinese-data-center-tied-to-alice-huang-2000846169",
+            "title": "Marco Rubio Wants a Probe into Whether Nvidia Chips Got Diverted to China",
+            "url": "https://gizmodo.com/marco-rubio-wants-a-probe-into-whether-nvidia-chips-got-diverted-to-china-2000847635",
             "publisher": "Gizmodo",
-            "date": "2026-11-27"
+            "date": "2026-12-01"
+          },
+          {
+            "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+            "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+            "publisher": "TechCrunch",
+            "date": "2026-12-01"
+          },
+          {
+            "title": "Huang defends China chip strategy, denies national security violations",
+            "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+            "publisher": "TechCrunch",
+            "date": "2026-12-01"
           }
         ]
       },
@@ -285,22 +297,22 @@
         "label": "NVDA · Nvidia",
         "items": [
           {
-            "title": "Democrats prepare to question Nvidia CEO over China chip affair | First Thing",
-            "url": "https://www.theguardian.com/us-news/2026/nov/30/first-thing-democrats-prepare-to-question-nvidia-ceo-over-china-chip-affair",
-            "publisher": "The Guardian",
-            "date": "2026-11-30"
-          },
-          {
-            "title": "Nvidia tightens chip controls with new hires and tracking requirements",
-            "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
-            "publisher": "TechCrunch",
-            "date": "2026-11-30"
-          },
-          {
-            "title": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
-            "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html",
+            "title": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out",
+            "url": "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html",
             "publisher": "CNBC",
-            "date": "2026-11-30"
+            "date": "2026-12-02"
+          },
+          {
+            "title": "Cerebras stock soars 17% on Nvidia AI inference partnership",
+            "url": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html",
+            "publisher": "CNBC",
+            "date": "2026-12-01"
+          },
+          {
+            "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
+            "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+            "publisher": "CNBC",
+            "date": "2026-12-01"
           }
         ]
       },
@@ -309,22 +321,22 @@
         "label": "GOOGL · Google",
         "items": [
           {
-            "title": "Google backtracks on controversial AI training policy",
-            "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-            "publisher": "TechCrunch",
-            "date": "2026-11-30"
+            "title": "Google will allow you to opt out of AI training without losing your search history",
+            "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+            "publisher": "The Verge",
+            "date": "2026-12-01"
           },
           {
-            "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
-            "url": "https://www.cnbc.com/2026/11/28/musk-says-google-wants-to-rent-more-computing-capacity-from-spacex.html",
-            "publisher": "CNBC",
-            "date": "2026-11-28"
+            "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+            "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+            "publisher": "The Verge",
+            "date": "2026-12-01"
           },
           {
-            "title": "Los Angeles schools block Google’s AI features, consider dropping tech giant’s products",
-            "url": "https://apnews.com/article/google-artificial-intelligence-schools-search-engine-lausd-762a613b11bd316384430112cc223ed1",
-            "publisher": "AP News",
-            "date": "2026-11-27"
+            "title": "Android’s December update can tap to share Google Photos and turn ASL into text",
+            "url": "https://www.theverge.com/tech/1048174/google-android-17-december-update-drop-sign-to-text-asl",
+            "publisher": "The Verge",
+            "date": "2026-12-01"
           }
         ]
       },
@@ -333,22 +345,22 @@
         "label": "AAPL · Apple",
         "items": [
           {
-            "title": "Apple Music’s Replay 2026 launches alongside new ‘Replay All Time’ dashboard",
-            "url": "https://techcrunch.com/2026/11/30/apple-musics-replay-2026-launches-alongside-new-replay-all-time-dashboard/",
+            "title": "You can now use Claude by talking to your Apple Watch",
+            "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
             "publisher": "TechCrunch",
-            "date": "2026-11-30"
+            "date": "2026-12-01"
           },
           {
-            "title": "Apple strikes deals with news publishers to make Siri AI more useful",
-            "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
-            "publisher": "TechCrunch",
-            "date": "2026-11-30"
-          },
-          {
-            "title": "Apple Announces 5 (RED) Products to Help Fight AIDS",
-            "url": "https://gizmodo.com/apple-red-collection-2026-world-aids-day-global-fund-2000846747",
+            "title": "Spyware From an Italian Surveillance Firm Sat on Apple’s App Store for Months",
+            "url": "https://gizmodo.com/spyware-from-an-italian-surveillance-firm-sat-on-apples-app-store-for-months-2000847468",
             "publisher": "Gizmodo",
-            "date": "2026-11-30"
+            "date": "2026-12-01"
+          },
+          {
+            "title": "Google fixes Authenticator bug that locked iPhone users out of their accounts",
+            "url": "https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/",
+            "publisher": "TechCrunch",
+            "date": "2026-12-01"
           }
         ]
       },
@@ -357,56 +369,43 @@
         "label": "META · Meta",
         "items": [
           {
-            "title": "I’ve joined the Muse mafia: but Meta’s new AI assistant is basically a protection racket | Emily Bell",
-            "url": "https://www.theguardian.com/commentisfree/2026/nov/29/muse-mafia-meta-new-ai-assistant-protection-racket",
-            "publisher": "The Guardian",
-            "date": "2026-11-29"
+            "title": "Meta is launching a new app to help you find local events",
+            "url": "https://www.theverge.com/tech/1048365/meta-irl-local-events-app",
+            "publisher": "The Verge",
+            "date": "2026-12-01"
           },
           {
-            "title": "Meta whistleblower calls on Burnham to go further with ban on NDAs",
-            "url": "https://www.theguardian.com/technology/2026/nov/27/meta-whistleblower-sarah-wynn-williams-calls-on-burnham-to-go-further-with-ban-on-non-disclosure-agreements",
-            "publisher": "The Guardian",
-            "date": "2026-11-27"
-          },
-          {
-            "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
-            "url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
+            "title": "Meta’s Muse Charm is officially on sale",
+            "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
             "publisher": "TechCrunch",
-            "date": "2026-11-25"
+            "date": "2026-12-01"
+          },
+          {
+            "title": "Meta’s Muse Charm will cost $299 as company tests whether consumers want AI hardware",
+            "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
+            "publisher": "CNBC",
+            "date": "2026-12-01"
           }
         ]
       },
       {
         "key": "GROK",
         "label": "Grok · xAI",
-        "items": [
-          {
-            "title": "The latest on Grok’s gross AI deepfakes problem",
-            "url": "https://www.theverge.com/news/859715/x-grok-ai-deepfakes",
-            "publisher": "The Verge",
-            "date": "2026-11-23"
-          },
-          {
-            "title": "Oregon and Virginia sue SpaceX over Grok’s porn deepfakes",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1040255/x-grok-ai-deepfakes-oregon-virginia-lawsuit",
-            "publisher": "The Verge",
-            "date": "2026-11-23"
-          },
-          {
-            "title": "SpaceX sued by Oregon and Virginia over AI deepfake porn, Grok safety claims",
-            "url": "https://www.cnbc.com/2026/11/23/oregon-virginia-spacex-grok-deepfake-lawsuits.html",
-            "publisher": "CNBC",
-            "date": "2026-11-23"
-          }
-        ]
+        "items": []
       }
     ],
     "china": [
       {
-        "title": "Kim Jong Un to visit China, says state media",
+        "title": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
         "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo",
         "publisher": "BBC",
-        "date": "2026-11-30"
+        "date": "2026-12-01"
+      },
+      {
+        "title": "US issues rare warning over risks of doing business in China",
+        "url": "https://www.bbc.co.uk/news/articles/cm8x012rged9o",
+        "publisher": "BBC",
+        "date": "2026-12-01"
       },
       {
         "title": "Blaze at Hong Kong warehouse triggers probe and inspections",
@@ -419,12 +418,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cme3d4y094x7o",
         "publisher": "BBC",
         "date": "2026-11-27"
-      },
-      {
-        "title": "US announces new tariffs on host of countries including China",
-        "url": "https://www.bbc.co.uk/news/articles/c893r9ke5p97o",
-        "publisher": "BBC",
-        "date": "2026-11-26"
       },
       {
         "title": "A renovation was meant to improve these Hong Kong homes - it ended in a blaze that killed 168",
@@ -443,12 +436,6 @@
         "url": "https://www.bbc.co.uk/news/articles/c63rgpy50x98o",
         "publisher": "BBC",
         "date": "2026-11-24"
-      },
-      {
-        "title": "Analysis: Trilateral summit high on spectacle, short on substance",
-        "url": "https://www.bbc.co.uk/news/articles/cwn70vrjlg8ro",
-        "publisher": "BBC",
-        "date": "2026-11-19"
       }
     ]
   }
