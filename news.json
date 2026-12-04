@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T06:40:18.990Z",
+  "generatedAt": "2026-12-04T14:31:46.845Z",
   "sources": {
     "anthropic": [
       {
@@ -41,6 +41,10 @@
         "url": "https://openai.com/news/safety-alignment/"
       },
       {
+        "title": "How we measure alignment Safety and Alignment Dec 3, 2026",
+        "url": "https://openai.com/index/how-we-measure-alignment/"
+      },
+      {
         "title": "The demand for frontier intelligence Research Dec 2, 2026",
         "url": "https://openai.com/index/the-demand-for-frontier-intelligence/"
       },
@@ -63,10 +67,6 @@
       {
         "title": "People must remain in control of the future Company Nov 30, 2026",
         "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
-      },
-      {
-        "title": "GPT-6 models demonstrate intrinsic protein-design capabilities Science Nov 24, 2026",
-        "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/"
       }
     ],
     "google": [
@@ -108,7 +108,7 @@
         "name": "affaan-m/ECC",
         "url": "https://github.com/affaan-m/ECC",
         "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-        "stars": 315466,
+        "stars": 316319,
         "language": "JavaScript",
         "updatedAt": "2026-12-01T22:33:12Z"
       },
@@ -116,92 +116,99 @@
         "name": "NousResearch/hermes-agent",
         "url": "https://github.com/NousResearch/hermes-agent",
         "description": "The agent that grows with you",
-        "stars": 267875,
+        "stars": 268251,
         "language": "Python",
-        "updatedAt": "2026-12-03T06:24:40Z"
+        "updatedAt": "2026-12-04T14:28:39Z"
       },
       {
         "name": "firecrawl/firecrawl",
         "url": "https://github.com/firecrawl/firecrawl",
         "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-        "stars": 215648,
+        "stars": 216706,
         "language": "TypeScript",
-        "updatedAt": "2026-12-02T15:41:06Z"
+        "updatedAt": "2026-12-04T11:28:07Z"
       },
       {
         "name": "ollama/ollama",
         "url": "https://github.com/ollama/ollama",
         "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-        "stars": 188936,
+        "stars": 189106,
         "language": "Go",
-        "updatedAt": "2026-12-03T05:22:29Z"
+        "updatedAt": "2026-12-04T09:48:48Z"
       },
       {
         "name": "Significant-Gravitas/AutoGPT",
         "url": "https://github.com/Significant-Gravitas/AutoGPT",
-        "description": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.",
-        "stars": 188252,
+        "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+        "stars": 188276,
         "language": "Python",
-        "updatedAt": "2026-12-03T06:38:52Z"
+        "updatedAt": "2026-12-04T14:29:24Z"
       },
       {
         "name": "f/prompts.chat",
         "url": "https://github.com/f/prompts.chat",
         "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-        "stars": 179148,
+        "stars": 179256,
         "language": "MDX",
-        "updatedAt": "2026-12-02T17:31:04Z"
+        "updatedAt": "2026-12-04T09:49:48Z"
       },
       {
         "name": "huggingface/transformers",
         "url": "https://github.com/huggingface/transformers",
         "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
-        "stars": 169556,
+        "stars": 169624,
         "language": "Python",
-        "updatedAt": "2026-12-03T06:34:48Z"
+        "updatedAt": "2026-12-04T14:26:54Z"
       },
       {
         "name": "langgenius/dify",
         "url": "https://github.com/langgenius/dify",
         "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-        "stars": 162328,
+        "stars": 162416,
         "language": "Python",
-        "updatedAt": "2026-12-03T06:36:48Z"
+        "updatedAt": "2026-12-04T11:44:05Z"
       },
       {
         "name": "open-webui/open-webui",
         "url": "https://github.com/open-webui/open-webui",
         "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-        "stars": 160103,
+        "stars": 160217,
         "language": "Svelte",
-        "updatedAt": "2026-12-03T02:01:11Z"
-      },
-      {
-        "name": "Snailclimb/JavaGuide",
-        "url": "https://github.com/Snailclimb/JavaGuide",
-        "description": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
-        "stars": 159776,
-        "language": "JavaScript",
-        "updatedAt": "2026-11-27T13:17:09Z"
+        "updatedAt": "2026-12-04T04:26:54Z"
       },
       {
         "name": "Graphify-Labs/graphify",
         "url": "https://github.com/Graphify-Labs/graphify",
         "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-        "stars": 156391,
+        "stars": 156940,
         "language": "Python",
-        "updatedAt": "2026-12-02T12:21:13Z"
+        "updatedAt": "2026-12-03T21:34:32Z"
       },
       {
         "name": "langchain-ai/langchain",
         "url": "https://github.com/langchain-ai/langchain",
         "description": "The agent engineering platform.",
-        "stars": 150324,
+        "stars": 150386,
         "language": "Python",
-        "updatedAt": "2026-12-03T03:21:52Z"
+        "updatedAt": "2026-12-04T08:32:53Z"
+      },
+      {
+        "name": "Shubhamsaboo/awesome-llm-apps",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+        "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
+        "stars": 146851,
+        "language": "Python",
+        "updatedAt": "2026-12-04T07:23:31Z"
       }
     ],
     "bbc": [
+      {
+        "title": "Is ignoring someone ever OK?",
+        "url": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261203",
+        "date": "2026-12-03",
+        "description": "Have you ever been ghosted?",
+        "audioUrl": "https://downloads.bbc.co.uk/learningenglish/features/6min/261203_6_minute_english_is_ignoring_someone_ever_ok_download.mp3"
+      },
       {
         "title": "Is Gen Z getting less intelligent?",
         "url": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261126",
@@ -237,22 +244,10 @@
         "label": "SPY · S&P 500",
         "items": [
           {
-            "title": "Stock futures mixed after Dow extends gains for a seventh day: Live updates",
-            "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
-            "publisher": "CNBC",
-            "date": "2026-12-03"
-          },
-          {
             "title": "Macy's stock drops 15% as guidance underwhelms Wall Street",
             "url": "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html",
             "publisher": "CNBC",
             "date": "2026-12-02"
-          },
-          {
-            "title": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
-            "url": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
-            "publisher": "CNBC",
-            "date": "2026-11-27"
           }
         ]
       },
@@ -261,10 +256,10 @@
         "label": "QQQ · Nasdaq",
         "items": [
           {
-            "title": "CNBC and Nasdaq Renew Partnership Across Programming and Events",
-            "url": "https://www.cnbc.com/2026/12/02/cnbc-and-nasdaq-renew-partnership-across-programming-and-events-.html",
+            "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
+            "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
             "publisher": "CNBC",
-            "date": "2026-12-02"
+            "date": "2026-12-04"
           }
         ]
       },
@@ -273,22 +268,22 @@
         "label": "SMH · Chip stocks",
         "items": [
           {
-            "title": "'I did not believe Megaspeed was diverting chips to China,' Jensen Huang says ahead of public hearing",
-            "url": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html",
+            "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+            "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
             "publisher": "CNBC",
+            "date": "2026-12-04"
+          },
+          {
+            "title": "Nvidia's Huang says chips were smuggled to China in Senate committee grilling",
+            "url": "https://www.bbc.com/news/articles/cmrrgn7k29wdo",
+            "publisher": "BBC",
+            "date": "2026-12-04"
+          },
+          {
+            "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+            "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+            "publisher": "TechCrunch",
             "date": "2026-12-03"
-          },
-          {
-            "title": "Smuggling, leasing and stockpiling: how China sneaks in banned AI chips – and why it still needs them",
-            "url": "https://www.theguardian.com/world/2026/dec/02/how-china-smuggles-in-banned-ai-chips-nvidia-us-export-controls",
-            "publisher": "The Guardian",
-            "date": "2026-12-02"
-          },
-          {
-            "title": "Nvidia not under investigation for illegal chip sales, Blanche says as general counsel testifies",
-            "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
-            "publisher": "CNBC",
-            "date": "2026-12-02"
           }
         ]
       },
@@ -297,22 +292,22 @@
         "label": "NVDA · Nvidia",
         "items": [
           {
-            "title": "US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing",
-            "url": "https://www.bbc.com/news/articles/cw1l0r63np6qo",
-            "publisher": "BBC",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "US lawmakers say Nvidia’s top lawyer ‘absolutely’ contradicted Huang in closed-door testimony",
-            "url": "https://www.theguardian.com/technology/2026/dec/02/nvidia-tim-teter-jenson-huang",
-            "publisher": "The Guardian",
-            "date": "2026-12-03"
-          },
-          {
-            "title": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
-            "url": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
+            "title": "Stocks making the biggest moves premarket: CoreWeave, Arm, Nvidia & more",
+            "url": "https://www.cnbc.com/2026/12/04/stocks-moving-the-most-today-live-updates.html",
             "publisher": "CNBC",
-            "date": "2026-12-03"
+            "date": "2026-12-04"
+          },
+          {
+            "title": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
+            "url": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
+            "publisher": "CNBC",
+            "date": "2026-12-04"
+          },
+          {
+            "title": "Here are Friday's biggest analyst calls: SpaceX, Nvidia, Apple, Tesla, Ford, Monster, Biogen & more",
+            "url": "https://www.cnbc.com/2026/12/04/friday-biggest-analyst-calls-like-spacex-ford.html",
+            "publisher": "CNBC",
+            "date": "2026-12-04"
           }
         ]
       },
@@ -321,22 +316,22 @@
         "label": "GOOGL · Google",
         "items": [
           {
-            "title": "Google Meet’s new ‘Capturing’ badge shows a call is being recorded",
-            "url": "https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed",
+            "title": "Google will allow you to opt out of AI training without losing your search history",
+            "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
             "publisher": "The Verge",
-            "date": "2026-12-02"
+            "date": "2026-12-01"
           },
           {
-            "title": "Google to invest $17 billion in new Georgia data center campus",
-            "url": "https://www.cnbc.com/2026/12/02/google-to-invest-17-billion-in-new-georgia-data-center-campus.html",
-            "publisher": "CNBC",
-            "date": "2026-12-02"
+            "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+            "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+            "publisher": "The Verge",
+            "date": "2026-12-01"
           },
           {
-            "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-            "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-            "publisher": "The Verge",
-            "date": "2026-12-02"
+            "title": "Google Changes AI Training Policy After Privacy Backlash",
+            "url": "https://gizmodo.com/google-will-stop-holding-your-search-history-hostage-to-ai-training-2000846953",
+            "publisher": "Gizmodo",
+            "date": "2026-11-30"
           }
         ]
       },
@@ -345,22 +340,22 @@
         "label": "AAPL · Apple",
         "items": [
           {
+            "title": "Apple’s iPhone App of the Year is a playful camera app that shuns AI",
+            "url": "https://techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai/",
+            "publisher": "TechCrunch",
+            "date": "2026-12-03"
+          },
+          {
+            "title": "Apple was one of Warren Buffett's best investments. Here's what made it special",
+            "url": "https://www.cnbc.com/2026/12/03/warren-buffett-apple-investment.html",
+            "publisher": "CNBC",
+            "date": "2026-12-03"
+          },
+          {
             "title": "The iPhone Duo might have more hinge issues",
             "url": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs",
             "publisher": "The Verge",
             "date": "2026-12-02"
-          },
-          {
-            "title": "You can now use Claude by talking to your Apple Watch",
-            "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-            "publisher": "TechCrunch",
-            "date": "2026-12-01"
-          },
-          {
-            "title": "Apple Music’s Replay 2026 launches alongside new ‘Replay All Time’ dashboard",
-            "url": "https://techcrunch.com/2026/11/30/apple-musics-replay-2026-launches-alongside-new-replay-all-time-dashboard/",
-            "publisher": "TechCrunch",
-            "date": "2026-11-30"
           }
         ]
       },
@@ -397,11 +392,35 @@
             "url": "https://gizmodo.com/openai-and-grok-build-formerly-cursor-can-be-friends-again-2000848432",
             "publisher": "Gizmodo",
             "date": "2026-12-03"
+          },
+          {
+            "title": "SpaceX rebrands Cursor to ‘Grok Build.’",
+            "url": "https://www.theverge.com/science/1048539/spacex-rebrands-cursor-to-grok-build",
+            "publisher": "The Verge",
+            "date": "2026-12-02"
           }
         ]
       }
     ],
     "china": [
+      {
+        "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+        "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
+        "publisher": "BBC",
+        "date": "2026-12-04"
+      },
+      {
+        "title": "China seeks to regulate relationships between humans and robots",
+        "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o",
+        "publisher": "BBC",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "'Bossy CEOs' and time travel: China cracks down on microdrama tropes as industry booms",
+        "url": "https://www.bbc.co.uk/news/articles/cr5y1v37jnz0o",
+        "publisher": "BBC",
+        "date": "2026-12-03"
+      },
       {
         "title": "China tested a new space-based weapon, Pentagon says",
         "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do",
@@ -427,28 +446,10 @@
         "date": "2026-12-02"
       },
       {
-        "title": "US issues rare warning over risks of doing business in China",
-        "url": "https://www.bbc.co.uk/news/articles/cm8x012rged9o",
-        "publisher": "BBC",
-        "date": "2026-12-01"
-      },
-      {
-        "title": "Blaze at Hong Kong warehouse triggers probe and inspections",
-        "url": "https://www.bbc.co.uk/news/articles/cwe9kdn0g3mro",
-        "publisher": "BBC",
-        "date": "2026-11-30"
-      },
-      {
         "title": "A renovation was meant to improve these Hong Kong homes - it ended in a blaze that killed 168",
         "url": "https://www.bbc.co.uk/news/articles/cqx2wrkyrdn8o",
         "publisher": "BBC",
         "date": "2026-11-25"
-      },
-      {
-        "title": "What Jensen Huang's return teaches China's Xi about Trump",
-        "url": "https://www.bbc.co.uk/news/articles/c63rgpy50x98o",
-        "publisher": "BBC",
-        "date": "2026-11-24"
       }
     ]
   }
