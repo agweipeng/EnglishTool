@@ -1,14 +1,10 @@
 {
-  "generatedAt": "2026-12-05T15:23:31.094Z",
+  "generatedAt": "2026-12-06T15:26:25.578Z",
   "sources": {
     "anthropic": [
       {
-        "title": "Investing in the public benefit We’re committing a portion of Anthropic’s shares to the Anthropic…",
-        "url": "https://www.anthropic.com/news/public-benefit-fund"
-      },
-      {
-        "title": "Anthropic files S-1 with the SEC for proposed initial public offering Today, Anthropic, PBC filed a…",
-        "url": "https://www.anthropic.com/news/s1-sec"
+        "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography We're publishing a…",
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography"
       },
       {
         "title": "Joint statement on transition to post-quantum cryptography",
@@ -33,12 +29,20 @@
       {
         "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
         "url": "https://www.anthropic.com/news/expanding-partnership-gsa"
+      },
+      {
+        "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
+        "url": "https://www.anthropic.com/news/s1-sec"
       }
     ],
     "openai": [
       {
         "title": "Safety and Alignment",
         "url": "https://openai.com/news/safety-alignment/"
+      },
+      {
+        "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography Security Dec 5, 2026",
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
       },
       {
         "title": "How we measure alignment Safety and Alignment Dec 3, 2026",
@@ -63,10 +67,6 @@
       {
         "title": "OpenAI and AWS expand partnership at re:Invent Company Dec 1, 2026",
         "url": "https://openai.com/index/openai-aws-reinvent-2026/"
-      },
-      {
-        "title": "People must remain in control of the future Company Nov 30, 2026",
-        "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
       }
     ],
     "google": [
@@ -108,7 +108,7 @@
         "name": "affaan-m/ECC",
         "url": "https://github.com/affaan-m/ECC",
         "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-        "stars": 316894,
+        "stars": 317476,
         "language": "JavaScript",
         "updatedAt": "2026-12-01T22:33:12Z"
       },
@@ -116,23 +116,23 @@
         "name": "NousResearch/hermes-agent",
         "url": "https://github.com/NousResearch/hermes-agent",
         "description": "The agent that grows with you",
-        "stars": 268487,
+        "stars": 268701,
         "language": "Python",
-        "updatedAt": "2026-12-05T15:15:15Z"
+        "updatedAt": "2026-12-06T15:01:15Z"
       },
       {
         "name": "firecrawl/firecrawl",
         "url": "https://github.com/firecrawl/firecrawl",
         "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-        "stars": 217077,
+        "stars": 217464,
         "language": "TypeScript",
-        "updatedAt": "2026-12-05T13:02:39Z"
+        "updatedAt": "2026-12-05T19:57:41Z"
       },
       {
         "name": "ollama/ollama",
         "url": "https://github.com/ollama/ollama",
         "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-        "stars": 189211,
+        "stars": 189350,
         "language": "Go",
         "updatedAt": "2026-12-05T03:00:09Z"
       },
@@ -140,47 +140,47 @@
         "name": "Significant-Gravitas/AutoGPT",
         "url": "https://github.com/Significant-Gravitas/AutoGPT",
         "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-        "stars": 188288,
+        "stars": 188306,
         "language": "Python",
-        "updatedAt": "2026-12-05T15:17:52Z"
+        "updatedAt": "2026-12-06T15:23:47Z"
       },
       {
         "name": "f/prompts.chat",
         "url": "https://github.com/f/prompts.chat",
         "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-        "stars": 179316,
+        "stars": 179355,
         "language": "MDX",
-        "updatedAt": "2026-12-05T07:14:18Z"
+        "updatedAt": "2026-12-06T07:14:06Z"
       },
       {
         "name": "huggingface/transformers",
         "url": "https://github.com/huggingface/transformers",
         "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
-        "stars": 169647,
+        "stars": 169686,
         "language": "Python",
-        "updatedAt": "2026-12-05T13:45:39Z"
+        "updatedAt": "2026-12-06T01:29:48Z"
       },
       {
         "name": "langgenius/dify",
         "url": "https://github.com/langgenius/dify",
         "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-        "stars": 162458,
+        "stars": 162513,
         "language": "Python",
-        "updatedAt": "2026-12-05T14:28:14Z"
+        "updatedAt": "2026-12-06T15:07:48Z"
       },
       {
         "name": "open-webui/open-webui",
         "url": "https://github.com/open-webui/open-webui",
         "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-        "stars": 160292,
+        "stars": 160358,
         "language": "Svelte",
-        "updatedAt": "2026-12-05T05:14:34Z"
+        "updatedAt": "2026-12-06T09:06:18Z"
       },
       {
         "name": "Snailclimb/JavaGuide",
         "url": "https://github.com/Snailclimb/JavaGuide",
         "description": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
-        "stars": 159788,
+        "stars": 159805,
         "language": "JavaScript",
         "updatedAt": "2026-12-05T07:39:30Z"
       },
@@ -188,17 +188,17 @@
         "name": "Graphify-Labs/graphify",
         "url": "https://github.com/Graphify-Labs/graphify",
         "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-        "stars": 157314,
+        "stars": 157669,
         "language": "Python",
-        "updatedAt": "2026-12-03T21:34:32Z"
+        "updatedAt": "2026-12-06T12:16:56Z"
       },
       {
         "name": "langchain-ai/langchain",
         "url": "https://github.com/langchain-ai/langchain",
         "description": "The agent engineering platform.",
-        "stars": 150412,
+        "stars": 150447,
         "language": "Python",
-        "updatedAt": "2026-12-05T08:35:12Z"
+        "updatedAt": "2026-12-06T08:50:57Z"
       }
     ],
     "bbc": [
@@ -229,13 +229,6 @@
         "date": "2026-11-19",
         "description": "What's the last plastic thing you used?",
         "audioUrl": "https://downloads.bbc.co.uk/learningenglish/features/6min/261119_6_minute_english_are_microplastics_harming_us_download.mp3"
-      },
-      {
-        "title": "Could vaccines cure cancer?",
-        "url": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261105",
-        "date": "2026-11-05",
-        "description": "Can we train our own immune system to fight certain types of cancer?",
-        "audioUrl": "https://downloads.bbc.co.uk/learningenglish/features/6min/261105_6min_could_vaccines_cure_cancer_download.mp3"
       }
     ],
     "markets": [
@@ -255,12 +248,6 @@
         "key": "QQQ",
         "label": "QQQ · Nasdaq",
         "items": [
-          {
-            "title": "Dow drops nearly 400 points, Nasdaq loses 2% as Nvidia leads tech sell-off",
-            "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
-            "publisher": "CNBC",
-            "date": "2026-12-04"
-          },
           {
             "title": "Fears over OpenAI's revenue target weighs on Nasdaq futures",
             "url": "https://www.cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html",
@@ -304,6 +291,12 @@
         "label": "NVDA · Nvidia",
         "items": [
           {
+            "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
+            "url": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
+            "publisher": "CNBC",
+            "date": "2026-12-05"
+          },
+          {
             "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
             "url": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
             "publisher": "CNBC",
@@ -313,12 +306,6 @@
             "title": "Huang transcript shows Nvidia CEO unaware of key company details, unsure why Megaspeed was blacklisted",
             "url": "https://www.cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html",
             "publisher": "CNBC",
-            "date": "2026-12-05"
-          },
-          {
-            "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-            "url": "https://www.bbc.com/news/articles/cm4gn0k3yl1do",
-            "publisher": "BBC",
             "date": "2026-12-05"
           }
         ]
