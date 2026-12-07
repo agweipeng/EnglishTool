@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T15:26:25.578Z",
+  "generatedAt": "2026-12-07T18:50:59.953Z",
   "sources": {
     "anthropic": [
       {
@@ -108,79 +108,79 @@
         "name": "affaan-m/ECC",
         "url": "https://github.com/affaan-m/ECC",
         "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-        "stars": 317476,
+        "stars": 318271,
         "language": "JavaScript",
-        "updatedAt": "2026-12-01T22:33:12Z"
+        "updatedAt": "2026-12-07T04:56:18Z"
       },
       {
         "name": "NousResearch/hermes-agent",
         "url": "https://github.com/NousResearch/hermes-agent",
         "description": "The agent that grows with you",
-        "stars": 268701,
+        "stars": 268969,
         "language": "Python",
-        "updatedAt": "2026-12-06T15:01:15Z"
+        "updatedAt": "2026-12-07T18:50:31Z"
       },
       {
         "name": "firecrawl/firecrawl",
         "url": "https://github.com/firecrawl/firecrawl",
         "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-        "stars": 217464,
+        "stars": 217932,
         "language": "TypeScript",
-        "updatedAt": "2026-12-05T19:57:41Z"
+        "updatedAt": "2026-12-07T18:36:13Z"
       },
       {
         "name": "ollama/ollama",
         "url": "https://github.com/ollama/ollama",
         "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-        "stars": 189350,
+        "stars": 189489,
         "language": "Go",
-        "updatedAt": "2026-12-05T03:00:09Z"
+        "updatedAt": "2026-12-07T18:17:58Z"
       },
       {
         "name": "Significant-Gravitas/AutoGPT",
         "url": "https://github.com/Significant-Gravitas/AutoGPT",
         "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-        "stars": 188306,
+        "stars": 188334,
         "language": "Python",
-        "updatedAt": "2026-12-06T15:23:47Z"
+        "updatedAt": "2026-12-07T18:46:37Z"
       },
       {
         "name": "f/prompts.chat",
         "url": "https://github.com/f/prompts.chat",
         "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-        "stars": 179355,
+        "stars": 179427,
         "language": "MDX",
-        "updatedAt": "2026-12-06T07:14:06Z"
+        "updatedAt": "2026-12-07T07:01:52Z"
       },
       {
         "name": "huggingface/transformers",
         "url": "https://github.com/huggingface/transformers",
         "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
-        "stars": 169686,
+        "stars": 169699,
         "language": "Python",
-        "updatedAt": "2026-12-06T01:29:48Z"
+        "updatedAt": "2026-12-07T18:40:41Z"
       },
       {
         "name": "langgenius/dify",
         "url": "https://github.com/langgenius/dify",
         "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-        "stars": 162513,
+        "stars": 162584,
         "language": "Python",
-        "updatedAt": "2026-12-06T15:07:48Z"
+        "updatedAt": "2026-12-07T16:39:13Z"
       },
       {
         "name": "open-webui/open-webui",
         "url": "https://github.com/open-webui/open-webui",
         "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-        "stars": 160358,
+        "stars": 160463,
         "language": "Svelte",
-        "updatedAt": "2026-12-06T09:06:18Z"
+        "updatedAt": "2026-12-07T18:49:43Z"
       },
       {
         "name": "Snailclimb/JavaGuide",
         "url": "https://github.com/Snailclimb/JavaGuide",
         "description": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
-        "stars": 159805,
+        "stars": 159813,
         "language": "JavaScript",
         "updatedAt": "2026-12-05T07:39:30Z"
       },
@@ -188,7 +188,7 @@
         "name": "Graphify-Labs/graphify",
         "url": "https://github.com/Graphify-Labs/graphify",
         "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-        "stars": 157669,
+        "stars": 158118,
         "language": "Python",
         "updatedAt": "2026-12-06T12:16:56Z"
       },
@@ -196,9 +196,9 @@
         "name": "langchain-ai/langchain",
         "url": "https://github.com/langchain-ai/langchain",
         "description": "The agent engineering platform.",
-        "stars": 150447,
+        "stars": 150479,
         "language": "Python",
-        "updatedAt": "2026-12-06T08:50:57Z"
+        "updatedAt": "2026-12-07T18:36:11Z"
       }
     ],
     "bbc": [
@@ -267,12 +267,6 @@
         "label": "SMH · Chip stocks",
         "items": [
           {
-            "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
-            "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
-            "publisher": "CNBC",
-            "date": "2026-12-04"
-          },
-          {
             "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
             "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
             "publisher": "CNBC",
@@ -283,6 +277,12 @@
             "url": "https://www.cnbc.com/2026/12/04/nvidia-broadcom-micron-profit-growth.html",
             "publisher": "CNBC",
             "date": "2026-12-04"
+          },
+          {
+            "title": "Nvidia's Huang says chips were smuggled to China in Senate committee grilling",
+            "url": "https://www.bbc.com/news/articles/cmrrgn7k29wdo",
+            "publisher": "BBC",
+            "date": "2026-12-04"
           }
         ]
       },
@@ -291,22 +291,22 @@
         "label": "NVDA · Nvidia",
         "items": [
           {
-            "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
-            "url": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
+            "title": "Stocks fall as Tesla and SpaceX scrap merger talks, Nvidia pressured again: Live updates",
+            "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html",
             "publisher": "CNBC",
-            "date": "2026-12-05"
+            "date": "2026-12-07"
           },
           {
-            "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
-            "url": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
+            "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
+            "url": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html",
             "publisher": "CNBC",
-            "date": "2026-12-05"
+            "date": "2026-12-07"
           },
           {
-            "title": "Huang transcript shows Nvidia CEO unaware of key company details, unsure why Megaspeed was blacklisted",
-            "url": "https://www.cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html",
+            "title": "Tech trade volatility: Nvidia falls, bitcoin bounces after nearing three-year low",
+            "url": "https://www.cnbc.com/2026/12/07/tech-trade-volatility-nvidia-falls-bitcoin-bounces-after-nearing-three-year-low.html",
             "publisher": "CNBC",
-            "date": "2026-12-05"
+            "date": "2026-12-07"
           }
         ]
       },
@@ -315,9 +315,9 @@
         "label": "GOOGL · Google",
         "items": [
           {
-            "title": "US parents sue Google to ‘eliminate’ Gemini AI technology from schools | US news",
-            "url": "https://www.theguardian.com/us-news/2026/dec/01/parents-sue-google-ai-schools",
-            "publisher": "The Guardian",
+            "title": "Google faces lawsuit from parents over AI in schools",
+            "url": "https://apnews.com/article/google-schools-ai-lawsuit-lausd-a3b8f1b853c318cfc2d34a5c29cb77ae",
+            "publisher": "AP News",
             "date": "2026-12-02"
           },
           {
@@ -339,6 +339,12 @@
         "label": "AAPL · Apple",
         "items": [
           {
+            "title": "Apple could build an App Store for AI agents",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+            "publisher": "The Verge",
+            "date": "2026-12-06"
+          },
+          {
             "title": "Apple was one of Warren Buffett's best investments. Here's what made it special",
             "url": "https://www.cnbc.com/2026/12/03/warren-buffett-apple-investment.html",
             "publisher": "CNBC",
@@ -349,12 +355,6 @@
             "url": "https://gizmodo.com/remember-those-cracking-iphone-duo-screens-apple-is-reportedly-having-a-hard-time-repairing-them-2000848415",
             "publisher": "Gizmodo",
             "date": "2026-12-03"
-          },
-          {
-            "title": "The iPhone Duo might have more hinge issues",
-            "url": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs",
-            "publisher": "The Verge",
-            "date": "2026-12-02"
           }
         ]
       },
@@ -362,6 +362,12 @@
         "key": "META",
         "label": "META · Meta",
         "items": [
+          {
+            "title": "More than 1.5m Meta accounts removed in first year of Australia’s under-16s social media ban, company says",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/06/more-than-15m-meta-accounts-removed-in-first-year-of-under-16s-social-media-ban-company-says",
+            "publisher": "The Guardian",
+            "date": "2026-12-06"
+          },
           {
             "title": "EU accuses Meta of failing to protect users of its sites from scam ads",
             "url": "https://www.theguardian.com/technology/2026/dec/03/eu-accuses-meta-failing-to-protect-facebook-instagram-users-scam-ads",
@@ -372,12 +378,6 @@
             "title": "Meta is launching a new app to help you find local events",
             "url": "https://www.theverge.com/tech/1048365/meta-irl-local-events-app",
             "publisher": "The Verge",
-            "date": "2026-12-01"
-          },
-          {
-            "title": "Meta’s Muse Charm is officially on sale",
-            "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
-            "publisher": "TechCrunch",
             "date": "2026-12-01"
           }
         ]
