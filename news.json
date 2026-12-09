@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T17:54:57.212Z",
+  "generatedAt": "2026-12-09T20:17:42.152Z",
   "sources": {
     "anthropic": [
       {
@@ -41,6 +41,18 @@
         "url": "https://openai.com/news/safety-alignment/"
       },
       {
+        "title": "Preventing violence-related harm in ChatGPT Safety and Alignment Dec 9, 2026",
+        "url": "https://openai.com/index/violence-interventions-in-chatgpt/"
+      },
+      {
+        "title": "How Mazda and OpenAI are rethinking automotive design with Astra AI Adoption Dec 9, 2026",
+        "url": "https://openai.com/index/mazda-openai-automotive-design-astra/"
+      },
+      {
+        "title": "Scaling a coordinated response to critical vulnerabilities Security Dec 8, 2026",
+        "url": "https://openai.com/index/vulnerability-response-with-ai/"
+      },
+      {
         "title": "Millennium expands access to OpenAI models and expertise Company Dec 8, 2026",
         "url": "https://openai.com/index/millennium-expands-openai-access/"
       },
@@ -55,18 +67,6 @@
       {
         "title": "The demand for frontier intelligence Research Dec 2, 2026",
         "url": "https://openai.com/index/the-demand-for-frontier-intelligence/"
-      },
-      {
-        "title": "OpenAI and Salesforce expand their partnership Company Dec 2, 2026",
-        "url": "https://openai.com/index/expanding-our-salesforce-partnership/"
-      },
-      {
-        "title": "Joint statement on transition to post-quantum cryptography Security Dec 2, 2026",
-        "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
-      },
-      {
-        "title": "Bringing dots to more people in ChatGPT Product Dec 2, 2026",
-        "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
       }
     ],
     "google": [
@@ -108,7 +108,7 @@
         "name": "affaan-m/ECC",
         "url": "https://github.com/affaan-m/ECC",
         "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-        "stars": 319308,
+        "stars": 320146,
         "language": "JavaScript",
         "updatedAt": "2026-12-07T20:54:38Z"
       },
@@ -116,71 +116,71 @@
         "name": "NousResearch/hermes-agent",
         "url": "https://github.com/NousResearch/hermes-agent",
         "description": "The agent that grows with you",
-        "stars": 269253,
+        "stars": 269629,
         "language": "Python",
-        "updatedAt": "2026-12-08T17:50:30Z"
+        "updatedAt": "2026-12-09T20:09:03Z"
       },
       {
         "name": "firecrawl/firecrawl",
         "url": "https://github.com/firecrawl/firecrawl",
         "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-        "stars": 218289,
+        "stars": 218656,
         "language": "TypeScript",
-        "updatedAt": "2026-12-08T16:28:06Z"
+        "updatedAt": "2026-12-09T20:14:30Z"
       },
       {
         "name": "ollama/ollama",
         "url": "https://github.com/ollama/ollama",
         "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-        "stars": 189610,
+        "stars": 189742,
         "language": "Go",
-        "updatedAt": "2026-12-08T17:35:54Z"
+        "updatedAt": "2026-12-09T20:06:27Z"
       },
       {
         "name": "Significant-Gravitas/AutoGPT",
         "url": "https://github.com/Significant-Gravitas/AutoGPT",
         "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-        "stars": 188364,
+        "stars": 188387,
         "language": "Python",
-        "updatedAt": "2026-12-08T17:17:08Z"
+        "updatedAt": "2026-12-09T19:28:08Z"
       },
       {
         "name": "f/prompts.chat",
         "url": "https://github.com/f/prompts.chat",
         "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-        "stars": 179538,
+        "stars": 179684,
         "language": "MDX",
-        "updatedAt": "2026-12-08T07:19:57Z"
+        "updatedAt": "2026-12-09T15:54:56Z"
       },
       {
         "name": "huggingface/transformers",
         "url": "https://github.com/huggingface/transformers",
         "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
-        "stars": 169752,
+        "stars": 169726,
         "language": "Python",
-        "updatedAt": "2026-12-08T16:35:27Z"
+        "updatedAt": "2026-12-09T17:40:09Z"
       },
       {
         "name": "langgenius/dify",
         "url": "https://github.com/langgenius/dify",
         "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-        "stars": 162656,
+        "stars": 162737,
         "language": "Python",
-        "updatedAt": "2026-12-08T16:16:29Z"
+        "updatedAt": "2026-12-09T19:29:51Z"
       },
       {
         "name": "open-webui/open-webui",
         "url": "https://github.com/open-webui/open-webui",
         "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-        "stars": 160539,
+        "stars": 160653,
         "language": "Svelte",
-        "updatedAt": "2026-12-08T14:59:01Z"
+        "updatedAt": "2026-12-09T15:02:00Z"
       },
       {
         "name": "Snailclimb/JavaGuide",
         "url": "https://github.com/Snailclimb/JavaGuide",
         "description": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
-        "stars": 159828,
+        "stars": 159839,
         "language": "JavaScript",
         "updatedAt": "2026-12-08T09:09:17Z"
       },
@@ -188,17 +188,17 @@
         "name": "Graphify-Labs/graphify",
         "url": "https://github.com/Graphify-Labs/graphify",
         "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-        "stars": 158510,
+        "stars": 159042,
         "language": "Python",
-        "updatedAt": "2026-12-07T23:15:23Z"
+        "updatedAt": "2026-12-09T01:27:19Z"
       },
       {
         "name": "langchain-ai/langchain",
         "url": "https://github.com/langchain-ai/langchain",
         "description": "The agent engineering platform.",
-        "stars": 150532,
+        "stars": 150592,
         "language": "Python",
-        "updatedAt": "2026-12-08T15:52:37Z"
+        "updatedAt": "2026-12-09T20:15:08Z"
       }
     ],
     "bbc": [
@@ -237,20 +237,14 @@
         "label": "SPY · S&P 500",
         "items": [
           {
-            "title": "Stocks rise as Dow tries to snap 3-day losing streak: Live updates",
-            "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
+            "title": "Dow drops 300 points after Fed forecasts two more hikes next year: Live updates",
+            "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
             "publisher": "CNBC",
-            "date": "2026-12-08"
+            "date": "2026-12-09"
           },
           {
             "title": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
             "url": "https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html",
-            "publisher": "CNBC",
-            "date": "2026-12-08"
-          },
-          {
-            "title": "Stock market risks are still plentiful. What would lessen them",
-            "url": "https://www.cnbc.com/2026/12/08/jpmorgan-stock-market-risks-ai-fed.html",
             "publisher": "CNBC",
             "date": "2026-12-08"
           }
@@ -279,22 +273,22 @@
         "label": "SMH · Chip stocks",
         "items": [
           {
-            "title": "Executive tied to Megaspeed charged with conspiring to divert Nvidia chips to China",
-            "url": "https://www.bbc.com/news/articles/cm3wg2131z7yo",
-            "publisher": "BBC",
-            "date": "2026-12-08"
+            "title": "Stocks making the biggest moves Wednesday: Micron surges on buyback hopes",
+            "url": "https://www.cnbc.com/2026/12/09/stocks-moving-the-most-today-live-updates.html",
+            "publisher": "CNBC",
+            "date": "2026-12-09"
           },
           {
-            "title": "Nvidia chip sellers favor U.S. data center deals as China curbs hit, sources tell CNBC",
-            "url": "https://www.cnbc.com/2026/12/08/nvidia-chip-sellers-us-data-centers.html",
+            "title": "Broadcom set to report earnings as Wall Street grows more skeptical of AI buildout",
+            "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
             "publisher": "CNBC",
-            "date": "2026-12-08"
+            "date": "2026-12-09"
           },
           {
-            "title": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
-            "url": "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html",
+            "title": "Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges",
+            "url": "https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html",
             "publisher": "CNBC",
-            "date": "2026-12-08"
+            "date": "2026-12-09"
           }
         ]
       },
@@ -303,22 +297,22 @@
         "label": "NVDA · Nvidia",
         "items": [
           {
-            "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-            "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+            "title": "Nvidia prioritized growth over governance. Now it's paying the price",
+            "url": "https://www.cnbc.com/2026/12/09/nvidia-jensen-huang-governance-controls.html",
             "publisher": "CNBC",
-            "date": "2026-12-08"
+            "date": "2026-12-09"
           },
           {
-            "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges",
-            "url": "https://apnews.com/article/nvidia-megaspeed-justice-department-chips-china-67fe564c3127ff479cc61f6b170ee8e5",
-            "publisher": "AP News",
-            "date": "2026-12-08"
+            "title": "Options Action live trading: Fed, Nvidia 10-Q, Broadcom earnings",
+            "url": "https://www.cnbc.com/2026/12/09/options-action-live-trading-fed-nvidia-10-q-broadcom-earnings.html",
+            "publisher": "CNBC",
+            "date": "2026-12-09"
           },
           {
-            "title": "Santoli: S&P 500 heads for just an average return year after Nvidia, Tesla and bitcoin turmoil",
-            "url": "https://www.cnbc.com/2026/12/08/sp-500-on-pace-for-average-2026-return.html",
+            "title": "Options traders see historic earnings move for this Nvidia-linked giant",
+            "url": "https://www.cnbc.com/2026/12/09/options-traders-see-historic-earnings-move-for-this-nvidia-linked-giant.html",
             "publisher": "CNBC",
-            "date": "2026-12-08"
+            "date": "2026-12-09"
           }
         ]
       },
@@ -327,22 +321,22 @@
         "label": "GOOGL · Google",
         "items": [
           {
-            "title": "Xbox now lets you sign in with a Google or Apple account",
-            "url": "https://www.theverge.com/news/1051349/xbox-account-google-apple-support-sign-in",
-            "publisher": "The Verge",
-            "date": "2026-12-07"
+            "title": "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000",
+            "url": "https://www.cnbc.com/2026/12/09/crypto-market-today.html",
+            "publisher": "CNBC",
+            "date": "2026-12-09"
           },
           {
-            "title": "Google faces lawsuit from parents over AI in schools",
-            "url": "https://apnews.com/article/google-schools-ai-lawsuit-lausd-a3b8f1b853c318cfc2d34a5c29cb77ae",
-            "publisher": "AP News",
-            "date": "2026-12-02"
+            "title": "Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers",
+            "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html",
+            "publisher": "CNBC",
+            "date": "2026-12-09"
           },
           {
-            "title": "Google will allow you to opt out of AI training without losing your search history",
-            "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
-            "publisher": "The Verge",
-            "date": "2026-12-01"
+            "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+            "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+            "publisher": "TechCrunch",
+            "date": "2026-12-09"
           }
         ]
       },
@@ -350,12 +344,6 @@
         "key": "AAPL",
         "label": "AAPL · Apple",
         "items": [
-          {
-            "title": "Apple could build an App Store for AI agents",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-            "publisher": "The Verge",
-            "date": "2026-12-06"
-          },
           {
             "title": "Apple was one of Warren Buffett's best investments. Here's what made it special",
             "url": "https://www.cnbc.com/2026/12/03/warren-buffett-apple-investment.html",
@@ -367,6 +355,12 @@
             "url": "https://gizmodo.com/remember-those-cracking-iphone-duo-screens-apple-is-reportedly-having-a-hard-time-repairing-them-2000848415",
             "publisher": "Gizmodo",
             "date": "2026-12-03"
+          },
+          {
+            "title": "The iPhone Duo might have more hinge issues",
+            "url": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs",
+            "publisher": "The Verge",
+            "date": "2026-12-02"
           }
         ]
       },
@@ -385,12 +379,6 @@
             "url": "https://www.theguardian.com/technology/2026/dec/03/eu-accuses-meta-failing-to-protect-facebook-instagram-users-scam-ads",
             "publisher": "The Guardian",
             "date": "2026-12-03"
-          },
-          {
-            "title": "Meta is launching a new app to help you find local events",
-            "url": "https://www.theverge.com/tech/1048365/meta-irl-local-events-app",
-            "publisher": "The Verge",
-            "date": "2026-12-01"
           }
         ]
       },
