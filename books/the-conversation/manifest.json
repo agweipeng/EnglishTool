@@ -15,18 +15,139 @@
   "recommendation": "New articles every day, written by university experts for general readers: current topics in natural, educated native English.",
   "sectionType": "article",
   "kind": "news",
-  "version": "506f02a882c09262",
+  "version": "882f87ed32a96945",
   "introduction": "",
-  "latestArticle": "2026-12-08T16:52:42Z",
-  "wordCount": 33560,
+  "latestArticle": "2026-12-11T11:42:52Z",
+  "wordCount": 34250,
   "chapters": [
+    {
+      "id": "the-african-humanist-tradition-undergirding-nobel-peace-laureate-navi-pil-295818",
+      "title": "The African humanist tradition undergirding Nobel Peace laureate Navi Pillay’s career in justice",
+      "author": "Sindiso Mnisi, Professor of Legal Studies, UMass Amherst",
+      "published": "2026-12-11T11:42:52Z",
+      "url": "https://theconversation.com/the-african-humanist-tradition-undergirding-nobel-peace-laureate-navi-pillays-career-in-justice-295818",
+      "number": 1,
+      "wordCount": 1296,
+      "version": "fbf75ab062d169db",
+      "path": "books/the-conversation/chapters/the-african-humanist-tradition-undergirding-nobel-peace-laureate-navi-pil-295818.json"
+    },
+    {
+      "id": "jordan-peterson-linked-casual-sex-to-dark-personality-traits-psychologist-298544",
+      "title": "Jordan Peterson linked casual sex to dark personality traits – psychologists assess the claim",
+      "author": "Calli Tzani, Reader in Psychology, Cyberpsychology Research Network Co-Director and ADM Forensic Editor, University of Huddersfield; Maria Ioannou, Professor of Psychology, Cyberpsychology Research Network Co-Director, MSc Investigative Psychology Director, University of Huddersfield",
+      "published": "2026-12-11T11:36:35Z",
+      "url": "https://theconversation.com/jordan-peterson-linked-casual-sex-to-dark-personality-traits-psychologists-assess-the-claim-298544",
+      "number": 2,
+      "wordCount": 883,
+      "version": "a316a3532a290a0c",
+      "path": "books/the-conversation/chapters/jordan-peterson-linked-casual-sex-to-dark-personality-traits-psychologist-298544.json"
+    },
+    {
+      "id": "will-new-israeli-leader-gadi-eisenkot-give-the-stalled-gaza-peace-process-298361",
+      "title": "Will new Israeli leader Gadi Eisenkot give the stalled Gaza peace process renewed life?",
+      "author": "Michelle Burgis-Kasthala, Professor of International Law, La Trobe University",
+      "published": "2026-12-10T23:00:59Z",
+      "url": "https://theconversation.com/will-new-israeli-leader-gadi-eisenkot-give-the-stalled-gaza-peace-process-renewed-life-298361",
+      "number": 3,
+      "wordCount": 922,
+      "version": "780f58e585fc9947",
+      "path": "books/the-conversation/chapters/will-new-israeli-leader-gadi-eisenkot-give-the-stalled-gaza-peace-process-298361.json"
+    },
+    {
+      "id": "do-babies-know-how-to-sleep-or-do-we-need-to-teach-them-292463",
+      "title": "Do babies know how to sleep? Or do we need to teach them?",
+      "author": "Sarah Blunden, Professor and Head of Paediatric Sleep Research, CQUniversity Australia",
+      "published": "2026-12-10T19:06:21Z",
+      "url": "https://theconversation.com/do-babies-know-how-to-sleep-or-do-we-need-to-teach-them-292463",
+      "number": 4,
+      "wordCount": 1065,
+      "version": "3727a0455ceafbe8",
+      "path": "books/the-conversation/chapters/do-babies-know-how-to-sleep-or-do-we-need-to-teach-them-292463.json"
+    },
+    {
+      "id": "how-the-slave-trade-turned-human-skin-into-paperwork-and-how-africans-def-297804",
+      "title": "How the slave trade turned human skin into paperwork – and how Africans defied it",
+      "author": "Aldair Rodrigues, Associate professor, Universidade Estadual de Campinas (Unicamp)",
+      "published": "2026-12-10T16:13:51Z",
+      "url": "https://theconversation.com/how-the-slave-trade-turned-human-skin-into-paperwork-and-how-africans-defied-it-297804",
+      "number": 5,
+      "wordCount": 1094,
+      "version": "88b476c6fb3915d3",
+      "path": "books/the-conversation/chapters/how-the-slave-trade-turned-human-skin-into-paperwork-and-how-africans-def-297804.json"
+    },
+    {
+      "id": "trumps-miami-g20-is-changing-who-gets-a-seat-at-the-table-and-on-what-ter-298290",
+      "title": "Trump’s Miami G20 is changing who gets a seat at the table – and on what terms",
+      "author": "Martin Wählisch, Associate Professor in the School of Government, University of Birmingham; Stefan Wolff, Professor of International Security, University of Birmingham",
+      "published": "2026-12-10T14:53:39Z",
+      "url": "https://theconversation.com/trumps-miami-g20-is-changing-who-gets-a-seat-at-the-table-and-on-what-terms-298290",
+      "number": 6,
+      "wordCount": 1102,
+      "version": "6d79c9d2c71cebef",
+      "path": "books/the-conversation/chapters/trumps-miami-g20-is-changing-who-gets-a-seat-at-the-table-and-on-what-ter-298290.json"
+    },
+    {
+      "id": "ukraines-5-defense-options-to-counter-russias-brutal-air-campaign-as-wint-298215",
+      "title": "Ukraine’s 5 defense options to counter Russia’s brutal air campaign as winter looms",
+      "author": "Dinshaw Mistry, Professor of International Affairs, University of Cincinnati",
+      "published": "2026-12-10T13:15:38Z",
+      "url": "https://theconversation.com/ukraines-5-defense-options-to-counter-russias-brutal-air-campaign-as-winter-looms-298215",
+      "number": 7,
+      "wordCount": 1320,
+      "version": "5b77893793c54546",
+      "path": "books/the-conversation/chapters/ukraines-5-defense-options-to-counter-russias-brutal-air-campaign-as-wint-298215.json"
+    },
+    {
+      "id": "coerced-forgetting-how-china-is-erasing-the-memory-of-the-tiananmen-massa-298471",
+      "title": "Coerced forgetting: how China is erasing the memory of the Tiananmen massacre in Hong Kong",
+      "author": "Louisa Lim, Associate Professor in Journalism, The University of Melbourne",
+      "published": "2026-12-09T18:26:01Z",
+      "url": "https://theconversation.com/coerced-forgetting-how-china-is-erasing-the-memory-of-the-tiananmen-massacre-in-hong-kong-298471",
+      "number": 8,
+      "wordCount": 2215,
+      "version": "8b7620a41c96102f",
+      "path": "books/the-conversation/chapters/coerced-forgetting-how-china-is-erasing-the-memory-of-the-tiananmen-massa-298471.json"
+    },
+    {
+      "id": "why-the-murder-of-jonbenet-ramsey-still-fascinates-us-30-years-on-298007",
+      "title": "Why the murder of JonBenét Ramsey still fascinates us, 30 years on",
+      "author": "Kate Cantrell, Senior Lecturer in Humanities, University of Southern Queensland; Andrew Hemming, Associate Professor of Law, School of Business, Law, Humanities, and Pathways, University of Southern Queensland",
+      "published": "2026-12-09T18:25:41Z",
+      "url": "https://theconversation.com/why-the-murder-of-jonbenet-ramsey-still-fascinates-us-30-years-on-298007",
+      "number": 9,
+      "wordCount": 954,
+      "version": "36d78fb6b66956a6",
+      "path": "books/the-conversation/chapters/why-the-murder-of-jonbenet-ramsey-still-fascinates-us-30-years-on-298007.json"
+    },
+    {
+      "id": "ancient-human-relatives-butchered-a-giant-elephant-2-6-million-years-ago-297489",
+      "title": "Ancient human relatives butchered a giant elephant 2.6 million years ago – archaeological site provides unprecedented snapshot of hominin behavior",
+      "author": "Amy L. Rector, Professor of Anthropology, Virginia Commonwealth University; Jessica C. Thompson, Assistant Professor of Anthropology, Yale University; Niguss Gitaw Baraki, Postdoctoral Fellow in Anthropology, Emory University; Addis Ababa University",
+      "published": "2026-12-09T16:01:19Z",
+      "url": "https://theconversation.com/ancient-human-relatives-butchered-a-giant-elephant-2-6-million-years-ago-archaeological-site-provides-unprecedented-snapshot-of-hominin-behavior-297489",
+      "number": 10,
+      "wordCount": 1402,
+      "version": "2cbe0ce5fcd7f5fa",
+      "path": "books/the-conversation/chapters/ancient-human-relatives-butchered-a-giant-elephant-2-6-million-years-ago-297489.json"
+    },
+    {
+      "id": "what-is-q-day-and-is-the-worlds-digital-security-ready-for-it-298474",
+      "title": "What is ‘Q Day’ – and is the world’s digital security ready for it?",
+      "author": "Steven Galbraith, Professor of Mathematics, University of Auckland, Waipapa Taumata Rau",
+      "published": "2026-12-08T22:47:54Z",
+      "url": "https://theconversation.com/what-is-q-day-and-is-the-worlds-digital-security-ready-for-it-298474",
+      "number": 11,
+      "wordCount": 853,
+      "version": "550c37a60b3d44f7",
+      "path": "books/the-conversation/chapters/what-is-q-day-and-is-the-worlds-digital-security-ready-for-it-298474.json"
+    },
     {
       "id": "afd-takes-power-in-saxony-anhalt-heres-what-first-far-right-victory-since-298644",
       "title": "AfD takes power in Saxony-Anhalt: here’s what first far-right victory since 1945 means for Germany and Europe",
       "author": "Ed Turner, Reader in Politics, Co-Director, Aston Centre for Europe, Aston University",
       "published": "2026-12-08T16:52:42Z",
       "url": "https://theconversation.com/afd-takes-power-in-saxony-anhalt-heres-what-first-far-right-victory-since-1945-means-for-germany-and-europe-298644",
-      "number": 1,
+      "number": 12,
       "wordCount": 991,
       "version": "25c6bc78b3c94c3f",
       "path": "books/the-conversation/chapters/afd-takes-power-in-saxony-anhalt-heres-what-first-far-right-victory-since-298644.json"
@@ -37,7 +158,7 @@
       "author": "Ed Turner, Reader in Politics, Co-Director, Aston Centre for Europe, Aston University",
       "published": "2026-12-08T16:52:42Z",
       "url": "https://theconversation.com/afd-takes-power-in-saxony-heres-what-first-far-right-victory-since-1945-means-for-germany-and-europe-298644",
-      "number": 2,
+      "number": 13,
       "wordCount": 991,
       "version": "25c6bc78b3c94c3f",
       "path": "books/the-conversation/chapters/afd-takes-power-in-saxony-heres-what-first-far-right-victory-since-1945-m-298644.json"
@@ -48,10 +169,43 @@
       "author": "Saira Bano, Assistant Professor in Political Science, Thompson Rivers University",
       "published": "2026-12-08T15:13:14Z",
       "url": "https://theconversation.com/how-the-balochistan-insurgency-reached-a-canadian-backed-mine-298457",
-      "number": 3,
+      "number": 14,
       "wordCount": 827,
       "version": "1486431516d6a61d",
       "path": "books/the-conversation/chapters/how-the-balochistan-insurgency-reached-a-canadian-backed-mine-298457.json"
+    },
+    {
+      "id": "bundibugyo-ebola-and-the-search-for-a-vaccine-inside-the-largest-outbreak-297582",
+      "title": "Bundibugyo Ebola and the search for a vaccine: inside the largest outbreak of a rare virus",
+      "author": "Shirin Ashraf, Postdoctoral Researcher, MRC-Centre for Virus Research, University of Glasgow",
+      "published": "2026-12-08T13:59:18Z",
+      "url": "https://theconversation.com/bundibugyo-ebola-and-the-search-for-a-vaccine-inside-the-largest-outbreak-of-a-rare-virus-297582",
+      "number": 15,
+      "wordCount": 1073,
+      "version": "6bdbd2ec9137f1fe",
+      "path": "books/the-conversation/chapters/bundibugyo-ebola-and-the-search-for-a-vaccine-inside-the-largest-outbreak-297582.json"
+    },
+    {
+      "id": "tigrays-war-drove-families-into-caves-and-forests-how-they-lived-off-natu-298140",
+      "title": "Tigray’s war drove families into caves and forests – how they lived off nature",
+      "author": "Hailemariam Meaza, Associate professor, Mekelle University; Sarah Njeri, Reader in Peacebuilding, Humanitarian Action and Conflict, SOAS, University of London",
+      "published": "2026-12-08T13:58:58Z",
+      "url": "https://theconversation.com/tigrays-war-drove-families-into-caves-and-forests-how-they-lived-off-nature-298140",
+      "number": 16,
+      "wordCount": 1081,
+      "version": "56f74f0720f9dc23",
+      "path": "books/the-conversation/chapters/tigrays-war-drove-families-into-caves-and-forests-how-they-lived-off-natu-298140.json"
+    },
+    {
+      "id": "poland-estonia-lithuania-and-latvia-are-fortifying-their-borders-but-loca-297786",
+      "title": "Poland, Estonia, Lithuania and Latvia are fortifying their borders – but local people have mixed feelings",
+      "author": "Alena Pfoser, Reader in Memory and Cultural Studies, Loughborough University; Florence Fröhlig, Associate Professor in Ethnology, Södertörn University; Zuzanna Bogumil, Assistant Professor in the Institute of Ethnology and Cultural Anthropology, University of Warsaw",
+      "published": "2026-12-08T13:37:24Z",
+      "url": "https://theconversation.com/poland-estonia-lithuania-and-latvia-are-fortifying-their-borders-but-local-people-have-mixed-feelings-297786",
+      "number": 17,
+      "wordCount": 1025,
+      "version": "78b1cca7e4525e38",
+      "path": "books/the-conversation/chapters/poland-estonia-lithuania-and-latvia-are-fortifying-their-borders-but-loca-297786.json"
     },
     {
       "id": "us-stock-markets-are-moving-towards-around-the-clock-trading-is-that-a-go-298446",
@@ -59,7 +213,7 @@
       "author": "Adam G. Arian, Senior Lecturer Accounting & Finance, Australian Catholic University",
       "published": "2026-12-08T03:21:12Z",
       "url": "https://theconversation.com/us-stock-markets-are-moving-towards-around-the-clock-trading-is-that-a-good-thing-298446",
-      "number": 4,
+      "number": 18,
       "wordCount": 808,
       "version": "91e00d2fb347fa53",
       "path": "books/the-conversation/chapters/us-stock-markets-are-moving-towards-around-the-clock-trading-is-that-a-go-298446.json"
@@ -70,7 +224,7 @@
       "author": "Amin Saikal, Emeritus Professor of Middle Eastern Studies, Australian National University; The University of Western Australia; Victoria University",
       "published": "2026-12-07T04:18:10Z",
       "url": "https://theconversation.com/netanyahu-brought-israel-condemnation-and-isolation-heres-what-a-new-leader-will-and-wont-mean-for-the-region-298477",
-      "number": 5,
+      "number": 19,
       "wordCount": 852,
       "version": "e8e67e738e6ad7a9",
       "path": "books/the-conversation/chapters/netanyahu-brought-israel-condemnation-and-isolation-heres-what-a-new-lead-298477.json"
@@ -81,7 +235,7 @@
       "author": "Arie Perliger, Director of Security Studies and Professor of Criminology and Justice Studies, UMass Lowell",
       "published": "2026-12-06T23:03:16Z",
       "url": "https://theconversation.com/israel-has-a-new-prime-minister-but-the-sidelining-of-arab-parties-continues-298099",
-      "number": 6,
+      "number": 20,
       "wordCount": 1495,
       "version": "578c8580f3910fbd",
       "path": "books/the-conversation/chapters/israel-has-a-new-prime-minister-but-the-sidelining-of-arab-parties-contin-298099.json"
@@ -92,7 +246,7 @@
       "author": "Arie Perliger, Director of Security Studies and Professor of Criminology and Justice Studies, UMass Lowell",
       "published": "2026-12-06T23:03:16Z",
       "url": "https://theconversation.com/israel-looks-set-for-a-new-prime-minister-but-the-big-election-story-is-still-the-sidelining-of-arabs-298099",
-      "number": 7,
+      "number": 21,
       "wordCount": 1484,
       "version": "9da5b048c779ed9d",
       "path": "books/the-conversation/chapters/israel-looks-set-for-a-new-prime-minister-but-the-big-election-story-is-s-298099.json"
@@ -103,7 +257,7 @@
       "author": "Nick Middeldorp, PhD Candidate, Political Ecology, University of British Columbia; Philippe Le Billon, Professor, Geography Department and School of Public Policy & Global Affairs, University of British Columbia",
       "published": "2026-12-06T12:43:11Z",
       "url": "https://theconversation.com/colombias-peace-deal-is-10-years-old-its-war-economy-never-left-297928",
-      "number": 8,
+      "number": 22,
       "wordCount": 890,
       "version": "35a439177dc025ad",
       "path": "books/the-conversation/chapters/colombias-peace-deal-is-10-years-old-its-war-economy-never-left-297928.json"
@@ -114,7 +268,7 @@
       "author": "Seema Khan, Lecturer/ Research Fellow, Deakin University",
       "published": "2026-12-06T06:16:08Z",
       "url": "https://theconversation.com/who-is-the-group-behind-the-terror-attack-in-pakistan-that-left-an-australian-dead-and-what-do-they-want-298453",
-      "number": 9,
+      "number": 23,
       "wordCount": 990,
       "version": "d36caa4b40d868f3",
       "path": "books/the-conversation/chapters/who-is-the-group-behind-the-terror-attack-in-pakistan-that-left-an-austra-298453.json"
@@ -125,7 +279,7 @@
       "author": "Mireille Rebeiz, Director of Dickinson Program in New Zealand, Dickinson College; University of Otago",
       "published": "2026-12-05T12:32:36Z",
       "url": "https://theconversation.com/un-finding-of-likely-israeli-war-crimes-in-lebanon-may-be-non-binding-but-that-doesnt-mean-it-isnt-important-298121",
-      "number": 10,
+      "number": 24,
       "wordCount": 1152,
       "version": "a8aca2fbed0d2ace",
       "path": "books/the-conversation/chapters/un-finding-of-likely-israeli-war-crimes-in-lebanon-may-be-non-binding-but-298121.json"
@@ -136,7 +290,7 @@
       "author": "Michelle D. Paranzino, Director, Latin America Studies Group; Associate Professor of Strategy & Policy, US Naval War College",
       "published": "2026-12-04T13:36:07Z",
       "url": "https://theconversation.com/falklands-dispute-is-not-only-a-test-of-argentinean-and-british-resolve-it-is-a-barometer-of-anglo-american-relations-too-293180",
-      "number": 11,
+      "number": 25,
       "wordCount": 1344,
       "version": "2e5cbbff3e9a1ede",
       "path": "books/the-conversation/chapters/falklands-dispute-is-not-only-a-test-of-argentinean-and-british-resolve-i-293180.json"
@@ -147,7 +301,7 @@
       "author": "Samuel Bashfield, Research Fellow, Global Security, La Trobe University",
       "published": "2026-12-03T23:24:34Z",
       "url": "https://theconversation.com/the-secret-history-behind-the-strategic-islands-donald-trump-refuses-to-relinquish-294247",
-      "number": 12,
+      "number": 26,
       "wordCount": 1019,
       "version": "987c8bab8944e31b",
       "path": "books/the-conversation/chapters/the-secret-history-behind-the-strategic-islands-donald-trump-refuses-to-r-294247.json"
@@ -158,7 +312,7 @@
       "author": "Jindan Ni, Senior Lecturer, Global and Language Studies, RMIT University",
       "published": "2026-12-03T22:19:34Z",
       "url": "https://theconversation.com/a-sharp-flash-of-light-the-lost-memoir-of-a-hiroshima-survivor-vividly-recalls-the-blast-296512",
-      "number": 13,
+      "number": 27,
       "wordCount": 1461,
       "version": "1d58fab59c7e7c1a",
       "path": "books/the-conversation/chapters/a-sharp-flash-of-light-the-lost-memoir-of-a-hiroshima-survivor-vividly-re-296512.json"
@@ -169,7 +323,7 @@
       "author": "Marjorie G. Li, PhD in Cross-Cultural Music Psychology, Macquarie University; Kirk N. Olsen, Research Centre Manager, Australian Institute of Health Innovation, Macquarie University; William Forde Thompson, Professor, Faculty of Society & Design, Bond University",
       "published": "2026-12-03T19:15:21Z",
       "url": "https://theconversation.com/study-finds-middle-eastern-music-more-likely-to-sound-scary-to-westerners-than-other-music-traditions-291459",
-      "number": 14,
+      "number": 28,
       "wordCount": 831,
       "version": "0c28a3d5804b9d79",
       "path": "books/the-conversation/chapters/study-finds-middle-eastern-music-more-likely-to-sound-scary-to-westerners-291459.json"
@@ -180,7 +334,7 @@
       "author": "Dan Dixon, Associate Lecturer in English and Writing, University of Sydney",
       "published": "2026-12-03T19:14:49Z",
       "url": "https://theconversation.com/friday-essay-literary-feuds-are-often-personal-but-they-are-evidence-of-a-culture-that-takes-literature-seriously-280720",
-      "number": 15,
+      "number": 29,
       "wordCount": 1907,
       "version": "eb25f96e16274001",
       "path": "books/the-conversation/chapters/friday-essay-literary-feuds-are-often-personal-but-they-are-evidence-of-a-280720.json"
@@ -191,164 +345,10 @@
       "author": "Vanessa Campbell, Associate Lecturer in Public Relations, Western Sydney University; Maleea Holbert, Senior Research Fellow, School of Nursing and Midwifery, Griffith University; Siobhan Connolly, PhD Candidate, Burn Injury, UNSW",
       "published": "2026-12-03T19:14:35Z",
       "url": "https://theconversation.com/squishies-are-causing-burns-in-children-whats-in-these-toys-and-what-can-make-them-dangerous-298005",
-      "number": 16,
+      "number": 30,
       "wordCount": 923,
       "version": "7c807a548dccbd2d",
       "path": "books/the-conversation/chapters/squishies-are-causing-burns-in-children-whats-in-these-toys-and-what-can-298005.json"
-    },
-    {
-      "id": "giraffe-skulls-reveal-a-surprising-number-of-clues-about-their-health-and-292719",
-      "title": "Giraffe skulls reveal a surprising number of clues about their health and social life",
-      "author": "Nikolaos Kargopoulos, Post-doctoral fellow, Department of Biological Sciences, University of Cape Town",
-      "published": "2026-12-03T14:02:55Z",
-      "url": "https://theconversation.com/giraffe-skulls-reveal-a-surprising-number-of-clues-about-their-health-and-social-life-292719",
-      "number": 17,
-      "wordCount": 905,
-      "version": "98fbb092d5f7d687",
-      "path": "books/the-conversation/chapters/giraffe-skulls-reveal-a-surprising-number-of-clues-about-their-health-and-292719.json"
-    },
-    {
-      "id": "america-voting-against-trump-is-not-a-move-to-the-left-297473",
-      "title": "America voting against Trump is not a move ‘to the left’",
-      "author": "Verlan Lewis, Stirling Professor of Constitutional Studies, Utah Valley University; Institute for Humane Studies; Hyrum Lewis, Professor of History, Brigham Young University-Idaho",
-      "published": "2026-12-03T13:39:25Z",
-      "url": "https://theconversation.com/america-voting-against-trump-is-not-a-move-to-the-left-297473",
-      "number": 18,
-      "wordCount": 988,
-      "version": "ae08468107c3518b",
-      "path": "books/the-conversation/chapters/america-voting-against-trump-is-not-a-move-to-the-left-297473.json"
-    },
-    {
-      "id": "a-guide-to-israels-complex-and-often-messy-electoral-system-298064",
-      "title": "A guide to Israel’s complex and often messy electoral system",
-      "author": "James Sunderland, Research Fellow, The Woolf Institute; Post-Doctoral Research Associate, St Edmunds College Cambridge, University of Cambridge",
-      "published": "2026-12-03T13:22:57Z",
-      "url": "https://theconversation.com/a-guide-to-israels-complex-and-often-messy-electoral-system-298064",
-      "number": 19,
-      "wordCount": 1041,
-      "version": "d58784d05c1aec47",
-      "path": "books/the-conversation/chapters/a-guide-to-israels-complex-and-often-messy-electoral-system-298064.json"
-    },
-    {
-      "id": "garment-workers-in-cambodia-are-feeling-the-heat-from-climate-change-fash-295335",
-      "title": "Garment workers in Cambodia are feeling the heat from climate change – fashion brands soon will too",
-      "author": "Alice Payne, Professor and Dean of the School of Fashion and Textiles, RMIT, RMIT University; Justine Honeybeer, Postdoctoral Research Fellow, School of Government and International Relations, Griffith University; Martijn Boersma, Associate Professor, University of Sydney Business School, University of Sydney",
-      "published": "2026-12-03T02:47:59Z",
-      "url": "https://theconversation.com/garment-workers-in-cambodia-are-feeling-the-heat-from-climate-change-fashion-brands-soon-will-too-295335",
-      "number": 20,
-      "wordCount": 849,
-      "version": "6dcab2b6bb1a9b0f",
-      "path": "books/the-conversation/chapters/garment-workers-in-cambodia-are-feeling-the-heat-from-climate-change-fash-295335.json"
-    },
-    {
-      "id": "is-myanmars-military-regime-gaining-legitimacy-from-the-international-com-296055",
-      "title": "Is Myanmar’s military regime gaining legitimacy from the international community?",
-      "author": "Nicholas Coppel, Honorary Fellow, School of Social and Political Sciences, The University of Melbourne",
-      "published": "2026-12-03T00:47:32Z",
-      "url": "https://theconversation.com/is-myanmars-military-regime-gaining-legitimacy-from-the-international-community-296055",
-      "number": 21,
-      "wordCount": 952,
-      "version": "55d0dc595f836180",
-      "path": "books/the-conversation/chapters/is-myanmars-military-regime-gaining-legitimacy-from-the-international-com-296055.json"
-    },
-    {
-      "id": "scientists-find-hidden-traces-of-an-ancient-mountain-range-bigger-than-an-297510",
-      "title": "Scientists find hidden traces of an ancient mountain range bigger than anything on Earth today",
-      "author": "Alan Collins, Douglas Mawson Professor of Earth Sciences, Adelaide University",
-      "published": "2026-12-02T22:40:15Z",
-      "url": "https://theconversation.com/scientists-find-hidden-traces-of-an-ancient-mountain-range-bigger-than-anything-on-earth-today-297510",
-      "number": 22,
-      "wordCount": 820,
-      "version": "ba8c7775c340a3ec",
-      "path": "books/the-conversation/chapters/scientists-find-hidden-traces-of-an-ancient-mountain-range-bigger-than-an-297510.json"
-    },
-    {
-      "id": "how-ancient-sanskrit-poem-the-ramaya-a-became-a-religious-and-political-e-297518",
-      "title": "How ancient Sanskrit poem the Rāmāyaṇa became a religious and political epic",
-      "author": "Vijay Mishra, Emeritus Professor of English and Comparative Literature, Murdoch University",
-      "published": "2026-12-02T18:54:21Z",
-      "url": "https://theconversation.com/how-ancient-sanskrit-poem-the-ramaya-a-became-a-religious-and-political-epic-297518",
-      "number": 23,
-      "wordCount": 2101,
-      "version": "80d998eea691c7fc",
-      "path": "books/the-conversation/chapters/how-ancient-sanskrit-poem-the-ramaya-a-became-a-religious-and-political-e-297518.json"
-    },
-    {
-      "id": "how-much-influence-will-the-far-right-vox-have-in-the-new-spanish-governm-298160",
-      "title": "How much influence will the far-right Vox have in the new Spanish government?",
-      "author": "Tim Bale, Professor of Politics, Queen Mary University of London",
-      "published": "2026-12-02T16:37:48Z",
-      "url": "https://theconversation.com/how-much-influence-will-the-far-right-vox-have-in-the-new-spanish-government-298160",
-      "number": 24,
-      "wordCount": 1072,
-      "version": "9ca0aa3561892e55",
-      "path": "books/the-conversation/chapters/how-much-influence-will-the-far-right-vox-have-in-the-new-spanish-governm-298160.json"
-    },
-    {
-      "id": "where-the-name-artificial-intelligence-came-from-and-why-super-intelligen-294632",
-      "title": "Where the name artificial intelligence came from and why super intelligence is something else altogether",
-      "author": "Ambuj Tewari, Professor of Statistics and Professor of EECS, University of Michigan",
-      "published": "2026-12-02T13:35:53Z",
-      "url": "https://theconversation.com/where-the-name-artificial-intelligence-came-from-and-why-super-intelligence-is-something-else-altogether-294632",
-      "number": 25,
-      "wordCount": 988,
-      "version": "f6d7b9409af155ec",
-      "path": "books/the-conversation/chapters/where-the-name-artificial-intelligence-came-from-and-why-super-intelligen-294632.json"
-    },
-    {
-      "id": "iraqs-kurdistan-region-was-once-heralded-as-a-model-of-power-sharing-succ-297223",
-      "title": "Iraq’s Kurdistan region was once heralded as a model of power-sharing success – now it risks falling apart",
-      "author": "Shivan Fazil, PhD Candidate and Graduate Fellow, Boston University",
-      "published": "2026-12-02T13:35:44Z",
-      "url": "https://theconversation.com/iraqs-kurdistan-region-was-once-heralded-as-a-model-of-power-sharing-success-now-it-risks-falling-apart-297223",
-      "number": 26,
-      "wordCount": 1341,
-      "version": "a943e7c50f54fd7c",
-      "path": "books/the-conversation/chapters/iraqs-kurdistan-region-was-once-heralded-as-a-model-of-power-sharing-succ-297223.json"
-    },
-    {
-      "id": "what-next-for-western-sahara-un-exit-leaves-refugees-in-limbo-amid-fears-296677",
-      "title": "What next for Western Sahara? UN exit leaves refugees in limbo amid fears over disputed region’s future",
-      "author": "Kaitlyn Rabe, Lecturer in Geopolitics, The Ohio State University",
-      "published": "2026-12-02T13:35:35Z",
-      "url": "https://theconversation.com/what-next-for-western-sahara-un-exit-leaves-refugees-in-limbo-amid-fears-over-disputed-regions-future-296677",
-      "number": 27,
-      "wordCount": 1428,
-      "version": "68ada2b1f1e35524",
-      "path": "books/the-conversation/chapters/what-next-for-western-sahara-un-exit-leaves-refugees-in-limbo-amid-fears-296677.json"
-    },
-    {
-      "id": "hundreds-of-black-holes-are-revealing-secrets-of-the-universe-294531",
-      "title": "Hundreds of black holes are revealing secrets of the universe",
-      "author": "Vivien Raymond, Professor, Gravity Exploration Institute, Cardiff University",
-      "published": "2026-12-02T11:01:21Z",
-      "url": "https://theconversation.com/hundreds-of-black-holes-are-revealing-secrets-of-the-universe-294531",
-      "number": 28,
-      "wordCount": 965,
-      "version": "2ab6e32c8ed092e8",
-      "path": "books/the-conversation/chapters/hundreds-of-black-holes-are-revealing-secrets-of-the-universe-294531.json"
-    },
-    {
-      "id": "warren-buffett-titan-of-the-investment-world-taught-the-power-of-patience-270073",
-      "title": "Warren Buffett, titan of the investment world, taught the power of patience in markets",
-      "author": "Angel Zhong, Professor of Finance, RMIT University",
-      "published": "2026-12-01T23:22:32Z",
-      "url": "https://theconversation.com/warren-buffett-titan-of-the-investment-world-taught-the-power-of-patience-in-markets-270073",
-      "number": 29,
-      "wordCount": 831,
-      "version": "261508cbe48ae769",
-      "path": "books/the-conversation/chapters/warren-buffett-titan-of-the-investment-world-taught-the-power-of-patience-270073.json"
-    },
-    {
-      "id": "how-export-controls-on-nvidia-chips-are-supposed-to-work-to-protect-us-na-297357",
-      "title": "How export controls on Nvidia chips are supposed to work to protect US national security",
-      "author": "Richard Forno, Teaching Professor of Computer Science and Electrical Engineering, and Associate Director, UMBC Cybersecurity Institute, University of Maryland, Baltimore County",
-      "published": "2026-12-01T19:47:12Z",
-      "url": "https://theconversation.com/how-export-controls-on-nvidia-chips-are-supposed-to-work-to-protect-us-national-security-297357",
-      "number": 30,
-      "wordCount": 1314,
-      "version": "5ead194c401c46cb",
-      "path": "books/the-conversation/chapters/how-export-controls-on-nvidia-chips-are-supposed-to-work-to-protect-us-na-297357.json"
     }
   ]
 }
