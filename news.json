@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T21:50:12.786Z",
+  "generatedAt": "2026-12-13T21:07:17.800Z",
   "sources": {
     "anthropic": [
       {
@@ -108,7 +108,7 @@
         "name": "affaan-m/ECC",
         "url": "https://github.com/affaan-m/ECC",
         "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-        "stars": 321789,
+        "stars": 322374,
         "language": "JavaScript",
         "updatedAt": "2026-12-10T04:25:46Z"
       },
@@ -116,47 +116,47 @@
         "name": "NousResearch/hermes-agent",
         "url": "https://github.com/NousResearch/hermes-agent",
         "description": "The agent that grows with you",
-        "stars": 271078,
+        "stars": 271584,
         "language": "Python",
-        "updatedAt": "2026-12-12T21:47:45Z"
+        "updatedAt": "2026-12-13T21:03:32Z"
       },
       {
         "name": "firecrawl/firecrawl",
         "url": "https://github.com/firecrawl/firecrawl",
         "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-        "stars": 219744,
+        "stars": 220033,
         "language": "TypeScript",
-        "updatedAt": "2026-12-12T05:20:36Z"
+        "updatedAt": "2026-12-13T20:48:44Z"
       },
       {
         "name": "DietrichGebert/ponytail",
         "url": "https://github.com/DietrichGebert/ponytail",
         "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-        "stars": 210484,
+        "stars": 211776,
         "language": "JavaScript",
-        "updatedAt": "2026-12-12T04:18:38Z"
+        "updatedAt": "2026-12-13T04:58:39Z"
       },
       {
         "name": "ollama/ollama",
         "url": "https://github.com/ollama/ollama",
         "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-        "stars": 189982,
+        "stars": 190108,
         "language": "Go",
-        "updatedAt": "2026-12-12T18:45:36Z"
+        "updatedAt": "2026-12-13T19:51:45Z"
       },
       {
         "name": "Significant-Gravitas/AutoGPT",
         "url": "https://github.com/Significant-Gravitas/AutoGPT",
         "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-        "stars": 188475,
+        "stars": 188496,
         "language": "Python",
-        "updatedAt": "2026-12-12T21:37:34Z"
+        "updatedAt": "2026-12-13T20:41:10Z"
       },
       {
         "name": "f/prompts.chat",
         "url": "https://github.com/f/prompts.chat",
         "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-        "stars": 179908,
+        "stars": 179964,
         "language": "MDX",
         "updatedAt": "2026-12-12T07:00:13Z"
       },
@@ -164,31 +164,31 @@
         "name": "huggingface/transformers",
         "url": "https://github.com/huggingface/transformers",
         "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
-        "stars": 169758,
+        "stars": 169791,
         "language": "Python",
-        "updatedAt": "2026-12-12T18:51:14Z"
+        "updatedAt": "2026-12-13T18:54:55Z"
       },
       {
         "name": "langgenius/dify",
         "url": "https://github.com/langgenius/dify",
         "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-        "stars": 162916,
+        "stars": 162988,
         "language": "Python",
-        "updatedAt": "2026-12-12T17:27:00Z"
+        "updatedAt": "2026-12-13T17:04:17Z"
       },
       {
         "name": "open-webui/open-webui",
         "url": "https://github.com/open-webui/open-webui",
         "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-        "stars": 160908,
+        "stars": 160977,
         "language": "Svelte",
-        "updatedAt": "2026-12-12T12:46:38Z"
+        "updatedAt": "2026-12-13T20:31:16Z"
       },
       {
         "name": "Graphify-Labs/graphify",
         "url": "https://github.com/Graphify-Labs/graphify",
         "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-        "stars": 160245,
+        "stars": 160564,
         "language": "Python",
         "updatedAt": "2026-12-12T06:51:48Z"
       },
@@ -196,7 +196,7 @@
         "name": "Snailclimb/JavaGuide",
         "url": "https://github.com/Snailclimb/JavaGuide",
         "description": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
-        "stars": 159865,
+        "stars": 159873,
         "language": "JavaScript",
         "updatedAt": "2026-12-11T11:22:55Z"
       }
@@ -244,6 +244,12 @@
         "label": "SPY · S&P 500",
         "items": [
           {
+            "title": "Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market",
+            "url": "https://www.cnbc.com/2026/12/13/hedge-funds-stock-market-selling.html",
+            "publisher": "CNBC",
+            "date": "2026-12-13"
+          },
+          {
             "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
             "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
             "publisher": "CNBC",
@@ -261,12 +267,6 @@
         "key": "QQQ",
         "label": "QQQ · Nasdaq",
         "items": [
-          {
-            "title": "Nasdaq jumps 1% Friday as tech stocks rally, but index notches losing week",
-            "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html",
-            "publisher": "CNBC",
-            "date": "2026-12-11"
-          },
           {
             "title": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
             "url": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html",
@@ -328,6 +328,12 @@
         "label": "GOOGL · Google",
         "items": [
           {
+            "title": "Google may have paused its work with data labeling startup Mercor",
+            "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+            "publisher": "TechCrunch",
+            "date": "2026-12-12"
+          },
+          {
             "title": "Google engineer resigns over ‘reckless pace of AI development’",
             "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
             "publisher": "TechCrunch",
@@ -338,12 +344,6 @@
             "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
             "publisher": "The Verge",
             "date": "2026-12-10"
-          },
-          {
-            "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-            "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-            "publisher": "TechCrunch",
-            "date": "2026-12-09"
           }
         ]
       },
@@ -356,18 +356,6 @@
             "url": "https://www.theverge.com/tech/1053739/apple-iphone-managed-financing-disable-apps",
             "publisher": "The Verge",
             "date": "2026-12-10"
-          },
-          {
-            "title": "Apple’s robot HomeView may launch next year",
-            "url": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
-            "publisher": "The Verge",
-            "date": "2026-12-08"
-          },
-          {
-            "title": "Apple could build an App Store for AI agents",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-            "publisher": "The Verge",
-            "date": "2026-12-06"
           }
         ]
       },
@@ -388,10 +376,10 @@
             "date": "2026-12-10"
           },
           {
-            "title": "More than 1.5m Meta accounts removed in first year of Australia’s under-16s social media ban, company says",
-            "url": "https://www.theguardian.com/australia-news/2026/dec/06/more-than-15m-meta-accounts-removed-in-first-year-of-under-16s-social-media-ban-company-says",
-            "publisher": "The Guardian",
-            "date": "2026-12-06"
+            "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+            "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+            "publisher": "TechCrunch",
+            "date": "2026-12-09"
           }
         ]
       },
@@ -422,6 +410,12 @@
     ],
     "china": [
       {
+        "title": "500 applications and no luck: A top student's battle to find a job in China",
+        "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o",
+        "publisher": "BBC",
+        "date": "2026-12-12"
+      },
+      {
         "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
         "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
         "publisher": "BBC",
@@ -450,12 +444,6 @@
         "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o",
         "publisher": "BBC",
         "date": "2026-12-09"
-      },
-      {
-        "title": "Australia police arrest accountant accused of spying for China",
-        "url": "https://www.bbc.co.uk/news/articles/c6qx5ln2prvno",
-        "publisher": "BBC",
-        "date": "2026-12-08"
       },
       {
         "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
