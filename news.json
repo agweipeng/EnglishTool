@@ -1,10 +1,18 @@
 {
-  "generatedAt": "2026-12-16T02:04:09.098Z",
+  "generatedAt": "2026-12-16T16:53:42.990Z",
   "sources": {
     "anthropic": [
       {
         "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography We're publishing a…",
         "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+      },
+      {
+        "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report We’re publishing two…",
+        "url": "https://www.anthropic.com/news/risk-report-updates"
+      },
+      {
+        "title": "Advancing the Model Hardware Standard with Arm",
+        "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
       },
       {
         "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
@@ -13,10 +21,6 @@
       {
         "title": "Policy principles for embedding independent evaluators in frontier AI companies",
         "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
-      },
-      {
-        "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-        "url": "https://www.anthropic.com/news/risk-report-updates"
       },
       {
         "title": "Joint statement on transition to post-quantum cryptography",
@@ -29,10 +33,6 @@
       {
         "title": "Anthropic prices initial public offering",
         "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering"
-      },
-      {
-        "title": "Anthropic launches roadshow for proposed initial public offering",
-        "url": "https://www.anthropic.com/news/roadshow-launch"
       }
     ],
     "openai": [
@@ -108,31 +108,31 @@
         "name": "affaan-m/ECC",
         "url": "https://github.com/affaan-m/ECC",
         "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-        "stars": 323530,
+        "stars": 323827,
         "language": "JavaScript",
-        "updatedAt": "2026-12-16T01:58:15Z"
+        "updatedAt": "2026-12-16T02:51:03Z"
       },
       {
         "name": "NousResearch/hermes-agent",
         "url": "https://github.com/NousResearch/hermes-agent",
         "description": "The agent that grows with you",
-        "stars": 273058,
+        "stars": 273453,
         "language": "Python",
-        "updatedAt": "2026-12-16T01:58:50Z"
+        "updatedAt": "2026-12-16T16:49:50Z"
       },
       {
         "name": "firecrawl/firecrawl",
         "url": "https://github.com/firecrawl/firecrawl",
         "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-        "stars": 220771,
+        "stars": 221007,
         "language": "TypeScript",
-        "updatedAt": "2026-12-16T01:54:17Z"
+        "updatedAt": "2026-12-16T13:02:09Z"
       },
       {
         "name": "DietrichGebert/ponytail",
         "url": "https://github.com/DietrichGebert/ponytail",
         "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-        "stars": 213980,
+        "stars": 214499,
         "language": "JavaScript",
         "updatedAt": "2026-12-14T17:44:57Z"
       },
@@ -140,47 +140,47 @@
         "name": "ollama/ollama",
         "url": "https://github.com/ollama/ollama",
         "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-        "stars": 190304,
+        "stars": 190375,
         "language": "Go",
-        "updatedAt": "2026-12-16T01:54:15Z"
+        "updatedAt": "2026-12-16T16:39:56Z"
       },
       {
         "name": "Significant-Gravitas/AutoGPT",
         "url": "https://github.com/Significant-Gravitas/AutoGPT",
         "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-        "stars": 188528,
+        "stars": 188539,
         "language": "Python",
-        "updatedAt": "2026-12-16T01:53:08Z"
+        "updatedAt": "2026-12-16T16:24:09Z"
       },
       {
         "name": "f/prompts.chat",
         "url": "https://github.com/f/prompts.chat",
         "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-        "stars": 180105,
+        "stars": 180147,
         "language": "MDX",
-        "updatedAt": "2026-12-15T07:03:39Z"
+        "updatedAt": "2026-12-16T08:24:02Z"
       },
       {
         "name": "huggingface/transformers",
         "url": "https://github.com/huggingface/transformers",
         "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
-        "stars": 169882,
+        "stars": 169909,
         "language": "Python",
-        "updatedAt": "2026-12-15T23:11:31Z"
+        "updatedAt": "2026-12-16T16:45:06Z"
       },
       {
         "name": "langgenius/dify",
         "url": "https://github.com/langgenius/dify",
         "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-        "stars": 163129,
+        "stars": 163160,
         "language": "Python",
-        "updatedAt": "2026-12-16T00:05:29Z"
+        "updatedAt": "2026-12-16T16:15:35Z"
       },
       {
         "name": "Graphify-Labs/graphify",
         "url": "https://github.com/Graphify-Labs/graphify",
         "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-        "stars": 161405,
+        "stars": 161672,
         "language": "Python",
         "updatedAt": "2026-12-13T21:58:48Z"
       },
@@ -188,17 +188,17 @@
         "name": "open-webui/open-webui",
         "url": "https://github.com/open-webui/open-webui",
         "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-        "stars": 161171,
+        "stars": 161238,
         "language": "Svelte",
-        "updatedAt": "2026-12-15T22:30:46Z"
+        "updatedAt": "2026-12-16T15:25:33Z"
       },
       {
         "name": "Snailclimb/JavaGuide",
         "url": "https://github.com/Snailclimb/JavaGuide",
         "description": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
-        "stars": 159889,
+        "stars": 159900,
         "language": "JavaScript",
-        "updatedAt": "2026-12-11T11:22:55Z"
+        "updatedAt": "2026-12-16T15:30:39Z"
       }
     ],
     "bbc": [
@@ -244,16 +244,16 @@
         "label": "SPY · S&P 500",
         "items": [
           {
-            "title": "Stock futures fall as S&P 500 teeters on brink of losing gains for 2026: Live updates",
-            "url": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html",
+            "title": "The stock market has a new biggest worry heading into 2027 that has replaced tech valuations",
+            "url": "https://www.cnbc.com/2026/12/16/deutsche-bank-2027-cyber-risk-survey.html",
             "publisher": "CNBC",
             "date": "2026-12-16"
           },
           {
-            "title": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
-            "url": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html",
+            "title": "Wall Street under pressure as 2026 gains slip away",
+            "url": "https://www.cnbc.com/2026/12/16/briefing-room-stock-markets-sell-off.html",
             "publisher": "CNBC",
-            "date": "2026-12-15"
+            "date": "2026-12-16"
           },
           {
             "title": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
@@ -267,6 +267,12 @@
         "key": "QQQ",
         "label": "QQQ · Nasdaq",
         "items": [
+          {
+            "title": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
+            "url": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
+            "publisher": "CNBC",
+            "date": "2026-12-16"
+          },
           {
             "title": "Don't look now: Nasdaq-100 nears ‘death cross’ technical pattern",
             "url": "https://www.cnbc.com/2026/12/14/dont-look-now-nasdaq-100-nears-death-cross-technical-pattern.html",
@@ -286,22 +292,22 @@
         "label": "SMH · Chip stocks",
         "items": [
           {
-            "title": "Nvidia reportedly pauses AI chip shipments to China",
-            "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-            "publisher": "TechCrunch",
-            "date": "2026-12-15"
-          },
-          {
-            "title": "Nvidia halts China shipments of several AI chips that meet U.S. export rules: Reuters",
-            "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+            "title": "S&P 500 rises after nearly wiping out 2026 gain as Micron leads chip stock comeback: Live updates",
+            "url": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html",
             "publisher": "CNBC",
-            "date": "2026-12-15"
+            "date": "2026-12-16"
           },
           {
-            "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-            "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-            "publisher": "TechCrunch",
-            "date": "2026-12-14"
+            "title": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
+            "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
+            "publisher": "CNBC",
+            "date": "2026-12-16"
+          },
+          {
+            "title": "Police recover an estimated $200M in stolen Nvidia chips after pursuing a fleeing tractor-trailer",
+            "url": "https://apnews.com/article/nvidia-chips-stolen-025341a3f23c2fabbbe411d2d311cc8b",
+            "publisher": "AP News",
+            "date": "2026-12-16"
           }
         ]
       },
@@ -310,22 +316,22 @@
         "label": "NVDA · Nvidia",
         "items": [
           {
-            "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
-            "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
+            "title": "Stocks making the biggest moves Wednesday: Jabil, Allstate, Nvidia, Trimble, Cleveland-Cliffs & more",
+            "url": "https://www.cnbc.com/2026/12/16/stocks-moving-the-most-today-live-updates.html",
             "publisher": "CNBC",
             "date": "2026-12-16"
           },
           {
-            "title": "Nvidia shares fall below $120 mark to lowest close since May 2025",
-            "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
-            "publisher": "CNBC",
-            "date": "2026-12-15"
+            "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+            "url": "https://www.bbc.com/news/articles/cm742kd8j9qyo",
+            "publisher": "BBC",
+            "date": "2026-12-16"
           },
           {
-            "title": "Stocks making the biggest moves Tuesday: Nvidia, Oracle, Cloudflare, Kodiak Sciences & more",
-            "url": "https://www.cnbc.com/2026/12/15/stocks-moving-the-most-today-live-updates.html",
+            "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+            "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
             "publisher": "CNBC",
-            "date": "2026-12-15"
+            "date": "2026-12-16"
           }
         ]
       },
@@ -334,22 +340,22 @@
         "label": "GOOGL · Google",
         "items": [
           {
-            "title": "Google DeepMind chief urges No 10 to expand use of AI in UK defence",
-            "url": "https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence",
-            "publisher": "The Guardian",
-            "date": "2026-12-15"
-          },
-          {
-            "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
-            "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
+            "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
+            "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
             "publisher": "CNBC",
-            "date": "2026-12-14"
+            "date": "2026-12-16"
           },
           {
-            "title": "Google’s new Gemini agent takes on Muse and Instinct",
-            "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-            "publisher": "TechCrunch",
-            "date": "2026-12-14"
+            "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+            "url": "https://www.bbc.com/news/articles/c3pw4glkp202o",
+            "publisher": "BBC",
+            "date": "2026-12-16"
+          },
+          {
+            "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+            "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+            "publisher": "CNBC",
+            "date": "2026-12-16"
           }
         ]
       },
@@ -358,22 +364,22 @@
         "label": "AAPL · Apple",
         "items": [
           {
-            "title": "As the AI trade cracks, Apple's options are doing something unusual. Here's one way to play it",
-            "url": "https://www.cnbc.com/2026/12/15/as-the-ai-trade-cracks-apples-options-are-doing-something-unusual-heres-one-way-to-play-it.html",
+            "title": "Apple announces $8.5 billion deal with Micron for memory",
+            "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
             "publisher": "CNBC",
-            "date": "2026-12-15"
+            "date": "2026-12-16"
           },
           {
-            "title": "Apple delays AI listening features for Apple Watch to 'address feedback'",
-            "url": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
+            "title": "Apple is capping Siri AI just as it gives users more reasons to try it",
+            "url": "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html",
             "publisher": "CNBC",
-            "date": "2026-12-14"
+            "date": "2026-12-16"
           },
           {
-            "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-            "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-            "publisher": "TechCrunch",
-            "date": "2026-12-14"
+            "title": "Apple halts release of controversial watch features allowing users to record AI summaries of nearby conversations",
+            "url": "https://www.theguardian.com/technology/2026/dec/16/apple-watch-release-series-12-ultra-4-live-rewind-siri-summaries-transcripts-privacy",
+            "publisher": "The Guardian",
+            "date": "2026-12-16"
           }
         ]
       },
@@ -382,22 +388,22 @@
         "label": "META · Meta",
         "items": [
           {
-            "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
-            "url": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
-            "publisher": "CNBC",
-            "date": "2026-12-14"
+            "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+            "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+            "publisher": "TechCrunch",
+            "date": "2026-12-16"
           },
           {
-            "title": "Instagram, Facebook and WhatsApp access problems fixed, says Meta",
-            "url": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
-            "publisher": "The Guardian",
-            "date": "2026-12-14"
+            "title": "Meta launches changes for teens in US following $18bn settlement",
+            "url": "https://www.bbc.com/news/articles/cjzx9lrrnwl1o",
+            "publisher": "BBC",
+            "date": "2026-12-16"
           },
           {
-            "title": "Blow to Labor’s news media plan as Meta refuses to strike deals with Australian publishers",
-            "url": "https://www.theguardian.com/media/2026/dec/13/meta-refuses-news-media-bargaining-deals-australian-publishers-advertising-levy-labor",
-            "publisher": "The Guardian",
-            "date": "2026-12-12"
+            "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+            "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+            "publisher": "TechCrunch",
+            "date": "2026-12-16"
           }
         ]
       },
