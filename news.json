@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T16:53:42.990Z",
+  "generatedAt": "2026-12-17T12:40:20.911Z",
   "sources": {
     "anthropic": [
       {
@@ -108,31 +108,31 @@
         "name": "affaan-m/ECC",
         "url": "https://github.com/affaan-m/ECC",
         "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-        "stars": 323827,
+        "stars": 324143,
         "language": "JavaScript",
-        "updatedAt": "2026-12-16T02:51:03Z"
+        "updatedAt": "2026-12-17T12:01:39Z"
       },
       {
         "name": "NousResearch/hermes-agent",
         "url": "https://github.com/NousResearch/hermes-agent",
         "description": "The agent that grows with you",
-        "stars": 273453,
+        "stars": 273759,
         "language": "Python",
-        "updatedAt": "2026-12-16T16:49:50Z"
+        "updatedAt": "2026-12-17T12:39:41Z"
       },
       {
         "name": "firecrawl/firecrawl",
         "url": "https://github.com/firecrawl/firecrawl",
         "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-        "stars": 221007,
+        "stars": 221254,
         "language": "TypeScript",
-        "updatedAt": "2026-12-16T13:02:09Z"
+        "updatedAt": "2026-12-17T09:11:00Z"
       },
       {
         "name": "DietrichGebert/ponytail",
         "url": "https://github.com/DietrichGebert/ponytail",
         "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-        "stars": 214499,
+        "stars": 215092,
         "language": "JavaScript",
         "updatedAt": "2026-12-14T17:44:57Z"
       },
@@ -140,23 +140,23 @@
         "name": "ollama/ollama",
         "url": "https://github.com/ollama/ollama",
         "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-        "stars": 190375,
+        "stars": 190463,
         "language": "Go",
-        "updatedAt": "2026-12-16T16:39:56Z"
+        "updatedAt": "2026-12-17T08:41:47Z"
       },
       {
         "name": "Significant-Gravitas/AutoGPT",
         "url": "https://github.com/Significant-Gravitas/AutoGPT",
         "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-        "stars": 188539,
+        "stars": 188566,
         "language": "Python",
-        "updatedAt": "2026-12-16T16:24:09Z"
+        "updatedAt": "2026-12-17T12:16:37Z"
       },
       {
         "name": "f/prompts.chat",
         "url": "https://github.com/f/prompts.chat",
         "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-        "stars": 180147,
+        "stars": 180195,
         "language": "MDX",
         "updatedAt": "2026-12-16T08:24:02Z"
       },
@@ -164,44 +164,51 @@
         "name": "huggingface/transformers",
         "url": "https://github.com/huggingface/transformers",
         "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
-        "stars": 169909,
+        "stars": 169945,
         "language": "Python",
-        "updatedAt": "2026-12-16T16:45:06Z"
+        "updatedAt": "2026-12-17T12:30:29Z"
       },
       {
         "name": "langgenius/dify",
         "url": "https://github.com/langgenius/dify",
         "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-        "stars": 163160,
+        "stars": 163224,
         "language": "Python",
-        "updatedAt": "2026-12-16T16:15:35Z"
+        "updatedAt": "2026-12-17T10:40:01Z"
       },
       {
         "name": "Graphify-Labs/graphify",
         "url": "https://github.com/Graphify-Labs/graphify",
         "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-        "stars": 161672,
+        "stars": 161968,
         "language": "Python",
-        "updatedAt": "2026-12-13T21:58:48Z"
+        "updatedAt": "2026-12-16T20:09:00Z"
       },
       {
         "name": "open-webui/open-webui",
         "url": "https://github.com/open-webui/open-webui",
         "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-        "stars": 161238,
+        "stars": 161327,
         "language": "Svelte",
-        "updatedAt": "2026-12-16T15:25:33Z"
+        "updatedAt": "2026-12-17T11:07:04Z"
       },
       {
         "name": "Snailclimb/JavaGuide",
         "url": "https://github.com/Snailclimb/JavaGuide",
         "description": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
-        "stars": 159900,
+        "stars": 159904,
         "language": "JavaScript",
-        "updatedAt": "2026-12-16T15:30:39Z"
+        "updatedAt": "2026-12-17T05:20:03Z"
       }
     ],
     "bbc": [
+      {
+        "title": "How to enjoy winter",
+        "url": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261217",
+        "date": "2026-12-17",
+        "description": "What is your favourite thing about winter?",
+        "audioUrl": "https://downloads.bbc.co.uk/learningenglish/features/6min/261217_6_minute_english_how_to_enjoy_winter_download.mp3"
+      },
       {
         "title": "The future of Vietnam’s coffee",
         "url": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261210",
@@ -244,22 +251,22 @@
         "label": "SPY · S&P 500",
         "items": [
           {
-            "title": "The stock market has a new biggest worry heading into 2027 that has replaced tech valuations",
-            "url": "https://www.cnbc.com/2026/12/16/deutsche-bank-2027-cyber-risk-survey.html",
-            "publisher": "CNBC",
-            "date": "2026-12-16"
-          },
-          {
             "title": "Wall Street under pressure as 2026 gains slip away",
             "url": "https://www.cnbc.com/2026/12/16/briefing-room-stock-markets-sell-off.html",
             "publisher": "CNBC",
-            "date": "2026-12-16"
+            "date": "2026-12-17"
           },
           {
-            "title": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
-            "url": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html",
+            "title": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
+            "url": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
             "publisher": "CNBC",
-            "date": "2026-12-15"
+            "date": "2026-12-17"
+          },
+          {
+            "title": "Jim Cramer explains why Wall Street needs some bad news — but not too much of it",
+            "url": "https://www.cnbc.com/2026/12/16/cramer-why-wall-street-needs-some-bad-news-but-not-too-much-of-it.html",
+            "publisher": "CNBC",
+            "date": "2026-12-16"
           }
         ]
       },
@@ -267,6 +274,12 @@
         "key": "QQQ",
         "label": "QQQ · Nasdaq",
         "items": [
+          {
+            "title": "Nasdaq futures jump for a second day as tech stocks attempt late 2026 comeback: Live updates",
+            "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html",
+            "publisher": "CNBC",
+            "date": "2026-12-17"
+          },
           {
             "title": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
             "url": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
@@ -278,12 +291,6 @@
             "url": "https://www.cnbc.com/2026/12/14/dont-look-now-nasdaq-100-nears-death-cross-technical-pattern.html",
             "publisher": "CNBC",
             "date": "2026-12-14"
-          },
-          {
-            "title": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
-            "url": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html",
-            "publisher": "CNBC",
-            "date": "2026-12-10"
           }
         ]
       },
@@ -292,21 +299,21 @@
         "label": "SMH · Chip stocks",
         "items": [
           {
-            "title": "S&P 500 rises after nearly wiping out 2026 gain as Micron leads chip stock comeback: Live updates",
-            "url": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html",
-            "publisher": "CNBC",
-            "date": "2026-12-16"
-          },
-          {
-            "title": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
-            "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
-            "publisher": "CNBC",
-            "date": "2026-12-16"
-          },
-          {
-            "title": "Police recover an estimated $200M in stolen Nvidia chips after pursuing a fleeing tractor-trailer",
+            "title": "California police chase uncovers more than $200M worth of stolen Nvidia chips",
             "url": "https://apnews.com/article/nvidia-chips-stolen-025341a3f23c2fabbbe411d2d311cc8b",
             "publisher": "AP News",
+            "date": "2026-12-17"
+          },
+          {
+            "title": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
+            "url": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html",
+            "publisher": "CNBC",
+            "date": "2026-12-16"
+          },
+          {
+            "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
+            "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
+            "publisher": "CNBC",
             "date": "2026-12-16"
           }
         ]
@@ -316,22 +323,22 @@
         "label": "NVDA · Nvidia",
         "items": [
           {
-            "title": "Stocks making the biggest moves Wednesday: Jabil, Allstate, Nvidia, Trimble, Cleveland-Cliffs & more",
-            "url": "https://www.cnbc.com/2026/12/16/stocks-moving-the-most-today-live-updates.html",
+            "title": "Lutnick testimony live updates: Commerce secretary faces grilling on Nvidia chip sales",
+            "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
             "publisher": "CNBC",
-            "date": "2026-12-16"
+            "date": "2026-12-17"
           },
           {
-            "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-            "url": "https://www.bbc.com/news/articles/cm742kd8j9qyo",
-            "publisher": "BBC",
-            "date": "2026-12-16"
+            "title": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
+            "url": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html",
+            "publisher": "CNBC",
+            "date": "2026-12-17"
           },
           {
-            "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
-            "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+            "title": "Chip stocks rally ahead of Lutnick's Nvidia grilling",
+            "url": "https://www.cnbc.com/2026/12/17/nvidia-lutnick-testimony-chips-tech-rebound.html",
             "publisher": "CNBC",
-            "date": "2026-12-16"
+            "date": "2026-12-17"
           }
         ]
       },
@@ -340,21 +347,21 @@
         "label": "GOOGL · Google",
         "items": [
           {
-            "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
-            "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
-            "publisher": "CNBC",
-            "date": "2026-12-16"
-          },
-          {
             "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
             "url": "https://www.bbc.com/news/articles/c3pw4glkp202o",
             "publisher": "BBC",
+            "date": "2026-12-17"
+          },
+          {
+            "title": "Google launches Titanium, its first dedicated frontier cyber model",
+            "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+            "publisher": "TechCrunch",
             "date": "2026-12-16"
           },
           {
-            "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
-            "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
-            "publisher": "CNBC",
+            "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+            "url": "https://www.bbc.com/news/articles/cr782p8756ggo",
+            "publisher": "BBC",
             "date": "2026-12-16"
           }
         ]
@@ -388,21 +395,21 @@
         "label": "META · Meta",
         "items": [
           {
-            "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-            "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+            "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+            "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
             "publisher": "TechCrunch",
+            "date": "2026-12-17"
+          },
+          {
+            "title": "Meta planned to scan and destroy books to train AI systems, documents show",
+            "url": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show",
+            "publisher": "The Guardian",
             "date": "2026-12-16"
           },
           {
-            "title": "Meta launches changes for teens in US following $18bn settlement",
-            "url": "https://www.bbc.com/news/articles/cjzx9lrrnwl1o",
-            "publisher": "BBC",
-            "date": "2026-12-16"
-          },
-          {
-            "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-            "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-            "publisher": "TechCrunch",
+            "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+            "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+            "publisher": "CNBC",
             "date": "2026-12-16"
           }
         ]
@@ -416,17 +423,17 @@
             "url": "https://gizmodo.com/how-bad-are-the-gas-turbines-powering-grok-bad-enough-to-track-from-space-2000851464",
             "publisher": "Gizmodo",
             "date": "2026-12-10"
-          },
-          {
-            "title": "Google Unveils ‘Minis,’ Its Response to Muse, Dots, and Grok Bot",
-            "url": "https://gizmodo.com/google-unveils-minis-its-response-to-muse-dots-and-grok-bot-2000850998",
-            "publisher": "Gizmodo",
-            "date": "2026-12-09"
           }
         ]
       }
     ],
     "china": [
+      {
+        "title": "Young Africans hired to play video games for Chinese players",
+        "url": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o",
+        "publisher": "BBC",
+        "date": "2026-12-17"
+      },
       {
         "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
         "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o",
@@ -468,12 +475,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go",
         "publisher": "BBC",
         "date": "2026-12-04"
-      },
-      {
-        "title": "'Bossy CEOs' and time travel: China cracks down on microdrama tropes as industry booms",
-        "url": "https://www.bbc.co.uk/news/articles/cr5y1v37jnz0o",
-        "publisher": "BBC",
-        "date": "2026-12-03"
       }
     ]
   }
