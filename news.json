@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T11:42:39.040Z",
+  "generatedAt": "2026-12-20T11:50:11.603Z",
   "sources": {
     "anthropic": [
       {
@@ -108,31 +108,31 @@
         "name": "affaan-m/ECC",
         "url": "https://github.com/affaan-m/ECC",
         "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-        "stars": 324876,
+        "stars": 325419,
         "language": "JavaScript",
-        "updatedAt": "2026-12-19T10:14:38Z"
+        "updatedAt": "2026-12-20T11:43:03Z"
       },
       {
         "name": "NousResearch/hermes-agent",
         "url": "https://github.com/NousResearch/hermes-agent",
         "description": "The agent that grows with you",
-        "stars": 274398,
+        "stars": 274705,
         "language": "Python",
-        "updatedAt": "2026-12-19T11:41:28Z"
+        "updatedAt": "2026-12-20T11:48:00Z"
       },
       {
         "name": "firecrawl/firecrawl",
         "url": "https://github.com/firecrawl/firecrawl",
         "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-        "stars": 221842,
+        "stars": 222141,
         "language": "TypeScript",
-        "updatedAt": "2026-12-18T23:07:23Z"
+        "updatedAt": "2026-12-20T03:53:48Z"
       },
       {
         "name": "DietrichGebert/ponytail",
         "url": "https://github.com/DietrichGebert/ponytail",
         "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-        "stars": 216293,
+        "stars": 216918,
         "language": "JavaScript",
         "updatedAt": "2026-12-14T17:44:57Z"
       },
@@ -140,47 +140,47 @@
         "name": "ollama/ollama",
         "url": "https://github.com/ollama/ollama",
         "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-        "stars": 190695,
+        "stars": 190812,
         "language": "Go",
-        "updatedAt": "2026-12-19T08:04:34Z"
+        "updatedAt": "2026-12-19T20:14:55Z"
       },
       {
         "name": "Significant-Gravitas/AutoGPT",
         "url": "https://github.com/Significant-Gravitas/AutoGPT",
         "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-        "stars": 188613,
+        "stars": 188635,
         "language": "Python",
-        "updatedAt": "2026-12-19T11:35:59Z"
+        "updatedAt": "2026-12-20T11:46:59Z"
       },
       {
         "name": "f/prompts.chat",
         "url": "https://github.com/f/prompts.chat",
         "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-        "stars": 180353,
+        "stars": 180405,
         "language": "MDX",
-        "updatedAt": "2026-12-19T07:05:37Z"
+        "updatedAt": "2026-12-20T07:11:01Z"
       },
       {
         "name": "huggingface/transformers",
         "url": "https://github.com/huggingface/transformers",
         "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
-        "stars": 170004,
+        "stars": 170043,
         "language": "Python",
-        "updatedAt": "2026-12-19T10:39:00Z"
+        "updatedAt": "2026-12-20T10:47:35Z"
       },
       {
         "name": "langgenius/dify",
         "url": "https://github.com/langgenius/dify",
         "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-        "stars": 163331,
+        "stars": 163379,
         "language": "Python",
-        "updatedAt": "2026-12-19T11:36:53Z"
+        "updatedAt": "2026-12-20T11:46:11Z"
       },
       {
         "name": "Graphify-Labs/graphify",
         "url": "https://github.com/Graphify-Labs/graphify",
         "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-        "stars": 162610,
+        "stars": 162999,
         "language": "Python",
         "updatedAt": "2026-12-18T09:30:57Z"
       },
@@ -188,17 +188,17 @@
         "name": "open-webui/open-webui",
         "url": "https://github.com/open-webui/open-webui",
         "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-        "stars": 161480,
+        "stars": 161563,
         "language": "Svelte",
-        "updatedAt": "2026-12-19T11:41:07Z"
+        "updatedAt": "2026-12-19T12:00:52Z"
       },
       {
         "name": "Snailclimb/JavaGuide",
         "url": "https://github.com/Snailclimb/JavaGuide",
-        "description": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
-        "stars": 159923,
+        "description": "后端+AI 全栈面试指南，覆盖Java、Go、计算机基础、数据库、分布式、高并发、系统设计、 AI 应用开发和 AI 编程。",
+        "stars": 159922,
         "language": "JavaScript",
-        "updatedAt": "2026-12-17T05:20:03Z"
+        "updatedAt": "2026-12-19T15:15:55Z"
       }
     ],
     "bbc": [
@@ -236,13 +236,6 @@
         "date": "2026-11-22",
         "description": "Could mixing younger and older generations together help us stay more healthy?",
         "audioUrl": "https://downloads.bbc.co.uk/learningenglish/features/6min/261112_6_minute_english_learning_from_different_generations_download.mp3"
-      },
-      {
-        "title": "Are microplastics harming us?",
-        "url": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261119",
-        "date": "2026-11-19",
-        "description": "What's the last plastic thing you used?",
-        "audioUrl": "https://downloads.bbc.co.uk/learningenglish/features/6min/261119_6_minute_english_are_microplastics_harming_us_download.mp3"
       }
     ],
     "markets": [
@@ -251,10 +244,10 @@
         "label": "SPY · S&P 500",
         "items": [
           {
-            "title": "Micron earnings test tech-fueled stock market rally",
-            "url": "https://www.cnbc.com/2026/12/18/micron-earnings-tech-stock-market.html",
+            "title": "The resilient S&P 500 is about to pull off a feat this year that it's never done before",
+            "url": "https://www.cnbc.com/2026/12/19/sp-500-2026-eight-down-months.html",
             "publisher": "CNBC",
-            "date": "2026-12-18"
+            "date": "2026-12-19"
           },
           {
             "title": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
@@ -269,6 +262,12 @@
         "label": "QQQ · Nasdaq",
         "items": [
           {
+            "title": "Dow gains 600 points, Nasdaq rises almost 2% to cap three-day rebound",
+            "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
+            "publisher": "CNBC",
+            "date": "2026-12-18"
+          },
+          {
             "title": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
             "url": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
             "publisher": "CNBC",
@@ -279,12 +278,6 @@
             "url": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
             "publisher": "CNBC",
             "date": "2026-12-16"
-          },
-          {
-            "title": "Don't look now: Nasdaq-100 nears ‘death cross’ technical pattern",
-            "url": "https://www.cnbc.com/2026/12/14/dont-look-now-nasdaq-100-nears-death-cross-technical-pattern.html",
-            "publisher": "CNBC",
-            "date": "2026-12-14"
           }
         ]
       },
@@ -305,8 +298,8 @@
             "date": "2026-12-18"
           },
           {
-            "title": "Stocks making the biggest moves Friday: Fortinet, Carnival, Darden Restaurants, Nike, Micron & more",
-            "url": "https://www.cnbc.com/2026/12/18/stocks-moving-the-most-today-live-updates.html",
+            "title": "Micron earnings test tech-fueled stock market rally",
+            "url": "https://www.cnbc.com/2026/12/18/micron-earnings-tech-stock-market.html",
             "publisher": "CNBC",
             "date": "2026-12-18"
           }
@@ -341,21 +334,21 @@
         "label": "GOOGL · Google",
         "items": [
           {
+            "title": "Second Google engineer resigns publicly amid AI concerns",
+            "url": "https://apnews.com/article/google-engineer-resigns-neel-nanda-jeff-klingner-fd1a6e106b8c44c65e6a79ed0a0fbab1",
+            "publisher": "AP News",
+            "date": "2026-12-19"
+          },
+          {
             "title": "I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda",
             "url": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
             "publisher": "The Guardian",
             "date": "2026-12-18"
           },
           {
-            "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
-            "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
-            "publisher": "The Guardian",
-            "date": "2026-12-18"
-          },
-          {
-            "title": "Google launches Gemini Helium AI model that can cut coding costs",
-            "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
-            "publisher": "CNBC",
+            "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+            "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+            "publisher": "TechCrunch",
             "date": "2026-12-18"
           }
         ]
@@ -429,7 +422,7 @@
     ],
     "china": [
       {
-        "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
+        "title": "Activist Joshua Wong was jailed for 10 years - his friends say he's worried they'll forget him",
         "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o",
         "publisher": "BBC",
         "date": "2026-12-18"
