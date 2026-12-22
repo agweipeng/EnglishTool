@@ -1,14 +1,18 @@
 {
-  "generatedAt": "2026-12-21T14:40:06.770Z",
+  "generatedAt": "2026-12-22T13:43:40.488Z",
   "sources": {
     "anthropic": [
       {
-        "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report We’re publishing two…",
-        "url": "https://www.anthropic.com/news/risk-report-updates"
-      },
-      {
         "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography We're publishing a…",
         "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+      },
+      {
+        "title": "Updating Claude’s constitution We’ve updated Claude’s constitution, which describes the character…",
+        "url": "https://www.anthropic.com/news/updating-claudes-constitution"
+      },
+      {
+        "title": "Piloting a speed limit on AI self-improvement",
+        "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
       },
       {
         "title": "Expanding our safeguards on AI research",
@@ -27,12 +31,8 @@
         "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
       },
       {
-        "title": "Joint statement on transition to post-quantum cryptography",
-        "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
-      },
-      {
-        "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’…",
-        "url": "https://www.anthropic.com/news/ipo-close"
+        "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+        "url": "https://www.anthropic.com/news/risk-report-updates"
       }
     ],
     "openai": [
@@ -49,6 +49,10 @@
         "url": "https://openai.com/index/gpt-ada-physics/"
       },
       {
+        "title": "Introducing GPT-6.2 Cyber Product Dec 21, 2026",
+        "url": "https://openai.com/index/introducing-gpt-6-2-cyber/"
+      },
+      {
         "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research Research Dec 18, 2026",
         "url": "https://openai.com/index/human-oversight-of-ai-research/"
       },
@@ -63,10 +67,6 @@
       {
         "title": "Market beyond your means Product Dec 18, 2026",
         "url": "https://openai.com/index/market-beyond-your-means/"
-      },
-      {
-        "title": "The judgement bubble Intelligence Age Dec 15, 2026",
-        "url": "https://openai.com/index/the-judgement-bubble/"
       }
     ],
     "google": [
@@ -108,63 +108,63 @@
         "name": "affaan-m/ECC",
         "url": "https://github.com/affaan-m/ECC",
         "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-        "stars": 326076,
+        "stars": 326619,
         "language": "JavaScript",
-        "updatedAt": "2026-12-21T14:30:43Z"
+        "updatedAt": "2026-12-22T11:17:20Z"
       },
       {
         "name": "NousResearch/hermes-agent",
         "url": "https://github.com/NousResearch/hermes-agent",
         "description": "The agent that grows with you",
-        "stars": 275088,
+        "stars": 275383,
         "language": "Python",
-        "updatedAt": "2026-12-21T14:37:08Z"
+        "updatedAt": "2026-12-22T13:41:20Z"
       },
       {
         "name": "firecrawl/firecrawl",
         "url": "https://github.com/firecrawl/firecrawl",
         "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-        "stars": 222583,
+        "stars": 222926,
         "language": "TypeScript",
-        "updatedAt": "2026-12-21T12:59:15Z"
+        "updatedAt": "2026-12-22T13:03:36Z"
       },
       {
         "name": "ollama/ollama",
         "url": "https://github.com/ollama/ollama",
         "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-        "stars": 190936,
+        "stars": 191045,
         "language": "Go",
-        "updatedAt": "2026-12-21T08:58:51Z"
+        "updatedAt": "2026-12-22T08:28:19Z"
       },
       {
         "name": "Significant-Gravitas/AutoGPT",
         "url": "https://github.com/Significant-Gravitas/AutoGPT",
         "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-        "stars": 188662,
+        "stars": 188672,
         "language": "Python",
-        "updatedAt": "2026-12-21T13:15:18Z"
+        "updatedAt": "2026-12-22T13:04:00Z"
       },
       {
         "name": "f/prompts.chat",
         "url": "https://github.com/f/prompts.chat",
         "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-        "stars": 180467,
+        "stars": 180542,
         "language": "MDX",
-        "updatedAt": "2026-12-21T07:07:22Z"
+        "updatedAt": "2026-12-22T07:02:49Z"
       },
       {
         "name": "huggingface/transformers",
         "url": "https://github.com/huggingface/transformers",
         "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
-        "stars": 170090,
+        "stars": 170148,
         "language": "Python",
-        "updatedAt": "2026-12-21T14:38:27Z"
+        "updatedAt": "2026-12-22T13:38:55Z"
       },
       {
         "name": "Graphify-Labs/graphify",
         "url": "https://github.com/Graphify-Labs/graphify",
         "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-        "stars": 163466,
+        "stars": 163811,
         "language": "Python",
         "updatedAt": "2026-12-20T21:13:47Z"
       },
@@ -172,23 +172,23 @@
         "name": "langgenius/dify",
         "url": "https://github.com/langgenius/dify",
         "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-        "stars": 163458,
+        "stars": 163535,
         "language": "Python",
-        "updatedAt": "2026-12-21T14:35:00Z"
+        "updatedAt": "2026-12-22T13:42:17Z"
       },
       {
         "name": "open-webui/open-webui",
         "url": "https://github.com/open-webui/open-webui",
         "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-        "stars": 161651,
+        "stars": 161730,
         "language": "Svelte",
-        "updatedAt": "2026-12-21T14:26:43Z"
+        "updatedAt": "2026-12-21T19:00:52Z"
       },
       {
         "name": "Snailclimb/JavaGuide",
         "url": "https://github.com/Snailclimb/JavaGuide",
         "description": "后端+AI 全栈面试指南，覆盖Java、Go、计算机基础、数据库、分布式、高并发、系统设计、 AI 应用开发和 AI 编程。",
-        "stars": 159938,
+        "stars": 159943,
         "language": "JavaScript",
         "updatedAt": "2026-12-19T15:15:55Z"
       },
@@ -196,9 +196,9 @@
         "name": "langchain-ai/langchain",
         "url": "https://github.com/langchain-ai/langchain",
         "description": "The agent engineering platform.",
-        "stars": 151029,
+        "stars": 151087,
         "language": "Python",
-        "updatedAt": "2026-12-21T08:40:13Z"
+        "updatedAt": "2026-12-22T08:22:22Z"
       }
     ],
     "bbc": [
@@ -244,22 +244,22 @@
         "label": "SPY · S&P 500",
         "items": [
           {
-            "title": "Running shoes are booming. Wall Street isn't sold",
-            "url": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
+            "title": "Four investing themes emerging on Wall Street for 2027",
+            "url": "https://www.cnbc.com/2026/12/22/wall-street-investing-themes-2027.html",
             "publisher": "CNBC",
-            "date": "2026-12-20"
+            "date": "2026-12-22"
           },
           {
-            "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
-            "url": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
+            "title": "Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround",
+            "url": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html",
             "publisher": "CNBC",
-            "date": "2026-12-20"
+            "date": "2026-12-21"
           },
           {
-            "title": "Micron earnings test tech-fueled stock market rally",
-            "url": "https://www.cnbc.com/2026/12/18/micron-earnings-tech-stock-market.html",
+            "title": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
+            "url": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html",
             "publisher": "CNBC",
-            "date": "2026-12-18"
+            "date": "2026-12-15"
           }
         ]
       },
@@ -292,22 +292,22 @@
         "label": "SMH · Chip stocks",
         "items": [
           {
-            "title": "US Senate passes new chip export controls",
-            "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+            "title": "Chip stocks fall after House passes bill tightening AI export controls",
+            "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+            "publisher": "CNBC",
+            "date": "2026-12-22"
+          },
+          {
+            "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+            "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
             "publisher": "TechCrunch",
-            "date": "2026-12-20"
+            "date": "2026-12-21"
           },
           {
-            "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-            "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-            "publisher": "CNBC",
-            "date": "2026-12-20"
-          },
-          {
-            "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-            "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
-            "publisher": "CNBC",
-            "date": "2026-12-18"
+            "title": "China vows measures against US laws to restrict AI chip exports",
+            "url": "https://www.bbc.com/news/articles/cqp88nw0nxyyo",
+            "publisher": "BBC",
+            "date": "2026-12-21"
           }
         ]
       },
@@ -316,21 +316,21 @@
         "label": "NVDA · Nvidia",
         "items": [
           {
-            "title": "Here are Monday's biggest analyst calls: Anthropic, Nvidia, SpaceX, Tesla, Apple, Dollar General & more",
-            "url": "https://www.cnbc.com/2026/12/21/monday-big-wall-street-calls-from-stocks-like-nvidia.html",
+            "title": "Stocks making the biggest moves premarket Tuesday: Nvidia, AMD, Qualcomm, FMC, Amrize & more",
+            "url": "https://www.cnbc.com/2026/12/22/stocks-making-the-biggest-moves-premarket-tuesday-nvidia-amd-qualcomm-fmc-amrize.html",
             "publisher": "CNBC",
-            "date": "2026-12-21"
+            "date": "2026-12-22"
           },
           {
-            "title": "Nvidia customer Megaspeed could face further action in Singapore",
-            "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
-            "publisher": "CNBC",
-            "date": "2026-12-21"
+            "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+            "url": "https://www.bbc.com/news/articles/ckq66r34m9z0o",
+            "publisher": "BBC",
+            "date": "2026-12-22"
           },
           {
-            "title": "US Senate passes export-control bill amid Nvidia concerns",
-            "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
-            "publisher": "The Guardian",
+            "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+            "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+            "publisher": "CNBC",
             "date": "2026-12-21"
           }
         ]
@@ -340,22 +340,22 @@
         "label": "GOOGL · Google",
         "items": [
           {
+            "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+            "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+            "publisher": "TechCrunch",
+            "date": "2026-12-21"
+          },
+          {
+            "title": "Another AI employee leaves Google over frontier pacing concerns",
+            "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+            "publisher": "TechCrunch",
+            "date": "2026-12-21"
+          },
+          {
             "title": "Second Google engineer resigns publicly amid AI concerns",
             "url": "https://apnews.com/article/google-engineer-resigns-neel-nanda-jeff-klingner-fd1a6e106b8c44c65e6a79ed0a0fbab1",
             "publisher": "AP News",
             "date": "2026-12-19"
-          },
-          {
-            "title": "I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda",
-            "url": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
-            "publisher": "The Guardian",
-            "date": "2026-12-18"
-          },
-          {
-            "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
-            "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
-            "publisher": "The Guardian",
-            "date": "2026-12-18"
           }
         ]
       },
@@ -388,22 +388,22 @@
         "label": "META · Meta",
         "items": [
           {
-            "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-            "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+            "title": "Muse on Meta Smart Glasses Hands-On: Equal Parts Useful and Scary",
+            "url": "https://gizmodo.com/muse-meta-smart-glasses-ray-ban-hands-on-2000854666",
+            "publisher": "Gizmodo",
+            "date": "2026-12-21"
+          },
+          {
+            "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+            "url": "https://www.bbc.com/news/articles/cm4gnnnyq5pzo",
+            "publisher": "BBC",
+            "date": "2026-12-18"
+          },
+          {
+            "title": "Meta’s Muse wants to be the voice of your app",
+            "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
             "publisher": "TechCrunch",
             "date": "2026-12-17"
-          },
-          {
-            "title": "Muse arrives on Meta AI glasses in the US",
-            "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-            "publisher": "TechCrunch",
-            "date": "2026-12-16"
-          },
-          {
-            "title": "Meta planned to scan and destroy books to train AI systems, documents show",
-            "url": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show",
-            "publisher": "The Guardian",
-            "date": "2026-12-16"
           }
         ]
       },
@@ -416,12 +416,6 @@
             "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
             "publisher": "TechCrunch",
             "date": "2026-12-17"
-          },
-          {
-            "title": "The latest on Grok’s gross AI deepfakes problem",
-            "url": "https://www.theverge.com/news/859715/x-grok-ai-deepfakes",
-            "publisher": "The Verge",
-            "date": "2026-12-15"
           }
         ]
       }
