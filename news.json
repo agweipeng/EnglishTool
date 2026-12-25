@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T13:31:10.068Z",
+  "generatedAt": "2026-12-25T13:21:48.852Z",
   "sources": {
     "anthropic": [
       {
@@ -108,7 +108,7 @@
         "name": "affaan-m/ECC",
         "url": "https://github.com/affaan-m/ECC",
         "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-        "stars": 327688,
+        "stars": 328498,
         "language": "JavaScript",
         "updatedAt": "2026-12-23T12:51:01Z"
       },
@@ -116,39 +116,39 @@
         "name": "NousResearch/hermes-agent",
         "url": "https://github.com/NousResearch/hermes-agent",
         "description": "The agent that grows with you",
-        "stars": 275884,
+        "stars": 276119,
         "language": "Python",
-        "updatedAt": "2026-12-24T13:30:25Z"
+        "updatedAt": "2026-12-25T13:18:23Z"
       },
       {
         "name": "firecrawl/firecrawl",
         "url": "https://github.com/firecrawl/firecrawl",
         "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-        "stars": 223630,
+        "stars": 223890,
         "language": "TypeScript",
-        "updatedAt": "2026-12-24T12:52:56Z"
+        "updatedAt": "2026-12-25T07:58:35Z"
       },
       {
         "name": "ollama/ollama",
         "url": "https://github.com/ollama/ollama",
         "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-        "stars": 191263,
+        "stars": 191360,
         "language": "Go",
-        "updatedAt": "2026-12-24T04:44:23Z"
+        "updatedAt": "2026-12-25T07:29:04Z"
       },
       {
         "name": "Significant-Gravitas/AutoGPT",
         "url": "https://github.com/Significant-Gravitas/AutoGPT",
         "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-        "stars": 188705,
+        "stars": 188724,
         "language": "Python",
-        "updatedAt": "2026-12-24T13:26:29Z"
+        "updatedAt": "2026-12-25T13:20:07Z"
       },
       {
         "name": "f/prompts.chat",
         "url": "https://github.com/f/prompts.chat",
         "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-        "stars": 180805,
+        "stars": 181469,
         "language": "MDX",
         "updatedAt": "2026-12-24T07:09:33Z"
       },
@@ -156,15 +156,15 @@
         "name": "huggingface/transformers",
         "url": "https://github.com/huggingface/transformers",
         "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
-        "stars": 170199,
+        "stars": 170275,
         "language": "Python",
-        "updatedAt": "2026-12-24T13:24:33Z"
+        "updatedAt": "2026-12-25T00:53:58Z"
       },
       {
         "name": "Graphify-Labs/graphify",
         "url": "https://github.com/Graphify-Labs/graphify",
         "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-        "stars": 164560,
+        "stars": 164835,
         "language": "Python",
         "updatedAt": "2026-12-23T23:33:17Z"
       },
@@ -172,23 +172,23 @@
         "name": "langgenius/dify",
         "url": "https://github.com/langgenius/dify",
         "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-        "stars": 163648,
+        "stars": 163700,
         "language": "Python",
-        "updatedAt": "2026-12-24T13:30:31Z"
+        "updatedAt": "2026-12-25T13:18:25Z"
       },
       {
         "name": "open-webui/open-webui",
         "url": "https://github.com/open-webui/open-webui",
         "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-        "stars": 161932,
+        "stars": 162037,
         "language": "Svelte",
-        "updatedAt": "2026-12-24T04:49:12Z"
+        "updatedAt": "2026-12-25T03:42:03Z"
       },
       {
         "name": "Snailclimb/JavaGuide",
         "url": "https://github.com/Snailclimb/JavaGuide",
         "description": "从 Java 面试到后端 + AI 全栈开发，覆盖 Java、Go、Python、计算机基础、数据库、分布式、高并发、系统设计、AI 应用开发和 AI 编程。",
-        "stars": 159987,
+        "stars": 159992,
         "language": "JavaScript",
         "updatedAt": "2026-12-24T03:50:16Z"
       },
@@ -196,9 +196,9 @@
         "name": "langchain-ai/langchain",
         "url": "https://github.com/langchain-ai/langchain",
         "description": "The agent engineering platform.",
-        "stars": 151141,
+        "stars": 151177,
         "language": "Python",
-        "updatedAt": "2026-12-24T08:10:03Z"
+        "updatedAt": "2026-12-25T08:09:30Z"
       }
     ],
     "bbc": [
@@ -280,6 +280,12 @@
         "label": "SMH · Chip stocks",
         "items": [
           {
+            "title": "China stocks head for worst week in two months as tighter US chip curbs hit sentiment",
+            "url": "https://www.cnbc.com/2026/12/25/china-stocks-head-for-worst-week-in-two-months-as-tighter-us-chip-curbs-hit-sentiment-.html",
+            "publisher": "CNBC",
+            "date": "2026-12-25"
+          },
+          {
             "title": "SK Hynix says it will invest $10 billion in AI, semiconductors",
             "url": "https://www.cnbc.com/2026/12/24/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors.html",
             "publisher": "CNBC",
@@ -288,12 +294,6 @@
           {
             "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
             "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-            "publisher": "CNBC",
-            "date": "2026-12-23"
-          },
-          {
-            "title": "Trump leaves open whether he’ll sign AI chip export control bill",
-            "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
             "publisher": "CNBC",
             "date": "2026-12-23"
           }
@@ -358,10 +358,10 @@
             "date": "2026-12-22"
           },
           {
-            "title": "Fired Apple employees set up worker-owned ‘Genius Bar’ service",
-            "url": "https://www.theguardian.com/us-news/2026/dec/17/apple-rival-genius-bar",
-            "publisher": "The Guardian",
-            "date": "2026-12-17"
+            "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+            "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+            "publisher": "TechCrunch",
+            "date": "2026-12-22"
           }
         ]
       },
@@ -370,36 +370,29 @@
         "label": "META · Meta",
         "items": [
           {
-            "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-            "url": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html",
-            "publisher": "CNBC",
-            "date": "2026-12-24"
-          },
-          {
             "title": "Sale of Meta smart glasses banned in Netherlands",
             "url": "https://www.bbc.com/news/articles/cqdrrd642v36o",
             "publisher": "BBC",
             "date": "2026-12-24"
           },
           {
-            "title": "Meta is ‘glasslighting’ me on smart glasses privacy",
-            "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-            "publisher": "The Verge",
-            "date": "2026-12-23"
+            "title": "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns",
+            "url": "https://apnews.com/article/netherlands-meta-glasses-ban-18dbbeb3bfd5f4401945d70ae9c43b5f",
+            "publisher": "AP News",
+            "date": "2026-12-24"
+          },
+          {
+            "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
+            "url": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html",
+            "publisher": "CNBC",
+            "date": "2026-12-24"
           }
         ]
       },
       {
         "key": "GROK",
         "label": "Grok · xAI",
-        "items": [
-          {
-            "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-            "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-            "publisher": "TechCrunch",
-            "date": "2026-12-17"
-          }
-        ]
+        "items": []
       }
     ],
     "china": [
