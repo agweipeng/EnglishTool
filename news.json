@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T14:45:30.120Z",
+  "generatedAt": "2026-12-30T13:53:41.593Z",
   "sources": {
     "anthropic": [
       {
@@ -108,97 +108,97 @@
         "name": "affaan-m/ECC",
         "url": "https://github.com/affaan-m/ECC",
         "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-        "stars": 331482,
+        "stars": 332007,
         "language": "JavaScript",
-        "updatedAt": "2026-12-29T00:17:44Z"
+        "updatedAt": "2026-12-30T13:52:15Z"
       },
       {
         "name": "NousResearch/hermes-agent",
         "url": "https://github.com/NousResearch/hermes-agent",
         "description": "The agent that grows with you",
-        "stars": 277229,
+        "stars": 277921,
         "language": "Python",
-        "updatedAt": "2026-12-29T14:44:23Z"
+        "updatedAt": "2026-12-30T13:52:57Z"
       },
       {
         "name": "firecrawl/firecrawl",
         "url": "https://github.com/firecrawl/firecrawl",
         "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-        "stars": 225341,
+        "stars": 225899,
         "language": "TypeScript",
-        "updatedAt": "2026-12-29T14:33:58Z"
+        "updatedAt": "2026-12-30T13:44:00Z"
       },
       {
         "name": "ollama/ollama",
         "url": "https://github.com/ollama/ollama",
         "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-        "stars": 191829,
+        "stars": 191934,
         "language": "Go",
-        "updatedAt": "2026-12-29T07:52:35Z"
+        "updatedAt": "2026-12-30T10:48:30Z"
       },
       {
         "name": "Significant-Gravitas/AutoGPT",
         "url": "https://github.com/Significant-Gravitas/AutoGPT",
         "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-        "stars": 188818,
+        "stars": 188827,
         "language": "Python",
-        "updatedAt": "2026-12-29T14:36:19Z"
+        "updatedAt": "2026-12-30T13:45:38Z"
       },
       {
         "name": "f/prompts.chat",
         "url": "https://github.com/f/prompts.chat",
         "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-        "stars": 181774,
+        "stars": 181836,
         "language": "MDX",
-        "updatedAt": "2026-12-29T07:07:32Z"
+        "updatedAt": "2026-12-30T08:54:26Z"
       },
       {
         "name": "huggingface/transformers",
         "url": "https://github.com/huggingface/transformers",
         "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
-        "stars": 170499,
+        "stars": 170511,
         "language": "Python",
-        "updatedAt": "2026-12-29T11:16:20Z"
+        "updatedAt": "2026-12-30T13:49:15Z"
       },
       {
         "name": "Graphify-Labs/graphify",
         "url": "https://github.com/Graphify-Labs/graphify",
         "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-        "stars": 166287,
+        "stars": 166924,
         "language": "Python",
-        "updatedAt": "2026-12-28T16:10:02Z"
+        "updatedAt": "2026-12-29T23:56:56Z"
       },
       {
         "name": "langgenius/dify",
         "url": "https://github.com/langgenius/dify",
         "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-        "stars": 163939,
+        "stars": 163985,
         "language": "Python",
-        "updatedAt": "2026-12-29T13:49:40Z"
+        "updatedAt": "2026-12-30T13:05:36Z"
       },
       {
         "name": "open-webui/open-webui",
         "url": "https://github.com/open-webui/open-webui",
         "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-        "stars": 162427,
+        "stars": 162524,
         "language": "Svelte",
-        "updatedAt": "2026-12-29T05:13:00Z"
+        "updatedAt": "2026-12-30T07:57:37Z"
       },
       {
         "name": "Snailclimb/JavaGuide",
         "url": "https://github.com/Snailclimb/JavaGuide",
-        "description": "从 Java 面试到后端 + AI 全栈开发，覆盖 Java、Go、Python、计算机基础、数据库、分布式、高并发、系统设计、AI 应用开发和 AI 编程。",
-        "stars": 160038,
+        "description": "从 Java 面试到后端 + AI 全栈开发，覆盖 Java、Go、Python、计算机基础、数据库、分布式、高并发、系统设计、AI 应用开发和 Agent 面试。",
+        "stars": 160072,
         "language": "JavaScript",
-        "updatedAt": "2026-12-28T13:54:40Z"
+        "updatedAt": "2026-12-29T16:00:35Z"
       },
       {
         "name": "langchain-ai/langchain",
         "url": "https://github.com/langchain-ai/langchain",
         "description": "The agent engineering platform.",
-        "stars": 151334,
+        "stars": 151362,
         "language": "Python",
-        "updatedAt": "2026-12-29T08:10:23Z"
+        "updatedAt": "2026-12-30T08:09:49Z"
       }
     ],
     "bbc": [
@@ -237,6 +237,18 @@
         "label": "SPY · S&P 500",
         "items": [
           {
+            "title": "S&P 500 futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates",
+            "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
+            "publisher": "CNBC",
+            "date": "2026-12-30"
+          },
+          {
+            "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+            "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+            "publisher": "CNBC",
+            "date": "2026-12-30"
+          },
+          {
             "title": "New Anthropic models impress Wall Street even as AI adoption, revenue growth slows",
             "url": "https://www.cnbc.com/2026/12/23/anthropic-claude-opus-sonnet-5-6-ai-adoption.html",
             "publisher": "CNBC",
@@ -254,10 +266,10 @@
         "label": "SMH · Chip stocks",
         "items": [
           {
-            "title": "Stocks making the biggest moves premarket: IonQ, Coinbase, Broadcom & more",
-            "url": "https://www.cnbc.com/2026/12/29/stocks-moving-the-most-today-live-updates.html",
+            "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+            "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
             "publisher": "CNBC",
-            "date": "2026-12-29"
+            "date": "2026-12-30"
           },
           {
             "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
@@ -278,6 +290,12 @@
         "label": "NVDA · Nvidia",
         "items": [
           {
+            "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+            "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+            "publisher": "TechCrunch",
+            "date": "2026-12-29"
+          },
+          {
             "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
             "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
             "publisher": "CNBC",
@@ -288,12 +306,6 @@
             "url": "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html",
             "publisher": "CNBC",
             "date": "2026-12-28"
-          },
-          {
-            "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
-            "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
-            "publisher": "The Guardian",
-            "date": "2026-12-28"
           }
         ]
       },
@@ -302,52 +314,51 @@
         "label": "GOOGL · Google",
         "items": [
           {
-            "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-            "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-            "publisher": "TechCrunch",
-            "date": "2026-12-27"
+            "title": "Google says cutting-edge AI code stolen in Christmas hack",
+            "url": "https://www.bbc.com/news/articles/cw3dd82971jgo",
+            "publisher": "BBC",
+            "date": "2026-12-30"
+          },
+          {
+            "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says",
+            "url": "https://apnews.com/article/google-ai-hack-cyber-a51f30e04f8287febea1b03cefcbf938",
+            "publisher": "AP News",
+            "date": "2026-12-30"
+          },
+          {
+            "title": "Two of Google’s Most Powerful AI Models Were Hacked Over Christmas",
+            "url": "https://gizmodo.com/two-of-googles-most-powerful-ai-models-were-hacked-over-christmas-2000858369",
+            "publisher": "Gizmodo",
+            "date": "2026-12-29"
           }
         ]
       },
       {
         "key": "AAPL",
         "label": "AAPL · Apple",
-        "items": [
-          {
-            "title": "iPhone 18, iPhone 18e, and iPhone Air 2 Designs Revealed in Massive Leak",
-            "url": "https://gizmodo.com/iphone-18-leak-iphone-18e-iphone-air-2-2000855205",
-            "publisher": "Gizmodo",
-            "date": "2026-12-22"
-          },
-          {
-            "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-            "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-            "publisher": "TechCrunch",
-            "date": "2026-12-22"
-          }
-        ]
+        "items": []
       },
       {
         "key": "META",
         "label": "META · Meta",
         "items": [
           {
-            "title": "Amazon, Meta, Shopify: A look at some of Wall Street analysts' favorite stocks heading into 2027",
-            "url": "https://www.cnbc.com/2026/12/29/2027-stock-picks-amazon-meta-navan-and-shopify.html",
-            "publisher": "CNBC",
+            "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+            "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+            "publisher": "TechCrunch",
+            "date": "2026-12-30"
+          },
+          {
+            "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+            "publisher": "The Verge",
             "date": "2026-12-29"
           },
           {
-            "title": "Sale of Meta smart glasses banned in Netherlands",
-            "url": "https://www.bbc.com/news/articles/cqdrrd642v36o",
-            "publisher": "BBC",
-            "date": "2026-12-24"
-          },
-          {
-            "title": "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns",
-            "url": "https://apnews.com/article/netherlands-meta-glasses-ban-18dbbeb3bfd5f4401945d70ae9c43b5f",
-            "publisher": "AP News",
-            "date": "2026-12-24"
+            "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+            "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+            "publisher": "CNBC",
+            "date": "2026-12-29"
           }
         ]
       },
@@ -365,10 +376,16 @@
         "date": "2026-12-29"
       },
       {
-        "title": "China warns of global economic chaos over US chip law",
-        "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
+        "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+        "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
         "publisher": "BBC",
-        "date": "2026-12-25"
+        "date": "2026-12-28"
+      },
+      {
+        "title": "US and China agree to extend trade truce by six months",
+        "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+        "publisher": "BBC",
+        "date": "2026-12-24"
       },
       {
         "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
@@ -393,12 +410,6 @@
         "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o",
         "publisher": "BBC",
         "date": "2026-12-18"
-      },
-      {
-        "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
-        "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko",
-        "publisher": "BBC",
-        "date": "2026-12-17"
       },
       {
         "title": "Young Africans hired to play video games for Chinese players",
