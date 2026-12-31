@@ -15,18 +15,40 @@
   "recommendation": "New articles every day, written by university experts for general readers: current topics in natural, educated native English.",
   "sectionType": "article",
   "kind": "news",
-  "version": "bc2cd0d08a9f7800",
+  "version": "498ac37bc89da126",
   "introduction": "",
-  "latestArticle": "2026-12-28T23:34:29Z",
-  "wordCount": 31421,
+  "latestArticle": "2026-12-30T13:55:27Z",
+  "wordCount": 31180,
   "chapters": [
+    {
+      "id": "lifting-weights-may-offer-greater-benefits-than-aerobic-exercise-for-easi-297553",
+      "title": "Lifting weights may offer greater benefits than aerobic exercise for easing depression",
+      "author": "Darragh O'Sullivan, Assistant Professor of Exercise Psychology, University of Limerick",
+      "published": "2026-12-30T13:55:27Z",
+      "url": "https://theconversation.com/lifting-weights-may-offer-greater-benefits-than-aerobic-exercise-for-easing-depression-297553",
+      "number": 1,
+      "wordCount": 1005,
+      "version": "921ec61e90a69c22",
+      "path": "books/the-conversation/chapters/lifting-weights-may-offer-greater-benefits-than-aerobic-exercise-for-easi-297553.json"
+    },
+    {
+      "id": "across-russia-and-ukraine-women-are-leading-efforts-to-bring-captured-fam-297111",
+      "title": "Across Russia and Ukraine, women are leading efforts to bring captured family members home",
+      "author": "Jennifer Mathers, Senior Lecturer in International Politics, Aberystwyth University; Katerina Krulisova, Associate Professor in the School of Social Sciences, Nottingham Trent University; Natasha Danilova, Senior Lecturer in Politics and International Relations, University of Aberdeen",
+      "published": "2026-12-30T13:55:25Z",
+      "url": "https://theconversation.com/across-russia-and-ukraine-women-are-leading-efforts-to-bring-captured-family-members-home-297111",
+      "number": 2,
+      "wordCount": 933,
+      "version": "f4866e8ffc9883b1",
+      "path": "books/the-conversation/chapters/across-russia-and-ukraine-women-are-leading-efforts-to-bring-captured-fam-297111.json"
+    },
     {
       "id": "cuba-strikes-underline-a-trump-return-to-quasi-feudal-imperialism-in-lati-299657",
       "title": "Cuba strikes underline a Trump return to quasi-feudal imperialism in Latin America",
       "author": "Alan McPherson, Professor of History, Temple University",
       "published": "2026-12-28T23:34:29Z",
       "url": "https://theconversation.com/cuba-strikes-underline-a-trump-return-to-quasi-feudal-imperialism-in-latin-america-299657",
-      "number": 1,
+      "number": 3,
       "wordCount": 1207,
       "version": "4048a82485870411",
       "path": "books/the-conversation/chapters/cuba-strikes-underline-a-trump-return-to-quasi-feudal-imperialism-in-lati-299657.json"
@@ -37,7 +59,7 @@
       "author": "Jason M. Blazakis, Professor of the Practice and Director of Center on Terrorism, Extremism and Counterterrorism, Middlebury College",
       "published": "2026-12-28T21:12:17Z",
       "url": "https://theconversation.com/is-cuba-a-threat-to-the-us-why-yesterdays-menace-is-not-todays-danger-299655",
-      "number": 2,
+      "number": 4,
       "wordCount": 1077,
       "version": "e05d63aeb160ad70",
       "path": "books/the-conversation/chapters/is-cuba-a-threat-to-the-us-why-yesterdays-menace-is-not-todays-danger-299655.json"
@@ -48,7 +70,7 @@
       "author": "James Trapani, Associate Lecturer of History and International Relations, Western Sydney University",
       "published": "2026-12-28T12:47:10Z",
       "url": "https://theconversation.com/trump-has-attacked-cuba-what-does-this-mean-for-the-us-and-its-neighbour-299639",
-      "number": 3,
+      "number": 5,
       "wordCount": 898,
       "version": "2699247893c96dc4",
       "path": "books/the-conversation/chapters/trump-has-attacked-cuba-what-does-this-mean-for-the-us-and-its-neighbour-299639.json"
@@ -59,7 +81,7 @@
       "author": "Andrew Gawthorpe, Lecturer in History and International Studies, Leiden University",
       "published": "2026-12-28T10:39:48Z",
       "url": "https://theconversation.com/why-has-the-us-attacked-cuba-and-what-could-happen-next-299638",
-      "number": 4,
+      "number": 6,
       "wordCount": 881,
       "version": "cf2c8123f9293564",
       "path": "books/the-conversation/chapters/why-has-the-us-attacked-cuba-and-what-could-happen-next-299638.json"
@@ -70,7 +92,7 @@
       "author": "Richard Butler, Professor of Palaeobiology, University of Birmingham",
       "published": "2026-12-23T12:25:47Z",
       "url": "https://theconversation.com/dinosaurs-the-best-of-2026-research-299109",
-      "number": 5,
+      "number": 7,
       "wordCount": 920,
       "version": "3de5824bdc34384d",
       "path": "books/the-conversation/chapters/dinosaurs-the-best-of-2026-research-299109.json"
@@ -81,7 +103,7 @@
       "author": "Peter C. Pugsley, Associate Professor, College of Creative Arts, Design and Humanities, Adelaide University",
       "published": "2026-12-23T02:19:34Z",
       "url": "https://theconversation.com/clint-eastwood-the-hollywood-legend-who-was-never-afraid-to-take-risks-227448",
-      "number": 6,
+      "number": 8,
       "wordCount": 931,
       "version": "087ef909571df7b1",
       "path": "books/the-conversation/chapters/clint-eastwood-the-hollywood-legend-who-was-never-afraid-to-take-risks-227448.json"
@@ -92,7 +114,7 @@
       "author": "Shirvin Zeinalzadeh, Graduate Teaching Associate, School of Politics and Global Studies, Arizona State University",
       "published": "2026-12-21T14:53:48Z",
       "url": "https://theconversation.com/a-year-ago-protests-rocked-iran-despite-a-turbulent-12-months-islamic-republic-exudes-control-299067",
-      "number": 7,
+      "number": 9,
       "wordCount": 1169,
       "version": "73c6a62c7734e548",
       "path": "books/the-conversation/chapters/a-year-ago-protests-rocked-iran-despite-a-turbulent-12-months-islamic-rep-299067.json"
@@ -103,7 +125,7 @@
       "author": "W. George Lovell, Professor, Department of Geography and Planning, Queen's University, Ontario",
       "published": "2026-12-21T12:38:26Z",
       "url": "https://theconversation.com/three-decades-after-the-end-of-civil-war-peace-and-prosperity-elude-guatemalans-297936",
-      "number": 8,
+      "number": 10,
       "wordCount": 867,
       "version": "e12ca915d62ebb52",
       "path": "books/the-conversation/chapters/three-decades-after-the-end-of-civil-war-peace-and-prosperity-elude-guate-297936.json"
@@ -114,7 +136,7 @@
       "author": "Anna-Sophie Maass, Lecturer in International Relations and Diplomacy, Lancaster University",
       "published": "2026-12-18T15:27:52Z",
       "url": "https://theconversation.com/kaliningrad-russias-plan-for-military-buildup-needs-to-be-taken-with-a-pinch-of-salt-299133",
-      "number": 9,
+      "number": 11,
       "wordCount": 907,
       "version": "0a253903ecc5136e",
       "path": "books/the-conversation/chapters/kaliningrad-russias-plan-for-military-buildup-needs-to-be-taken-with-a-pi-299133.json"
@@ -125,7 +147,7 @@
       "author": "Christopher Tounsel, Professor of History and Director of African Studies, University of Washington",
       "published": "2026-12-17T19:55:25Z",
       "url": "https://theconversation.com/impasse-over-un-chief-candidate-centers-on-questions-over-uaes-role-in-sudan-that-wont-go-away-298569",
-      "number": 10,
+      "number": 12,
       "wordCount": 1153,
       "version": "e694db7e8a6414e0",
       "path": "books/the-conversation/chapters/impasse-over-un-chief-candidate-centers-on-questions-over-uaes-role-in-su-298569.json"
@@ -136,7 +158,7 @@
       "author": "Jago Salmon, Principal Policy Fellow, Politics and Governance, ODI Global",
       "published": "2026-12-17T15:07:11Z",
       "url": "https://theconversation.com/un-secretary-general-why-the-deadlock-over-the-top-job-matters-for-the-world-299382",
-      "number": 11,
+      "number": 13,
       "wordCount": 1088,
       "version": "12e192d15668bc5c",
       "path": "books/the-conversation/chapters/un-secretary-general-why-the-deadlock-over-the-top-job-matters-for-the-wo-299382.json"
@@ -147,7 +169,7 @@
       "author": "Rhys Morris, Senior Lecturer in Strength & Conditioning, Nottingham Trent University",
       "published": "2026-12-17T14:42:34Z",
       "url": "https://theconversation.com/how-i-helped-anthony-joshua-build-the-stamina-to-go-12-rounds-with-tyson-fury-299324",
-      "number": 12,
+      "number": 14,
       "wordCount": 907,
       "version": "5ff292d5f57e7b9d",
       "path": "books/the-conversation/chapters/how-i-helped-anthony-joshua-build-the-stamina-to-go-12-rounds-with-tyson-299324.json"
@@ -158,7 +180,7 @@
       "author": "Mohammed Albakry, Professor of English and Applied Linguistics, Middle Tennessee State University",
       "published": "2026-12-17T13:48:38Z",
       "url": "https://theconversation.com/by-nixing-friendly-fire-in-favor-of-incorrect-targeting-the-pentagons-rhetorical-whiplash-is-on-full-display-299160",
-      "number": 13,
+      "number": 15,
       "wordCount": 1103,
       "version": "a9d565c9a100eaa4",
       "path": "books/the-conversation/chapters/by-nixing-friendly-fire-in-favor-of-incorrect-targeting-the-pentagons-rhe-299160.json"
@@ -169,7 +191,7 @@
       "author": "Chris Impey, University Distinguished Professor of Astronomy, University of Arizona",
       "published": "2026-12-17T13:48:15Z",
       "url": "https://theconversation.com/exomoons-found-orbiting-planets-beyond-the-solar-system-could-be-places-to-look-for-alien-life-but-astronomers-need-to-confidently-detect-them-first-299074",
-      "number": 14,
+      "number": 16,
       "wordCount": 1066,
       "version": "cccaee76cbb9d096",
       "path": "books/the-conversation/chapters/exomoons-found-orbiting-planets-beyond-the-solar-system-could-be-places-t-299074.json"
@@ -180,7 +202,7 @@
       "author": "John Quattrochi, Associate Professor of Global Health, Georgetown University; Jean Nachega, Professor of epidemiology, Stellenbosch University",
       "published": "2026-12-17T05:31:42Z",
       "url": "https://theconversation.com/ebola-survey-in-drc-reveals-what-people-know-and-who-they-trust-with-their-lives-298639",
-      "number": 15,
+      "number": 17,
       "wordCount": 1008,
       "version": "82e41686ae1ab60e",
       "path": "books/the-conversation/chapters/ebola-survey-in-drc-reveals-what-people-know-and-who-they-trust-with-thei-298639.json"
@@ -191,7 +213,7 @@
       "author": "Ramesh Thakur, Professor of International Relations, Australian National University",
       "published": "2026-12-17T05:08:52Z",
       "url": "https://theconversation.com/the-un-cant-agree-on-a-new-secretary-general-what-happens-now-299357",
-      "number": 16,
+      "number": 18,
       "wordCount": 973,
       "version": "aafc3720f7ef73d5",
       "path": "books/the-conversation/chapters/the-un-cant-agree-on-a-new-secretary-general-what-happens-now-299357.json"
@@ -202,7 +224,7 @@
       "author": "Roi Litvak-Zur, Assistant Professor, Department of Government, University of Essex; Eitan Tzelgov, Associate Professor, Politics, University of East Anglia",
       "published": "2026-12-16T13:58:45Z",
       "url": "https://theconversation.com/gadi-eisenkots-fragile-new-government-in-israel-faces-huge-challenges-299015",
-      "number": 17,
+      "number": 19,
       "wordCount": 1007,
       "version": "19cae9c81484f15b",
       "path": "books/the-conversation/chapters/gadi-eisenkots-fragile-new-government-in-israel-faces-huge-challenges-299015.json"
@@ -213,7 +235,7 @@
       "author": "Pinar Dinc, Associate Professor of Political Science, Department of Political Science and Researcher, Centre for Advanced Middle Eastern Studies, Lund University",
       "published": "2026-12-16T13:55:19Z",
       "url": "https://theconversation.com/two-years-after-the-fall-of-assad-many-of-syrias-wounds-remain-unhealed-298653",
-      "number": 18,
+      "number": 20,
       "wordCount": 980,
       "version": "1d79180548fcc214",
       "path": "books/the-conversation/chapters/two-years-after-the-fall-of-assad-many-of-syrias-wounds-remain-unhealed-298653.json"
@@ -224,7 +246,7 @@
       "author": "Lauren Beitelspacher, Professor of Marketing, Babson College",
       "published": "2026-12-16T13:43:40Z",
       "url": "https://theconversation.com/glp-1-drugs-are-forcing-retailers-to-overhaul-return-policies-for-clothes-296804",
-      "number": 19,
+      "number": 21,
       "wordCount": 1173,
       "version": "e3ab9a1ab0c1313b",
       "path": "books/the-conversation/chapters/glp-1-drugs-are-forcing-retailers-to-overhaul-return-policies-for-clothes-296804.json"
@@ -235,7 +257,7 @@
       "author": "Garrett Mitchener, Professor of Mathematics, College of Charleston",
       "published": "2026-12-16T13:42:01Z",
       "url": "https://theconversation.com/ai-is-helping-solve-famous-millennium-math-problems-but-what-are-these-problems-and-why-do-they-matter-293923",
-      "number": 20,
+      "number": 22,
       "wordCount": 1432,
       "version": "16c21fe819870a62",
       "path": "books/the-conversation/chapters/ai-is-helping-solve-famous-millennium-math-problems-but-what-are-these-pr-293923.json"
@@ -246,7 +268,7 @@
       "author": "Simon Thorne, Senior Lecturer in Computing and ​Information Systems, Cardiff Metropolitan University",
       "published": "2026-12-16T13:05:29Z",
       "url": "https://theconversation.com/wheres-ai-heading-in-2027-the-trends-that-may-shape-the-year-ahead-298616",
-      "number": 21,
+      "number": 23,
       "wordCount": 908,
       "version": "a898d8dd7e4eb814",
       "path": "books/the-conversation/chapters/wheres-ai-heading-in-2027-the-trends-that-may-shape-the-year-ahead-298616.json"
@@ -257,7 +279,7 @@
       "author": "Alec Moore, Lecturer in Marine Top Predator Conservation, Bangor University",
       "published": "2026-12-16T11:56:54Z",
       "url": "https://theconversation.com/one-of-the-worlds-rarest-sharks-rediscovered-on-youtube-after-a-100-year-mystery-299166",
-      "number": 22,
+      "number": 24,
       "wordCount": 751,
       "version": "f26b288235002992",
       "path": "books/the-conversation/chapters/one-of-the-worlds-rarest-sharks-rediscovered-on-youtube-after-a-100-year-299166.json"
@@ -268,7 +290,7 @@
       "author": "Rebecca Strating, Director, La Trobe Centre for Global Security, and Professor of International Relations, La Trobe University",
       "published": "2026-12-16T05:36:28Z",
       "url": "https://theconversation.com/trump-and-xis-g20-dinner-signals-calm-but-us-china-tensions-arent-going-away-299267",
-      "number": 23,
+      "number": 25,
       "wordCount": 782,
       "version": "99c17b5136811763",
       "path": "books/the-conversation/chapters/trump-and-xis-g20-dinner-signals-calm-but-us-china-tensions-arent-going-a-299267.json"
@@ -279,7 +301,7 @@
       "author": "Brendon J. Cannon, Associate Professor, Khalifa University",
       "published": "2026-12-15T14:04:16Z",
       "url": "https://theconversation.com/armed-drones-could-prolong-africas-wars-and-spark-new-ones-299194",
-      "number": 24,
+      "number": 26,
       "wordCount": 1127,
       "version": "2a6cee42547c70c5",
       "path": "books/the-conversation/chapters/armed-drones-could-prolong-africas-wars-and-spark-new-ones-299194.json"
@@ -290,7 +312,7 @@
       "author": "Jen Harvie, Professor of Contemporary Theatre and Performance, Queen Mary University of London; Akwugo Emejulu, Professor of Sociology, University of Limerick; Charlotte Wildman, Professor of Modern British History, University of Manchester; Jenni Ramone, Associate Professor of Postcolonial and Global Literatures, Nottingham Trent University; Kim Wiltshire, Reader in Creative Writing and British Academy Innovation Fellow, Edge Hill University; Maria Chatzichristodoulou, Dean of Research and Knowledge Exchange at University of the Arts London, and Principal Investigator in The Abundance Project, University of the Arts London; Michaela Schrage-Früh, Associate Professor in German and Director of the Centre for European Studies, University of Limerick; Noelia Noël, Senior Lecturer, School of Mathematics and Physics, University of Surrey; Tim Jarvis, Senior Lecturer in Creative Writing, Anglia Ruskin University; Tony Capstick, Associate Professor of Language and Migration, University of Reading",
       "published": "2026-12-15T09:47:21Z",
       "url": "https://theconversation.com/ten-of-the-best-books-of-2026-according-to-experts-297414",
-      "number": 25,
+      "number": 27,
       "wordCount": 2109,
       "version": "479227c686f196de",
       "path": "books/the-conversation/chapters/ten-of-the-best-books-of-2026-according-to-experts-297414.json"
@@ -301,7 +323,7 @@
       "author": "Felicity Deane, Professor of Trade Law and Taxation, Queensland University of Technology",
       "published": "2026-12-14T18:49:11Z",
       "url": "https://theconversation.com/as-xi-and-trump-prepare-to-meet-again-chinas-exports-to-the-world-are-up-30-heres-why-298724",
-      "number": 26,
+      "number": 28,
       "wordCount": 915,
       "version": "fda91ee757221d8d",
       "path": "books/the-conversation/chapters/as-xi-and-trump-prepare-to-meet-again-chinas-exports-to-the-world-are-up-298724.json"
@@ -312,7 +334,7 @@
       "author": "Reeta Tremblay, Adjunct and Professor Emerita, Politics, University of Victoria",
       "published": "2026-12-13T20:45:08Z",
       "url": "https://theconversation.com/canadas-trusted-partner-reset-with-india-risks-sidelining-security-and-democratic-values-298847",
-      "number": 27,
+      "number": 29,
       "wordCount": 965,
       "version": "3b47fdab90dc2619",
       "path": "books/the-conversation/chapters/canadas-trusted-partner-reset-with-india-risks-sidelining-security-and-de-298847.json"
@@ -323,32 +345,10 @@
       "author": "Saemi Nadine Jung, Doctoral Researcher in Communication, Simon Fraser University, Simon Fraser University",
       "published": "2026-12-13T14:29:02Z",
       "url": "https://theconversation.com/ai-cheating-from-smart-glasses-to-wireless-earphones-forces-south-korea-to-redesign-national-exams-297036",
-      "number": 28,
+      "number": 30,
       "wordCount": 938,
       "version": "819c649b53a165af",
       "path": "books/the-conversation/chapters/ai-cheating-from-smart-glasses-to-wireless-earphones-forces-south-korea-t-297036.json"
-    },
-    {
-      "id": "the-african-humanist-tradition-undergirding-nobel-peace-laureate-navi-pil-295818",
-      "title": "The African humanist tradition undergirding Nobel Peace laureate Navi Pillay’s career in justice",
-      "author": "Sindiso Mnisi, Professor of Legal Studies, UMass Amherst",
-      "published": "2026-12-11T11:42:52Z",
-      "url": "https://theconversation.com/the-african-humanist-tradition-undergirding-nobel-peace-laureate-navi-pillays-career-in-justice-295818",
-      "number": 29,
-      "wordCount": 1296,
-      "version": "fbf75ab062d169db",
-      "path": "books/the-conversation/chapters/the-african-humanist-tradition-undergirding-nobel-peace-laureate-navi-pil-295818.json"
-    },
-    {
-      "id": "jordan-peterson-linked-casual-sex-to-dark-personality-traits-psychologist-298544",
-      "title": "Jordan Peterson linked casual sex to dark personality traits – psychologists assess the claim",
-      "author": "Calli Tzani, Reader in Psychology, Cyberpsychology Research Network Co-Director and ADM Forensic Editor, University of Huddersfield; Maria Ioannou, Professor of Psychology, Cyberpsychology Research Network Co-Director, MSc Investigative Psychology Director, University of Huddersfield",
-      "published": "2026-12-11T11:36:35Z",
-      "url": "https://theconversation.com/jordan-peterson-linked-casual-sex-to-dark-personality-traits-psychologists-assess-the-claim-298544",
-      "number": 30,
-      "wordCount": 883,
-      "version": "a316a3532a290a0c",
-      "path": "books/the-conversation/chapters/jordan-peterson-linked-casual-sex-to-dark-personality-traits-psychologist-298544.json"
     }
   ]
 }
