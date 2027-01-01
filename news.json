@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T14:06:33.850Z",
+  "generatedAt": "2027-01-01T14:43:58.458Z",
   "sources": {
     "anthropic": [
       {
@@ -108,47 +108,47 @@
         "name": "affaan-m/ECC",
         "url": "https://github.com/affaan-m/ECC",
         "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-        "stars": 332510,
+        "stars": 332941,
         "language": "JavaScript",
-        "updatedAt": "2026-12-31T08:57:08Z"
+        "updatedAt": "2027-01-01T14:37:42Z"
       },
       {
         "name": "NousResearch/hermes-agent",
         "url": "https://github.com/NousResearch/hermes-agent",
         "description": "The agent that grows with you",
-        "stars": 278496,
+        "stars": 278697,
         "language": "Python",
-        "updatedAt": "2026-12-31T14:06:08Z"
+        "updatedAt": "2027-01-01T14:23:28Z"
       },
       {
         "name": "firecrawl/firecrawl",
         "url": "https://github.com/firecrawl/firecrawl",
         "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-        "stars": 226991,
+        "stars": 227902,
         "language": "TypeScript",
-        "updatedAt": "2026-12-31T13:06:36Z"
+        "updatedAt": "2027-01-01T13:06:35Z"
       },
       {
         "name": "ollama/ollama",
         "url": "https://github.com/ollama/ollama",
         "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-        "stars": 192027,
+        "stars": 192116,
         "language": "Go",
-        "updatedAt": "2026-12-31T04:38:00Z"
+        "updatedAt": "2027-01-01T10:59:39Z"
       },
       {
         "name": "Significant-Gravitas/AutoGPT",
         "url": "https://github.com/Significant-Gravitas/AutoGPT",
         "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-        "stars": 188850,
+        "stars": 188872,
         "language": "Python",
-        "updatedAt": "2026-12-31T14:05:56Z"
+        "updatedAt": "2027-01-01T14:38:49Z"
       },
       {
         "name": "f/prompts.chat",
         "url": "https://github.com/f/prompts.chat",
         "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-        "stars": 181881,
+        "stars": 181918,
         "language": "MDX",
         "updatedAt": "2026-12-30T08:54:26Z"
       },
@@ -156,15 +156,15 @@
         "name": "huggingface/transformers",
         "url": "https://github.com/huggingface/transformers",
         "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
-        "stars": 170556,
+        "stars": 170599,
         "language": "Python",
-        "updatedAt": "2026-12-31T13:19:19Z"
+        "updatedAt": "2026-12-31T23:50:19Z"
       },
       {
         "name": "Graphify-Labs/graphify",
         "url": "https://github.com/Graphify-Labs/graphify",
         "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-        "stars": 167420,
+        "stars": 167849,
         "language": "Python",
         "updatedAt": "2026-12-30T18:31:34Z"
       },
@@ -172,7 +172,7 @@
         "name": "langgenius/dify",
         "url": "https://github.com/langgenius/dify",
         "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-        "stars": 164035,
+        "stars": 164071,
         "language": "Python",
         "updatedAt": "2026-12-31T09:52:14Z"
       },
@@ -180,25 +180,25 @@
         "name": "open-webui/open-webui",
         "url": "https://github.com/open-webui/open-webui",
         "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-        "stars": 162595,
+        "stars": 162649,
         "language": "Svelte",
-        "updatedAt": "2026-12-30T23:05:43Z"
+        "updatedAt": "2027-01-01T02:53:16Z"
       },
       {
         "name": "Snailclimb/JavaGuide",
         "url": "https://github.com/Snailclimb/JavaGuide",
         "description": "从 Java 面试到后端 + AI 全栈开发，覆盖 Java、Go、Python、计算机基础、数据库、分布式、高并发、系统设计、AI 应用开发和 Agent 面试。",
-        "stars": 160127,
+        "stars": 160151,
         "language": "JavaScript",
-        "updatedAt": "2026-12-29T16:00:35Z"
+        "updatedAt": "2027-01-01T10:20:45Z"
       },
       {
         "name": "langchain-ai/langchain",
         "url": "https://github.com/langchain-ai/langchain",
         "description": "The agent engineering platform.",
-        "stars": 151396,
+        "stars": 151430,
         "language": "Python",
-        "updatedAt": "2026-12-31T08:10:10Z"
+        "updatedAt": "2027-01-01T09:08:41Z"
       }
     ],
     "bbc": [
@@ -243,12 +243,6 @@
         "key": "SPY",
         "label": "SPY · S&P 500",
         "items": [
-          {
-            "title": "Bank of America's Subramanian kept her head while many around her lost theirs calling the S&P 500 in 2026",
-            "url": "https://www.cnbc.com/2026/12/30/savita-subramanian-bank-of-america-sp-500-2026-forecast.html",
-            "publisher": "CNBC",
-            "date": "2026-12-30"
-          },
           {
             "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
             "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
@@ -315,21 +309,21 @@
         "label": "GOOGL · Google",
         "items": [
           {
-            "title": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
-            "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
-            "publisher": "The Guardian",
-            "date": "2026-12-31"
-          },
-          {
-            "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
-            "url": "https://www.cnbc.com/2026/12/31/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law.html",
+            "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+            "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
             "publisher": "CNBC",
+            "date": "2027-01-01"
+          },
+          {
+            "title": "Google Maps waterfall joke got 'a bit out of hand'",
+            "url": "https://www.bbc.com/news/articles/c3j44n4r9v7jo",
+            "publisher": "BBC",
             "date": "2026-12-31"
           },
           {
-            "title": "Two of Google’s Most Powerful AI Models Were Stolen Over Christmas",
-            "url": "https://gizmodo.com/two-of-googles-most-powerful-ai-models-were-hacked-over-christmas-2000858369",
-            "publisher": "Gizmodo",
+            "title": "Judge rejects Google, Meta and TikTok bid to block California youth social media law",
+            "url": "https://www.theguardian.com/technology/2026/dec/30/california-social-media-law-meta-google-tiktok",
+            "publisher": "The Guardian",
             "date": "2026-12-31"
           }
         ]
@@ -344,21 +338,21 @@
         "label": "META · Meta",
         "items": [
           {
-            "title": "Judge rejects Google, Meta and TikTok bid to block California youth social media law",
-            "url": "https://www.theguardian.com/technology/2026/dec/30/california-social-media-law-meta-google-tiktok",
-            "publisher": "The Guardian",
+            "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
+            "url": "https://www.cnbc.com/2026/12/31/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law.html",
+            "publisher": "CNBC",
             "date": "2026-12-31"
           },
           {
-            "title": "Meta AI chief apologizes for using a slur at a private event",
-            "url": "https://apnews.com/article/meta-slur-apology-alexandr-wang-3f0b8c36c831a234ffcac6d7232b4bb6",
-            "publisher": "AP News",
+            "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+            "url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
+            "publisher": "The Guardian",
             "date": "2026-12-30"
           },
           {
-            "title": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
-            "url": "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
-            "publisher": "The Guardian",
+            "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+            "url": "https://www.bbc.com/news/articles/c6877pgrel7jo",
+            "publisher": "BBC",
             "date": "2026-12-30"
           }
         ]
