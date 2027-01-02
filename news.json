@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T14:43:58.458Z",
+  "generatedAt": "2027-01-02T13:17:09.074Z",
   "sources": {
     "anthropic": [
       {
@@ -108,47 +108,47 @@
         "name": "affaan-m/ECC",
         "url": "https://github.com/affaan-m/ECC",
         "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-        "stars": 332941,
+        "stars": 333425,
         "language": "JavaScript",
-        "updatedAt": "2027-01-01T14:37:42Z"
+        "updatedAt": "2027-01-02T13:16:29Z"
       },
       {
         "name": "NousResearch/hermes-agent",
         "url": "https://github.com/NousResearch/hermes-agent",
         "description": "The agent that grows with you",
-        "stars": 278697,
+        "stars": 278952,
         "language": "Python",
-        "updatedAt": "2027-01-01T14:23:28Z"
+        "updatedAt": "2027-01-02T12:36:53Z"
       },
       {
         "name": "firecrawl/firecrawl",
         "url": "https://github.com/firecrawl/firecrawl",
         "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-        "stars": 227902,
+        "stars": 228918,
         "language": "TypeScript",
-        "updatedAt": "2027-01-01T13:06:35Z"
+        "updatedAt": "2027-01-02T13:06:47Z"
       },
       {
         "name": "ollama/ollama",
         "url": "https://github.com/ollama/ollama",
         "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-        "stars": 192116,
+        "stars": 192211,
         "language": "Go",
-        "updatedAt": "2027-01-01T10:59:39Z"
+        "updatedAt": "2027-01-02T06:26:38Z"
       },
       {
         "name": "Significant-Gravitas/AutoGPT",
         "url": "https://github.com/Significant-Gravitas/AutoGPT",
         "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-        "stars": 188872,
+        "stars": 188883,
         "language": "Python",
-        "updatedAt": "2027-01-01T14:38:49Z"
+        "updatedAt": "2027-01-02T10:02:24Z"
       },
       {
         "name": "f/prompts.chat",
         "url": "https://github.com/f/prompts.chat",
         "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-        "stars": 181918,
+        "stars": 181964,
         "language": "MDX",
         "updatedAt": "2026-12-30T08:54:26Z"
       },
@@ -156,23 +156,23 @@
         "name": "huggingface/transformers",
         "url": "https://github.com/huggingface/transformers",
         "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
-        "stars": 170599,
+        "stars": 170643,
         "language": "Python",
-        "updatedAt": "2026-12-31T23:50:19Z"
+        "updatedAt": "2027-01-01T22:52:30Z"
       },
       {
         "name": "Graphify-Labs/graphify",
         "url": "https://github.com/Graphify-Labs/graphify",
         "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-        "stars": 167849,
+        "stars": 168404,
         "language": "Python",
-        "updatedAt": "2026-12-30T18:31:34Z"
+        "updatedAt": "2027-01-01T14:54:31Z"
       },
       {
         "name": "langgenius/dify",
         "url": "https://github.com/langgenius/dify",
         "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-        "stars": 164071,
+        "stars": 164117,
         "language": "Python",
         "updatedAt": "2026-12-31T09:52:14Z"
       },
@@ -180,15 +180,15 @@
         "name": "open-webui/open-webui",
         "url": "https://github.com/open-webui/open-webui",
         "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-        "stars": 162649,
+        "stars": 162731,
         "language": "Svelte",
-        "updatedAt": "2027-01-01T02:53:16Z"
+        "updatedAt": "2027-01-02T05:18:59Z"
       },
       {
         "name": "Snailclimb/JavaGuide",
         "url": "https://github.com/Snailclimb/JavaGuide",
         "description": "从 Java 面试到后端 + AI 全栈开发，覆盖 Java、Go、Python、计算机基础、数据库、分布式、高并发、系统设计、AI 应用开发和 Agent 面试。",
-        "stars": 160151,
+        "stars": 160168,
         "language": "JavaScript",
         "updatedAt": "2027-01-01T10:20:45Z"
       },
@@ -196,9 +196,9 @@
         "name": "langchain-ai/langchain",
         "url": "https://github.com/langchain-ai/langchain",
         "description": "The agent engineering platform.",
-        "stars": 151430,
+        "stars": 151451,
         "language": "Python",
-        "updatedAt": "2027-01-01T09:08:41Z"
+        "updatedAt": "2027-01-02T08:08:57Z"
       }
     ],
     "bbc": [
@@ -309,16 +309,16 @@
         "label": "GOOGL · Google",
         "items": [
           {
+            "title": "Google raises Pixel 11 prices by up to $350",
+            "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+            "publisher": "The Verge",
+            "date": "2027-01-01"
+          },
+          {
             "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
             "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
             "publisher": "CNBC",
             "date": "2027-01-01"
-          },
-          {
-            "title": "Google Maps waterfall joke got 'a bit out of hand'",
-            "url": "https://www.bbc.com/news/articles/c3j44n4r9v7jo",
-            "publisher": "BBC",
-            "date": "2026-12-31"
           },
           {
             "title": "Judge rejects Google, Meta and TikTok bid to block California youth social media law",
